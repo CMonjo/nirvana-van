@@ -5,10 +5,11 @@ export const localesName = [
   { label: `Français`, value: 'fr' },
   { label: `English`, value: 'en' },
   { label: `Deutsch`, value: 'de' },
+  { label: `Nederlands`, value: 'nl' },
 ];
 
 export const routing = defineRouting({
-  locales: ['fr', 'en', 'de'],
+  locales: ['fr', 'en', 'de', 'nl'],
   defaultLocale: 'fr',
   localePrefix: 'always',
 });
