@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     getEntry('/bike-camper'),
     getEntry('/configurator'),
     getEntry('/contact'),
-    getEntry('/rental'),
   ];
 }
 

@@ -133,11 +133,6 @@
       "phone": "Telefoon",
       "address": "Adres"
     },
-    "rental": {
-      "title": "Huuraanvraag",
-      "leaveFrom": "Ik wil vertrekken...",
-      "myInformations": "Mijn gegevens"
-    },
     "teardrop": {
       "hero": {
         "title": "Teardrop"
@@ -221,9 +216,6 @@
         "insulation": "Natuurlijke isolatie",
         "aluminum": "Aluminium wanden",
         "storage": "Opbergruimte"
-      },
-      "ctaSection": {
-        "title": "Huur terugbetaald bij aankoop"
       }
     },
     "bike-camper": {
@@ -312,7 +304,6 @@
     "teardrop": "Teardrop",
     "bike-camper": "Fietscaravan",
     "configurator": "Configurator",
-    "rental": "Verhuur",
     "contact": "Contact",
     "legalNotice": "Juridische vermeldingen",
     "cgv": "Verkoopvoorwaarden",
@@ -322,10 +313,8 @@
     "contactUs": "Contact opnemen",
     "configureMy": "Configureer mijn",
     "configureMyTrailer": "Mijn caravan configureren",
-    "iWantRent": "Ik wil hem huren",
     "discover": "Ontdekken",
-    "configure": "Configureren",
-    "rent": "Huren"
+    "configure": "Configureren"
   },
   "products": {
     "teardrop": {
@@ -460,7 +449,6 @@
       "missingFields": "Niet alle verplichte velden zijn ingevuld.",
       "error": "Er is een fout opgetreden. Probeer het opnieuw of neem contact met ons op via",
       "messageSent": "Je bericht is verzonden!",
-      "rentalSent": "Je huuraanvraag is verzonden!",
       "quoteSent": "Je configuratie is verzonden!",
       "spam": "Niets ontvangen? Controleer je spammap of neem opnieuw contact met ons op via"
     }
