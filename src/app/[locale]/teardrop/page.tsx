@@ -30,7 +30,7 @@ export default function Page() {
 
   const productDescriptions = [
     '/teardrop/kitchen.JPG',
-    '/teardrop/interior.JPG',
+    '/teardrop/interior_bed.jpg',
   ];
 
   const advantages = [
