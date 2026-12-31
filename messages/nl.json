@@ -296,12 +296,14 @@
       },
       "bento": {
         "title": "Wat het verschil maakt",
-        "monocoque": "Monocoque",
-        "crutches": "Uitdraaisteunen",
-        "hitch": "Weber-koppeling",
-        "mosquitoNet": "Muggengaas",
         "openings": "Openingen",
-        "bikeCamper": "Fietscaravan"
+        "parkingBrake": "Parkeerrem",
+        "table": "Monocoque",
+        "wheel": "Versterkte wielen",
+        "solarPanel": "Zonnepaneel",
+        "light": "Verlichting",
+        "storage": "Opbergruimte",
+        "crutches": "Uitdraaisteunen"
       }
     }
   },

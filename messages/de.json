@@ -296,12 +296,14 @@
       },
       "bento": {
         "title": "Was den Unterschied macht",
-        "monocoque": "Monocoque",
-        "crutches": "Stützfüße",
-        "hitch": "Weber-Kupplung",
-        "mosquitoNet": "Moskitonetz",
         "openings": "Öffnungen",
-        "bikeCamper": "Bike Camper"
+        "parkingBrake": "Feststellbremse",
+        "table": "Monocoque",
+        "wheel": "Verstärkte Räder",
+        "solarPanel": "Solarmodul",
+        "light": "Beleuchtung",
+        "storage": "Stauraum",
+        "crutches": "Stützfüße"
       }
     }
   },
