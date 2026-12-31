@@ -6,12 +6,34 @@ Le site sert à obtenir des demandes (devis, location, contact). Il n'y a ni pai
 
 ⚠️ Ce repo est **public** : pas de secret ni de donnée client dans le code, les commits ou ce fichier.
 
-## Mise en production
+## Flow obligatoire : préversion, validation, publication
 
-- **Un push sur `main` part directement en production** (Vercel, équipe `nirvana-van`, projet `nirvana-van`). Il n'y a ni CI ni tests automatiques.
-- Avant de pousser : vérifier le résultat avec `yarn dev`, puis lancer `yarn build` (vérifie aussi les types et le lint).
-- Un prix ou un texte peut aller directement sur `main`. Pour un changement plus gros, passer par une branche.
-- `origin/develop` est une vieille branche de 2024, entièrement contenue dans `main`. Ne pas s'en servir.
+**Ne jamais commiter ni pousser directement sur `main`.** Tout ce qui arrive sur `main` est en ligne 2 minutes plus tard, sans relecture ni tests automatiques. Ce flow s'applique à toute modification du site, même un mot ou un prix.
+
+1. **Comprendre.** Reformuler la demande en une phrase. S'il manque une info (prix, dimension, modèle concerné), la demander. Ne jamais l'inventer.
+2. **Créer une branche** depuis la dernière version de `main` : `git fetch origin && git switch -c modif/nom-court origin/main`.
+3. **Modifier** le strict nécessaire, puis lancer `yarn build`.
+4. **Pousser la branche et ouvrir une pull request** vers `main`. Relire le diff : seules les lignes prévues doivent avoir changé.
+5. **Attendre la préversion** (environ 2 minutes). Vercel la crée tout seul pour chaque branche. Vérifier qu'elle est « Ready » avec le connecteur Vercel ou dans le commentaire de Vercel sur la pull request.
+6. **Envoyer le lien de préversion**, directement sur la page modifiée, avec la liste de ce qu'il faut vérifier. Puis **s'arrêter et attendre la réponse**.
+7. Selon la réponse :
+   - **correction demandée** : la faire sur la même branche, puis renvoyer le lien ;
+   - **« je publie »** : fusionner la pull request, vérifier que le déploiement de production est « Ready », puis donner le lien de la page en ligne ;
+   - **abandon** : fermer la pull request sans la fusionner.
+
+Règles :
+
+- La demande de départ ne vaut pas validation. Ne fusionner qu'après un « je publie » (ou équivalent clair) donné **après** l'envoi de la préversion, et pour cette modification seulement.
+- Une modification par branche. Ne pas réutiliser une branche déjà fusionnée.
+- Si un déploiement échoue, le site en ligne ne bouge pas : expliquer l'erreur simplement et corriger sur la branche.
+- Pour revenir en arrière : `git revert` du commit sur une nouvelle branche, puis le même flow.
+- Les préversions demandent d'être connecté à Vercel avec un compte membre de l'équipe `nirvana-van`.
+- Les formulaires d'une préversion envoient de **vrais e-mails** : le rappeler avant d'en faire tester un.
+- Parler en français, simplement, sans jargon.
+
+## Hébergement
+
+Vercel, équipe `nirvana-van`, projet `nirvana-van`, branche de production `main`. `origin/develop` est une vieille branche de 2024, entièrement contenue dans `main` : ne pas s'en servir.
 
 ## Commandes
 
@@ -31,16 +53,16 @@ yarn format:fix   # prettier
 
 Next.js 14 (App Router), React 18, TypeScript, Tailwind + MUI, next-intl, framer-motion.
 
-| Sujet                                   | Où                                                                                            |
-| --------------------------------------- | --------------------------------------------------------------------------------------------- |
-| Catalogue, options et **prix**          | `src/products/products.ts`                                                                    |
-| Couleurs RAL                            | `src/products/ralColors.ts`                                                                   |
-| Textes (fr, en, de)                     | `messages/*.json`                                                                             |
-| Pages                                   | `src/app/[locale]/` : accueil, `teardrop`, `bike-camper`, `configurator`, `rental`, `contact` |
-| Envoi des formulaires                   | `src/app/api/{quote,rental,contact}/route.ts`                                                 |
-| Bandeau d'annonce                       | texte dans `src/utils/bannerMessage.ts`, lien et logo dans `src/app/[locale]/page.tsx`        |
-| Scripts tiers (GTM, GA, widget AutoHub) | `src/app/[locale]/layout.tsx`                                                                 |
-| Mentions légales, CGV, confidentialité  | `public/legals/` (docx + pdf)                                                                 |
+| Sujet                                                 | Où                                                                                                                                                                                   |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Catalogue, options et **prix**                        | `src/products/products.ts`                                                                                                                                                           |
+| Couleurs RAL                                          | `src/products/ralColors.ts`                                                                                                                                                          |
+| Textes (fr, en, de)                                   | `messages/*.json`                                                                                                                                                                    |
+| Pages                                                 | `src/app/[locale]/` : accueil, `teardrop`, `bike-camper`, `configurator`, `rental`, `contact`                                                                                        |
+| Envoi des formulaires                                 | `src/app/api/{quote,rental,contact}/route.ts`                                                                                                                                        |
+| Bandeau d'annonce (retiré de l'accueil le 31/12/2026) | composant `src/components/navigation/AnnouncementBanner.tsx`, texte dans `src/utils/bannerMessage.ts` ; exemple d'utilisation dans le commit `0701e77` (`src/app/[locale]/page.tsx`) |
+| Scripts tiers (GTM, GA, widget AutoHub)               | `src/app/[locale]/layout.tsx`                                                                                                                                                        |
+| Mentions légales, CGV, confidentialité                | `public/legals/` (docx + pdf)                                                                                                                                                        |
 
 ## Catalogue et configurateur
 
