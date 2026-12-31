@@ -90,7 +90,7 @@ export const products: IProduct[] = [
               {
                 key: 'convertible_interior',
                 price: 350,
-                // picture: 'convertible_interior.JPG',
+                picture: 'convertible_interior.JPG',
               },
             ],
           },
