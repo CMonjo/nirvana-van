@@ -40,7 +40,15 @@ const BentoItem = ({ className, ...rest }: BentoItemProps) => {
   );
 };
 
-const BentoImage = ({ url, text }: { url: string; text?: string }) => {
+const BentoImage = ({
+  url,
+  text,
+  position = '',
+}: {
+  url: string;
+  text?: string;
+  position?: string;
+}) => {
   return (
     <div className='relative h-full w-full items-center justify-center rounded-3xl '>
       {text ? (
@@ -48,7 +56,12 @@ const BentoImage = ({ url, text }: { url: string; text?: string }) => {
           <Typography variant='h2-acorn'>{text}</Typography>
         </div>
       ) : null}
-      <Image fill src={url} alt={url} className='rounded-lg object-cover' />
+      <Image
+        fill
+        src={url}
+        alt={url}
+        className={`rounded-lg object-cover ${position}`}
+      />
     </div>
   );
 };
