@@ -94,7 +94,7 @@ function Partners() {
         <Typography className='text-center text-dark-lighter' variant='caption'>
           {tPage('title')}
         </Typography>
-        <div className='flex flex-wrap items-center justify-center gap-4 md:gap-8'>
+        <div className='grid grid-cols-3 place-items-center gap-x-6 gap-y-6 pt-4 md:grid-cols-4 md:gap-x-16 md:gap-y-8 lg:grid-cols-6'>
           {partners.map((partner) => (
             <LinkWrapper key={partner.name} href={partner.link} target='_blank'>
               <Tooltip content={partner.name} position='top'>
