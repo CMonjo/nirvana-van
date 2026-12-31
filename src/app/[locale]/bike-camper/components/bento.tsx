@@ -12,11 +12,11 @@ export default function Bento() {
 
   const items = [
     {
-      image: '/bike-camper/bento/felt_finish.jpeg',
+      image: '/bike-camper/bento/fenetre.jpg',
       title: t('openings'),
     },
     {
-      image: '/bike-camper/bento/table.JPG',
+      image: '/bike-camper/bento/monocoque.jpg',
       title: t('table'),
     },
     {
@@ -32,7 +32,7 @@ export default function Bento() {
       title: t('solarPanel'),
     },
     {
-      image: '/bike-camper/bento/crutches.jpeg',
+      image: '/bike-camper/bento/bequilles.jpg',
       title: t('crutches'),
     },
     {
