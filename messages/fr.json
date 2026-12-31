@@ -36,7 +36,7 @@
       },
       "story": {
         "title": "Bienvenue dans mon atelier !",
-        "text1": "C'est dans le sud de la France que je conçois et fabrique, depuis plus deux ans, des mini-caravanes uniques. Mon approche artisanale me tient à cœur: de la première esquisse aux derniers ajustements, chaque détail est réalisé à la main et continuellement affiné pour offrir une mini-caravane 100 % fait maison.",
+        "text1": "C'est dans le sud de la France que je conçois et fabrique, depuis plus de deux ans, des mini-caravanes uniques. Mon approche artisanale me tient à cœur : de la première esquisse aux derniers ajustements, chaque détail est réalisé à la main et continuellement affiné pour offrir une mini-caravane 100 % faite maison.",
         "text2": "Si vous souhaitez discuter d'un projet ou découvrir de près le processus de fabrication, je serai ravi de vous accueillir !"
       },
       "socials": {
@@ -52,7 +52,7 @@
       "onDemand": "Sur demande",
       "soldOut": "En rupture",
       "selected": "Sélectionné",
-      "subtitle": "Créer la caravane de vos rêves",
+      "subtitle": "Créez la caravane de vos rêves",
       "receiveEmailQuote": "Recevez votre configuration par email !",
       "basket": {
         "yourConfiguration": "Votre configuration",
@@ -73,9 +73,9 @@
         "braked_axle_750kg": "Essieu freiné 750 kg",
         "chassis": "Châssis",
         "stabilizer_legs": "Béquilles stabilisatrices",
-        "rounded_fenders": "Gardes boue arrondis",
+        "rounded_fenders": "Garde-boue arrondis",
         "spare_wheel": "Roue de secours",
-        "electricity": "Electricité",
+        "electricity": "Électricité",
         "electric_installation": "Installation électrique",
         "battery": "Batterie",
         "solar_panel": "Panneau solaire",
@@ -87,7 +87,7 @@
         "dishes": "Vaisselle",
         "stove": "Réchaud",
         "shower": "Douchette",
-        "exterior": "Exterieur",
+        "exterior": "Extérieur",
         "rear_awning": "Auvent arrière",
         "side_awning": "Auvent latéral",
         "awning": "Auvent",
@@ -95,13 +95,13 @@
         "equipments": "Équipements",
         "roof_bars": "Barres de toit",
         "arrow_chest": "Coffre de flèche",
-        "bike_rack": "Porte vélo",
+        "bike_rack": "Porte-vélo",
         "roof_tent": "Tente de toit",
         "built-in": "Aménagement",
         "front_and_rear_closets": "Placards avant et arrière",
         "no_closets": "Pas de placards",
         "opening": "Ouverture",
-        "two_side_doors": "Deux portes latérale et une arrière",
+        "two_side_doors": "Deux portes latérales et une arrière",
         "one_side_door": "Une seule porte latérale",
         "no_rear_door": "Pas de porte arrière",
         "options": "Options",
@@ -181,11 +181,11 @@
         },
         "2": {
           "title": "Intérieur confortable",
-          "content": "Lit de 132 x 190 cm\nPrises 220 v et USB\nÉclairage LED\nLanterneau et fenêtres\nRideaux occultants\nRangements\nTablette rétractable"
+          "content": "Lit de 132 x 190 cm\nPrises 220 V et USB\nÉclairage LED\nLanterneau et fenêtres\nRideaux occultants\nRangements\nTablette rétractable"
         },
         "3": {
           "title": "Blabla",
-          "content": "Châssis acier galvanisé\nFaisceau 7 broches\nPoids à vide 400 kg\nPTAC 500, 600 ou 750 kg\nDimensions :355 x 183 cm\nHauteur : 174 cm\nEssieu freiné sur option\nPrise 220 v extérieur"
+          "content": "Châssis acier galvanisé\nFaisceau 7 broches\nPoids à vide 400 kg\nPTAC 500, 600 ou 750 kg\nDimensions : 355 x 183 cm\nHauteur : 174 cm\nEssieu freiné sur option\nPrise 220 V extérieur"
         }
       },
       "productSpecification": {
@@ -199,7 +199,7 @@
           "value": "174 cm"
         },
         "3": {
-          "title": "Largueur",
+          "title": "Largeur",
           "value": "183 cm"
         },
         "4": {
@@ -219,7 +219,7 @@
         "materials": "Matériaux",
         "openings": "Ouvertures",
         "insulation": "Isolation naturelle",
-        "aluminum": "Parrois aluminium",
+        "aluminum": "Parois aluminium",
         "storage": "Rangements"
       },
       "ctaSection": {
@@ -232,15 +232,15 @@
       },
       "story": {
         "title": "Une nouvelle façon de voyager à vélo",
-        "description": "Pour une escapade de quelques jours ou un long périple, notre caravane vélo vous accompagne partout.<br/>Facile à tracter, conçue pour une mise en place rapide et sans contrainte, elle vous offre un abri fiable et confortable à chaque étape.<br/><br/>Concentrez-vous sur l'essentiel : pédalez en toute liberté et vivre l'aventure au plus près de la nature."
+        "description": "Pour une escapade de quelques jours ou un long périple, notre caravane vélo vous accompagne partout.<br/>Facile à tracter, conçue pour une mise en place rapide et sans contrainte, elle vous offre un abri fiable et confortable à chaque étape.<br/><br/>Concentrez-vous sur l'essentiel : pédalez en toute liberté et vivez l'aventure au plus près de la nature."
       },
       "video": {
-        "title": "La Caravane Vélo en action!",
+        "title": "La Caravane Vélo en action !",
         "left": "La Caravane Vélo",
-        "right": "En action!"
+        "right": "En action !"
       },
       "history": {
-        "title": "Un projet qui nous tient à coeur",
+        "title": "Un projet qui nous tient à cœur",
         "description": "Après avoir révolutionné le voyage en voiture avec nos Teardrops, nous avons lancé la caravane vélo au printemps 2025 pour offrir la même liberté aux cyclotouristes. Après plusieurs prototypes et tests sur le terrain, nous avons conçu une mini-caravane légère, robuste et ergonomique, adaptée aux longues distances.",
         "missionTitle": "Notre mission ?",
         "mission": "Rendre le cyclotourisme plus accessible et confortable que jamais, sans compromis sur la simplicité et le plaisir du voyage."
@@ -260,7 +260,7 @@
         },
         "3": {
           "title": "Sécurité",
-          "description": "Avec la porte qui se ferme à clé, vos affaires et vous même êtes en sécurité."
+          "description": "Avec la porte qui se ferme à clé, vos affaires et vous-même êtes en sécurité."
         },
         "4": {
           "title": "Légèreté",
@@ -405,7 +405,7 @@
       "answer1": "Non, aucun permis supplémentaire n'est nécessaire pour tracter une Teardrop dont le PTAC se situe entre 500 et 750 kg. Cependant, veillez à ce que le PTAC combiné de la caravane et du véhicule tracteur ne dépasse pas 3 500 kg, sans quoi une formation spécifique (B96) sera requise.",
       "question2": "La Teardrop peut-elle être tractée par n'importe quel véhicule ?",
       "answer2": "Grâce à son faible poids, la Teardrop peut être tractée par la plupart des voitures. Pour en être certain, référez-vous aux données constructeur de votre véhicule ou vérifiez votre carte grise : soustrayez la ligne F2 à la ligne F3, le résultat doit être supérieur ou égal à 500 kg.",
-      "question3": " Proposez-vous un service après-vente ?",
+      "question3": "Proposez-vous un service après-vente ?",
       "answer3": "Oui, nos caravanes sont garanties 2 ans. Nous offrons également un suivi personnalisé pour toute réparation, modification ou question technique après l'achat.",
       "question4": "Peut-on visiter votre atelier ?",
       "answer4": "Bien sûr ! Nous serons ravis de vous accueillir. Prenez rendez-vous via notre formulaire de contact pour organiser votre visite.",
@@ -421,7 +421,7 @@
       "answer1": "La plupart du temps, oui. Si votre vélo possède des caractéristiques particulières, nous pouvons concevoir une fixation sur mesure. N'hésitez pas à nous contacter.",
       "question2": "Est-ce que je peux me la faire livrer ?",
       "answer2": "Oui, la livraison est possible. Contactez-nous pour connaître les modalités en fonction de votre localisation.",
-      "question3": "Où est-ce possible de dormir avec ?",
+      "question3": "Où est-il possible de dormir avec ?",
       "answer3": "La caravane peut être utilisée partout où le bivouac est autorisé. Renseignez-vous sur la réglementation locale : en général, vous pouvez vous installer dans la nature pour une nuit, à condition de respecter l'environnement.",
       "question4": "Proposez-vous un service après-vente ?",
       "answer4": "Oui, toutes nos caravanes sont garanties 2 ans. Nous assurons également un suivi en cas de besoin.",
