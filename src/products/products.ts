@@ -3,7 +3,7 @@ import { IModel, IProduct, IProductConfig, SelectedOption } from './types';
 export const products: IProduct[] = [
   {
     key: 'teardrop',
-    image: '/models/teardrop.png',
+    image: '/teardrop/card.jpg',
     color: 'orange',
     basePrice: 12300,
     faqLength: 6,
