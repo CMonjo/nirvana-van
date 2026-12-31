@@ -40,7 +40,7 @@
         "text2": "Wenn Sie ein Projekt besprechen oder den Herstellungsprozess aus nächster Nähe sehen möchten, freue ich mich auf Ihren Besuch!"
       },
       "socials": {
-        "title": "Teile deine Abenteuer"
+        "title": "Teilen Sie Ihre Abenteuer"
       }
     },
     "configurator": {
@@ -53,7 +53,7 @@
       "soldOut": "Ausverkauft",
       "selected": "Ausgewählt",
       "subtitle": "Stellen Sie sich den Caravan Ihrer Träume zusammen",
-      "receiveEmailQuote": "Erhalte deine Konfiguration per E-Mail!",
+      "receiveEmailQuote": "Erhalten Sie Ihre Konfiguration per E-Mail!",
       "basket": {
         "yourConfiguration": "Ihre Konfiguration",
         "receiveQuote": "Konfiguration per E-Mail senden",
@@ -84,7 +84,7 @@
         "water_point": "Wasseranschluss",
         "electric_cooler": "Elektrische Kühlbox",
         "convertible_interior": "Umbaubarer Innenraum",
-        "dishes": "Gerichte",
+        "dishes": "Geschirr",
         "stove": "Kocher",
         "shower": "Handdusche",
         "exterior": "Außen",
@@ -108,16 +108,16 @@
         "dish_kit": "Küchenset (Kocher, Geschirr, Besteck)",
         "mattress": "Matratze",
         "blackout_mosquito_net": "Verdunkelungsvorhang + Moskitonetz",
-        "battery_250wh": "250Wh Batterie",
-        "battery_572wh": "572Wh Batterie",
-        "battery_858Wh": "858Wh Batterie",
-        "solar_panel_105w": "105W Solarmodul",
-        "solar_panel_190w": "190W Solarmodul",
+        "battery_250wh": "250-Wh-Batterie",
+        "battery_572wh": "572-Wh-Batterie",
+        "battery_858Wh": "858-Wh-Batterie",
+        "solar_panel_105w": "105-W-Solarmodul",
+        "solar_panel_190w": "190-W-Solarmodul",
         "openings": "Öffnungen",
         "ventilation": "Belüftung",
         "porthole": "Bullauge",
-        "opening_window_500x300": "Öffnendes Fenster 500 x 300",
-        "weber_hitch": "Weber Anhängerkupplung",
+        "opening_window_500x300": "Zu öffnendes Fenster 500 x 300",
+        "weber_hitch": "Weber-Anhängerkupplung",
         "parking_brake": "Feststellbremse",
         "reflectors": "Reflektoren",
         "storage_hooks": "Aufbewahrungshaken",
@@ -144,11 +144,11 @@
       },
       "story": {
         "title": "Alles dabei – einfach anhängen und losfahren.",
-        "description": "Entdecken Sie die Teardrop: der kompakte, leichte Caravan für entspannte Reisen mit echtem Komfort.<br/><br/>Dank ihres stilvollen Designs, dem minimalen Pflegeaufwand und ohne technische Sorgen wird jede Fahrt zum Vergnügen.<br/>Ihr gemütliches Nest ist immer startbereit – für Auszeiten, wann und wo Sie wollen."
+        "description": "Entdecken Sie die Teardrop: den kompakten, leichten Caravan für entspannte Reisen mit echtem Komfort.<br/><br/>Dank ihres stilvollen Designs, des minimalen Pflegeaufwands und ohne technische Sorgen wird jede Fahrt zum Vergnügen.<br/>Ihr gemütliches Nest ist immer startbereit – für Auszeiten, wann und wo Sie wollen."
       },
       "video": {
-        "title": "Der Teardrop in Aktion!",
-        "left": "Der Teardrop",
+        "title": "Die Teardrop in Aktion!",
+        "left": "Die Teardrop",
         "right": "In Aktion!"
       },
       "productAdvantages": {
@@ -232,7 +232,7 @@
       },
       "story": {
         "title": "Eine neue Art zu reisen – mit dem Fahrrad",
-        "description": "Ob Kurztrip oder große Tour: Unser Fahrrad-Wohnwagen begleitet Sie überall hin.Leicht zu ziehen, schnell aufgebaut und zuverlässig – Ihr gemütliches Zuhause für unterwegs. Konzentrieren Sie sich auf das Wesentliche: Radeln Sie frei und erleben Sie die Natur hautnah."
+        "description": "Ob Kurztrip oder große Tour: Unser Fahrrad-Wohnwagen begleitet Sie überall hin. Leicht zu ziehen, schnell aufgebaut und zuverlässig – Ihr gemütliches Zuhause für unterwegs. Konzentrieren Sie sich auf das Wesentliche: Radeln Sie frei und erleben Sie die Natur hautnah."
       },
       "video": {
         "title": "Der Bike Camper in Aktion!",
@@ -320,9 +320,9 @@
   },
   "actions": {
     "contactUs": "Kontaktieren Sie uns",
-    "configureMy": "Konfigurieren Sie meinen",
-    "configureMyTrailer": "Konfigurieren Sie meinen Anhänger",
-    "iWantRent": "Ich möchte ausprobieren!",
+    "configureMy": "Konfigurieren Sie Ihre",
+    "configureMyTrailer": "Meinen Anhänger konfigurieren",
+    "iWantRent": "Ich möchte sie ausprobieren!",
     "discover": "Entdecken",
     "configure": "Konfigurieren",
     "rent": "Mieten"
@@ -364,7 +364,7 @@
             "shellMaterials": "Glasfaser",
             "chassisMaterials": "Aluminium",
             "insulation": "Extrudiertes Polystyrol 20 mm",
-            "interiorFinish": "Feutrine",
+            "interiorFinish": "Filz",
             "externalDimensions": "208 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "54 kg"
@@ -407,7 +407,7 @@
     "blackAndWhite": "Schwarz / Weiß"
   },
   "faq": {
-    "otherQuestions": "Noch Fragen? Schreiben Sie uns gern – Kontakt aufnehmen, wir freuen uns auf Sie!",
+    "otherQuestions": "Noch Fragen? Schreiben Sie uns gern – wir freuen uns auf Sie!",
     "teardrop": {
       "question1": "Brauche ich einen speziellen Führerschein für eine Teardrop?",
       "answer1": "Nein, für eine Teardrop mit einem zulässigen Gesamtgewicht (zGG) zwischen 500 und 750 kg ist kein zusätzlicher Führerschein erforderlich. Achten Sie nur darauf, dass das kombinierte zGG von Fahrzeug und Anhänger 3.500 kg nicht übersteigt – sonst ist eine B96-Erweiterung notwendig.",
@@ -421,13 +421,13 @@
       "answer5": "Die durchschnittliche Fertigungszeit beträgt ca. zwei Monate, je nach aktueller Auftragslage kann es etwas länger dauern.",
       "question6": "Sind Teardrops für alle Jahreszeiten geeignet?",
       "answer6": "Ja – die Teardrop ist für Komfort bei jedem Wetter gebaut. Die Außenküche ist bei schönem Wetter besonders angenehm, aber die gut isolierte Kabine sorgt das ganze Jahr über für gemütliche Nächte.",
-      "question7": "Kann man einen Teardrop vor dem Kauf testen?",
+      "question7": "Kann man eine Teardrop vor dem Kauf testen?",
       "answer7": "Ja, wir bieten Besichtigungen und Probefahrten in unserer Werkstatt in Montpellier an. Kontaktieren Sie uns für einen Termin!"
     },
     "bike-camper": {
-      "question1": "Passt die Caravan an jedes Fahrrad?",
+      "question1": "Passt der Caravan an jedes Fahrrad?",
       "answer1": "In den meisten Fällen: ja! Wenn Ihr Fahrrad besondere Eigenschaften hat, bauen wir gern eine maßgeschneiderte Kupplung. Kontaktieren Sie uns einfach.",
-      "question2": "Kann die Caravan geliefert werden?",
+      "question2": "Kann der Caravan geliefert werden?",
       "answer2": "Ja, eine Lieferung ist möglich. Melden Sie sich bei uns, um die Details für Ihren Standort zu erfahren.",
       "question3": "Wo darf man damit übernachten?",
       "answer3": "Überall dort, wo Wildcampen erlaubt ist. Informieren Sie sich über die örtlichen Regeln – meist ist eine Übernachtung in der Natur erlaubt, solange man die Umwelt respektiert.",
@@ -435,8 +435,8 @@
       "answer4": "Ja, alle unsere Caravans haben 2 Jahre Garantie. Und wir stehen Ihnen bei Fragen oder Reparaturen jederzeit zur Seite.",
       "question5": "Wie lange dauert die Herstellung?",
       "answer5": "Je nach Saison und gewünschter Ausstattung dauert es in der Regel 2 bis 6 Wochen. Kontaktieren Sie uns für eine genauere Einschätzung.",
-      "question6": "Kann ich die Caravan auch mit einem normalen Fahrrad ziehen?",
-      "answer6": "Ja, sie ist dafür konzipiert. Bei längeren Strecken oder in hügeligem Gelände ist ein E-Bike jedoch bequemer.",
+      "question6": "Kann ich den Caravan auch mit einem normalen Fahrrad ziehen?",
+      "answer6": "Ja, er ist dafür konzipiert. Bei längeren Strecken oder in hügeligem Gelände ist ein E-Bike jedoch bequemer.",
       "question7": "Sind die Fahrrad-Caravans das ganze Jahr nutzbar?",
       "answer7": "Ja – sie bieten guten Schutz bei Kälte. Bei sehr niedrigen Temperaturen empfehlen wir warme Decken oder Schlafsäcke. Im Sommer sorgen Lüftungsöffnungen für frische Luft."
     }
@@ -459,7 +459,7 @@
     "status": {
       "loading": "Lädt …",
       "invalidDate": "Ungültiges Datum",
-      "dateRange": "Datum muss zwischen heute und innerhalb von 365 Tagen liegen",
+      "dateRange": "Das Datum muss zwischen heute und in 365 Tagen liegen",
       "dateStartBeforeEnd": "Startdatum muss mindestens 1 Tag vor dem Enddatum liegen",
       "dateStartAfterEnd": "Startdatum muss vor dem Enddatum liegen",
       "dateEndBeforeStart": "Enddatum muss mindestens 1 Tag nach dem Startdatum liegen",

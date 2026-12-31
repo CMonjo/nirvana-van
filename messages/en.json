@@ -97,7 +97,7 @@
         "arrow_chest": "Drawbar box",
         "bike_rack": "Bike rack",
         "roof_tent": "Roof tent",
-        "built-in": "Built In",
+        "built-in": "Built-in",
         "front_and_rear_closets": "Front and rear cupboards",
         "no_closets": "No cupboards",
         "opening": "Opening",
@@ -136,7 +136,7 @@
     "rental": {
       "title": "Rental request",
       "leaveFrom": "I wish to leave...",
-      "myInformations": "My informations"
+      "myInformations": "My information"
     },
     "teardrop": {
       "hero": {
@@ -241,7 +241,7 @@
       },
       "history": {
         "title": "A project close to our hearts",
-        "description": "After revolutionising car travel with our Teardrops, we launched the bike camper in spring 2025 to bring the same freedom to cycle-tourists. After several prototypes and field tests, we designed a light, robust and ergonomic mini-caravan suited to long distances.",
+        "description": "After revolutionising car travel with our Teardrops, we launched the bike camper in spring 2025 to bring the same freedom to cycle tourists. After several prototypes and field tests, we designed a light, robust and ergonomic mini-caravan suited to long distances.",
         "missionTitle": "Our mission?",
         "mission": "Make cycle touring more accessible and comfortable than ever, without compromising on simplicity and the joy of travel."
       },
@@ -260,7 +260,7 @@
         },
         "3": {
           "title": "Safety",
-          "description": "Lockable door keeps you and your belongings safe, wherever you are."
+          "description": "A lockable door keeps you and your belongings safe, wherever you are."
         },
         "4": {
           "title": "Lightweight",
