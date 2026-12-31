@@ -2,7 +2,7 @@
 
 Site vitrine de Nirvana Van, fabricant artisanal de mini-caravanes : https://nirvana-van.com
 
-Le site sert à obtenir des demandes (devis, location, contact). Il n'y a ni paiement en ligne, ni base de données, ni espace client.
+Le site sert à obtenir des demandes (devis, contact). Il n'y a ni paiement en ligne, ni base de données, ni espace client.
 
 ⚠️ Ce repo est **public** : pas de secret ni de donnée client dans le code, les commits ou ce fichier.
 
@@ -58,8 +58,8 @@ Next.js 14 (App Router), React 18, TypeScript, Tailwind + MUI, next-intl, framer
 | Catalogue, options et **prix**                        | `src/products/products.ts`                                                                                                                                                           |
 | Couleurs RAL                                          | `src/products/ralColors.ts`                                                                                                                                                          |
 | Textes (fr, en, de, nl)                                   | `messages/*.json`                                                                                                                                                                    |
-| Pages                                                 | `src/app/[locale]/` : accueil, `teardrop`, `bike-camper`, `configurator`, `rental`, `contact`                                                                                        |
-| Envoi des formulaires                                 | `src/app/api/{quote,rental,contact}/route.ts`                                                                                                                                        |
+| Pages                                                 | `src/app/[locale]/` : accueil, `teardrop`, `bike-camper`, `configurator`, `contact`                                                                                                  |
+| Envoi des formulaires                                 | `src/app/api/{quote,contact}/route.ts`                                                                                                                                               |
 | Bandeau d'annonce (retiré de l'accueil le 31/12/2026) | composant `src/components/navigation/AnnouncementBanner.tsx`, texte dans `src/utils/bannerMessage.ts` ; exemple d'utilisation dans le commit `0701e77` (`src/app/[locale]/page.tsx`) |
 | Scripts tiers (GTM, GA, widget AutoHub)               | `src/app/[locale]/layout.tsx`                                                                                                                                                        |
 | Mentions légales, CGV, confidentialité                | `public/legals/` (docx + pdf)                                                                                                                                                        |
@@ -79,7 +79,7 @@ Tout texte ajouté va dans les **quatre** fichiers `fr`, `en`, `de`, `nl`, avec 
 ## E-mails (Brevo)
 
 - Variable : `BREVO_API_KEY` (définie dans Vercel pour les trois environnements).
-- Le devis utilise le template Brevo n° 2 et part deux fois : au client et à `contact@nirvana-van.com`. Location et contact partent seulement en interne.
+- Le devis utilise le template Brevo n° 2 et part deux fois : au client et à `contact@nirvana-van.com`. Le formulaire de contact part seulement en interne.
 - ⚠️ La même clé sert partout : avec elle, un formulaire testé en local ou en préversion envoie un **vrai e-mail**. Sans elle, l'envoi renvoie une erreur 500, c'est normal.
 
 ## Domaine

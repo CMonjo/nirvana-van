@@ -133,11 +133,6 @@
       "phone": "Téléphone",
       "address": "Adresse"
     },
-    "rental": {
-      "title": "Demande de location",
-      "leaveFrom": "Je souhaite partir...",
-      "myInformations": "Mes informations"
-    },
     "teardrop": {
       "hero": {
         "title": "Teardrop"
@@ -221,9 +216,6 @@
         "insulation": "Isolation naturelle",
         "aluminum": "Parois aluminium",
         "storage": "Rangements"
-      },
-      "ctaSection": {
-        "title": "Location remboursée en cas d'achat"
       }
     },
     "bike-camper": {
@@ -312,7 +304,6 @@
     "teardrop": "Teardrop",
     "bike-camper": "Caravane Vélo",
     "configurator": "Configurateur",
-    "rental": "Location",
     "contact": "Contact",
     "legalNotice": "Mentions légales",
     "cgv": "CGV",
@@ -322,10 +313,8 @@
     "contactUs": "Nous contacter",
     "configureMy": "Configurer ma",
     "configureMyTrailer": "Configurer ma caravane",
-    "iWantRent": "Je veux la louer",
     "discover": "Découvrir",
-    "configure": "Configurer",
-    "rent": "Louer"
+    "configure": "Configurer"
   },
   "products": {
     "teardrop": {
@@ -460,7 +449,6 @@
       "missingFields": "Des champs obligatoires n'ont pas été remplis.",
       "error": "Une erreur est survenue. Veuillez réessayer ou nous contacter à",
       "messageSent": "Votre message a été envoyé avec succès !",
-      "rentalSent": "Votre demande de location a été envoyée avec succès !",
       "quoteSent": "Votre configuration a été envoyée avec succès !",
       "spam": "Rien reçu ? Pensez à vérifier vos spams ou nous recontacter à"
     }

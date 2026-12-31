@@ -133,11 +133,6 @@
       "phone": "Phone",
       "address": "Address"
     },
-    "rental": {
-      "title": "Rental request",
-      "leaveFrom": "I wish to leave...",
-      "myInformations": "My information"
-    },
     "teardrop": {
       "hero": {
         "title": "Teardrop"
@@ -221,9 +216,6 @@
         "insulation": "Natural insulation",
         "aluminum": "Aluminium panels",
         "storage": "Storage"
-      },
-      "ctaSection": {
-        "title": "Rental refunded in case of purchase"
       }
     },
     "bike-camper": {
@@ -312,7 +304,6 @@
     "teardrop": "Teardrop",
     "bike-camper": "Bike Camper",
     "configurator": "Configurator",
-    "rental": "Rental",
     "contact": "Contact",
     "legalNotice": "Legal notice",
     "cgv": "T&C",
@@ -322,10 +313,8 @@
     "contactUs": "Contact us",
     "configureMy": "Build my",
     "configureMyTrailer": "Build my trailer",
-    "iWantRent": "I want to try it!",
     "discover": "Discover",
-    "configure": "Configure",
-    "rent": "Rent"
+    "configure": "Configure"
   },
   "products": {
     "teardrop": {
@@ -460,7 +449,6 @@
       "missingFields": "Required fields are missing.",
       "error": "An error occurred. Please try again or contact us at",
       "messageSent": "Your message has been sent successfully!",
-      "rentalSent": "Your rental request has been sent successfully!",
       "quoteSent": "Your configuration has been sent successfully!",
       "spam": "If you haven't received anything, please check your spam or contact us at"
     }

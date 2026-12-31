@@ -133,11 +133,6 @@
       "phone": "Telefon",
       "address": "Adresse"
     },
-    "rental": {
-      "title": "Mietanfrage",
-      "leaveFrom": "Ich möchte losfahren …",
-      "myInformations": "Meine Daten"
-    },
     "teardrop": {
       "hero": {
         "title": "Teardrop"
@@ -221,9 +216,6 @@
         "insulation": "Natürliche Isolierung",
         "aluminum": "Aluminiumplatten",
         "storage": "Stauraum"
-      },
-      "ctaSection": {
-        "title": "Mietpreis wird beim Kauf angerechnet"
       }
     },
     "bike-camper": {
@@ -312,7 +304,6 @@
     "teardrop": "Teardrop",
     "bike-camper": "Bike Camper",
     "configurator": "Konfigurator",
-    "rental": "Vermietung",
     "contact": "Kontakt",
     "legalNotice": "Impressum",
     "cgv": "AGB",
@@ -322,10 +313,8 @@
     "contactUs": "Kontaktieren Sie uns",
     "configureMy": "Konfigurieren Sie Ihre",
     "configureMyTrailer": "Meinen Anhänger konfigurieren",
-    "iWantRent": "Ich möchte sie ausprobieren!",
     "discover": "Entdecken",
-    "configure": "Konfigurieren",
-    "rent": "Mieten"
+    "configure": "Konfigurieren"
   },
   "products": {
     "teardrop": {
@@ -468,7 +457,6 @@
       "missingFields": "Pflichtfelder fehlen.",
       "error": "Es ist ein Fehler aufgetreten. Versuchen Sie es erneut oder kontaktieren Sie uns unter",
       "messageSent": "Ihre Nachricht wurde erfolgreich gesendet!",
-      "rentalSent": "Ihre Mietanfrage wurde erfolgreich gesendet!",
       "quoteSent": "Ihre Konfiguration wurde erfolgreich gesendet!",
       "spam": "Sollten Sie nichts erhalten haben, prüfen Sie bitte Ihren Spam-Ordner oder kontaktieren Sie uns unter"
     }

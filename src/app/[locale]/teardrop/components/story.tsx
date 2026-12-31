@@ -23,16 +23,6 @@ const Buttons = () => {
           {tAction('configureMy')} teardrop
         </Button>
       </Link>
-      <Link
-        href={{
-          pathname: '/rental',
-          query: { product: 'teardrop' },
-        }}
-      >
-        <Button variant='outlined' size='large' color='orange'>
-          {tAction('iWantRent')}
-        </Button>
-      </Link>
     </>
   );
 };

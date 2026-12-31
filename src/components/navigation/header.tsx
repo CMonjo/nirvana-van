@@ -92,14 +92,6 @@ export default function Header({
                 Value My Trade
               </Button>
             </a> */}
-            <Link href='/rental'>
-              <Button
-                color={headerFixed ? 'orange' : 'white'}
-                variant={headerFixed ? 'outlined' : 'filled'}
-              >
-                {t('rental')}
-              </Button>
-            </Link>
             <Link href='/contact'>
               <Button>{t('contact')}</Button>
             </Link>
