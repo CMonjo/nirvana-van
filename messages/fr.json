@@ -296,14 +296,12 @@
       },
       "bento": {
         "title": "Ce qui fait la différence",
+        "monocoque": "Monocoque",
+        "crutches": "Béquilles",
+        "hitch": "Attelage Weber",
+        "mosquitoNet": "Moustiquaire",
         "openings": "Ouvertures",
-        "parkingBrake": "Frein de stationnement",
-        "table": "Table",
-        "wheel": "Roues renforcées",
-        "solarPanel": "Panneau solaire",
-        "light": "Éclairage",
-        "storage": "Rangements",
-        "crutches": "Béquilles"
+        "bikeCamper": "Caravane Vélo"
       }
     }
   },

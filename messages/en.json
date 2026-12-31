@@ -296,14 +296,12 @@
       },
       "bento": {
         "title": "What makes the difference",
+        "monocoque": "Monocoque",
+        "crutches": "Stabiliser legs",
+        "hitch": "Weber hitch",
+        "mosquitoNet": "Mosquito net",
         "openings": "Openings",
-        "parkingBrake": "Parking brake",
-        "table": "Table",
-        "wheel": "Reinforced wheels",
-        "solarPanel": "Solar panel",
-        "light": "Lighting",
-        "storage": "Storage",
-        "crutches": "Stabiliser legs"
+        "bikeCamper": "Bike Camper"
       }
     }
   },
