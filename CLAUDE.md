@@ -57,7 +57,7 @@ Next.js 14 (App Router), React 18, TypeScript, Tailwind + MUI, next-intl, framer
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Catalogue, options et **prix**                        | `src/products/products.ts`                                                                                                                                                           |
 | Couleurs RAL                                          | `src/products/ralColors.ts`                                                                                                                                                          |
-| Textes (fr, en, de)                                   | `messages/*.json`                                                                                                                                                                    |
+| Textes (fr, en, de, nl)                                   | `messages/*.json`                                                                                                                                                                    |
 | Pages                                                 | `src/app/[locale]/` : accueil, `teardrop`, `bike-camper`, `configurator`, `rental`, `contact`                                                                                        |
 | Envoi des formulaires                                 | `src/app/api/{quote,rental,contact}/route.ts`                                                                                                                                        |
 | Bandeau d'annonce (retiré de l'accueil le 31/12/2026) | composant `src/components/navigation/AnnouncementBanner.tsx`, texte dans `src/utils/bannerMessage.ts` ; exemple d'utilisation dans le commit `0701e77` (`src/app/[locale]/page.tsx`) |
@@ -74,7 +74,7 @@ Next.js 14 (App Router), React 18, TypeScript, Tailwind + MUI, next-intl, framer
 
 ## Traductions
 
-Tout texte ajouté va dans les **trois** fichiers `fr`, `en`, `de`, avec les mêmes clés. Une clé absente s'affiche telle quelle à l'écran. Le français est la langue par défaut.
+Tout texte ajouté va dans les **quatre** fichiers `fr`, `en`, `de`, `nl`, avec les mêmes clés. Une clé absente s'affiche telle quelle à l'écran. Le français est la langue par défaut.
 
 ## E-mails (Brevo)
 

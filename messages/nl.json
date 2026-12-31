@@ -1,0 +1,471 @@
+{
+  "manifest": {
+    "name": "Nirvana Van",
+    "shortName": "Nirvana Van",
+    "description": "Ambachtelijke bouw van minicaravans"
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "title": "Ga op pad",
+        "description": "Elegante, robuuste en<br/>doordachte teardrops.",
+        "subtitle": "Ambachtelijke bouw van minicaravans"
+      },
+      "models": {
+        "title": "Jouw avontuur op maat",
+        "description": "Ontdek een nieuwe manier van reizen waarbij comfort en eenvoud samenkomen. <br />Onze minicaravans bieden alles wat je nodig hebt voor onvergetelijke ervaringen."
+      },
+      "partners": {
+        "title": "Zij praten over ons"
+      },
+      "video": {
+        "title": "Nirvana Van in actie!",
+        "left": "Nirvana Van",
+        "right": "In actie!"
+      },
+      "bento": {
+        "title": "De filosofie van Nirvana Van",
+        "1": {
+          "title": "Kwaliteit",
+          "description": "Onze teardrops zijn ontworpen voor uitzonderlijke stevigheid en comfort. Elk product wordt gemaakt van hoogwaardige materialen en gaat zo lang mogelijk mee, zelfs onder extreme gebruiksomstandigheden."
+        },
+        "2": {
+          "title": "Made in France",
+          "description": "We zijn trots op ons vakmanschap en hechten er veel waarde aan onze teardrops in Frankrijk te ontwerpen en te bouwen. Door te kiezen voor onze producten Made in France steun je de lokale productie en geniet je van duurzame producten."
+        }
+      },
+      "story": {
+        "title": "Welkom in mijn werkplaats!",
+        "text1": "In het zuiden van Frankrijk ontwerp en bouw ik al meer dan twee jaar unieke minicaravans. Mijn ambachtelijke aanpak ligt me na aan het hart: van de eerste schets tot de laatste aanpassingen wordt elk detail met de hand gemaakt en voortdurend verfijnd, voor een minicaravan die 100% zelfgemaakt is.",
+        "text2": "Wil je een project bespreken of het bouwproces van dichtbij bekijken? Ik ontvang je met veel plezier!"
+      },
+      "socials": {
+        "title": "Deel je avonturen"
+      }
+    },
+    "configurator": {
+      "title": "Configurator",
+      "configureYour": "Configureer je",
+      "configure": "Configureer",
+      "include": "Inbegrepen",
+      "comingSoon": "Binnenkort",
+      "onDemand": "Op aanvraag",
+      "soldOut": "Uitverkocht",
+      "selected": "Geselecteerd",
+      "subtitle": "Stel de caravan van je dromen samen",
+      "receiveEmailQuote": "Ontvang je configuratie per e-mail!",
+      "basket": {
+        "yourConfiguration": "Jouw configuratie",
+        "receiveQuote": "Mijn configuratie per e-mail ontvangen",
+        "total": "TOTAAL",
+        "vat": "btw (20%)"
+      },
+      "mail": {
+        "subject": "Je configuratie staat klaar!",
+        "message": "Hier is de configuratie die je op onze website hebt samengesteld. Neem gerust contact met ons op als je vragen hebt of een bestelling wilt plaatsen. Tot binnenkort!"
+      },
+      "options": {
+        "main_color": "Kleur",
+        "shade_color": "Tint",
+        "axle": "As",
+        "classic_axle_500kg": "Klassieke as 500 kg",
+        "classic_axle_600_750kg": "Klassieke as 600/750 kg",
+        "braked_axle_750kg": "Geremde as 750 kg",
+        "chassis": "Chassis",
+        "stabilizer_legs": "Uitdraaisteunen",
+        "rounded_fenders": "Afgeronde spatborden",
+        "spare_wheel": "Reservewiel",
+        "electricity": "Elektriciteit",
+        "electric_installation": "Elektrische installatie",
+        "battery": "Accu",
+        "solar_panel": "Zonnepaneel",
+        "extended_autonomy": "Extra autonomie",
+        "kitchen": "Keuken",
+        "water_point": "Waterpunt",
+        "electric_cooler": "Elektrische koelbox",
+        "convertible_interior": "Ombouwbaar interieur",
+        "dishes": "Servies",
+        "stove": "Kookstel",
+        "shower": "Handdouche",
+        "exterior": "Exterieur",
+        "rear_awning": "Achterluifel",
+        "side_awning": "Zijluifel",
+        "awning": "Luifel",
+        "cover": "Afdekhoes",
+        "equipments": "Uitrusting",
+        "roof_bars": "Dakdragers",
+        "arrow_chest": "Disselkist",
+        "bike_rack": "Fietsendrager",
+        "roof_tent": "Daktent",
+        "built-in": "Inrichting",
+        "front_and_rear_closets": "Kasten voor en achter",
+        "no_closets": "Geen kasten",
+        "opening": "Opening",
+        "two_side_doors": "Twee zijdeuren en een achterdeur",
+        "one_side_door": "Eén zijdeur",
+        "no_rear_door": "Geen achterdeur",
+        "options": "Opties",
+        "dish_kit": "Keukenset (kookstel, servies, bestek)",
+        "mattress": "Matras",
+        "blackout_mosquito_net": "Verduisteringsgordijn + hor",
+        "battery_250wh": "Accu 250Wh",
+        "battery_572wh": "Accu 572Wh",
+        "battery_858Wh": "Accu 858Wh",
+        "solar_panel_105w": "Zonnepaneel 105W",
+        "solar_panel_190w": "Zonnepaneel 190W",
+        "openings": "Openingen",
+        "ventilation": "Ventilatie",
+        "porthole": "Patrijspoort",
+        "opening_window_500x300": "Te openen raam 500 x 300",
+        "weber_hitch": "Weber-koppeling",
+        "parking_brake": "Parkeerrem",
+        "reflectors": "Reflectoren",
+        "storage_hooks": "Opberghaken",
+        "storage_shelf": "Opbergruimte",
+        "felt_finish": "Viltafwerking",
+        "insulation": "Isolatie",
+        "interior": "Interieur"
+      }
+    },
+    "contact": {
+      "contactUs": "Neem contact op",
+      "visitWorkshop": "Kom de werkplaats bekijken",
+      "phone": "Telefoon",
+      "address": "Adres"
+    },
+    "rental": {
+      "title": "Huuraanvraag",
+      "leaveFrom": "Ik wil vertrekken...",
+      "myInformations": "Mijn gegevens"
+    },
+    "teardrop": {
+      "hero": {
+        "title": "Teardrop"
+      },
+      "story": {
+        "title": "Alles wat je nodig hebt, achter je auto",
+        "description": "Kies voor een Teardrop: de compacte, makkelijk te trekken caravan die optimaal comfort biedt tijdens je verblijf.<br/><br/>Dankzij het elegante design, het minimale onderhoud en zonder mechanische kosten geniet je zorgeloos van elk avontuur.<br/>Je cocon gaat overal met je mee en is altijd klaar voor vertrek."
+      },
+      "video": {
+        "title": "De Teardrop in actie!",
+        "left": "De Teardrop",
+        "right": "In actie!"
+      },
+      "productAdvantages": {
+        "title": "Waarom reizen met een teardrop?",
+        "1": {
+          "title": "Personalisatie",
+          "description": "Stel een unieke caravan samen, afgestemd op jouw wensen en stijl."
+        },
+        "2": {
+          "title": "Uniek design",
+          "description": "Een compact formaat dat de aandacht trekt en het parkeren makkelijker maakt."
+        },
+        "3": {
+          "title": "Snel klaar voor gebruik",
+          "description": "In een handomdraai klaar: aankoppelen en vertrekken, zonder opbouwen of bed uitklappen."
+        },
+        "4": {
+          "title": "Lage kosten",
+          "description": "Geen extra tolkosten en geen mechanisch onderhoud."
+        },
+        "5": {
+          "title": "Comfort en autonomie",
+          "description": "Reis comfortabel, waar je ook bent."
+        }
+      },
+      "productDescription": {
+        "1": {
+          "title": "Volledig uitgeruste kitchenette",
+          "content": "Groot werkblad\nWaterpunt\nHanddouche\nKookstel\nDometic-koelbox 21 l\nOpbergruimte\nLedverlichting"
+        },
+        "2": {
+          "title": "Comfortabel interieur",
+          "content": "Bed van 132 x 190 cm\n220 V- en USB-aansluitingen\nLedverlichting\nDakluik en ramen\nVerduisteringsgordijnen\nOpbergruimte\nUitschuifbaar tafelblad"
+        },
+        "3": {
+          "title": "Blabla",
+          "content": "Chassis van gegalvaniseerd staal\n7-polige stekker\nLeeggewicht 400 kg\nMTM 500, 600 of 750 kg\nAfmetingen: 355 x 183 cm\nHoogte: 174 cm\nGeremde as als optie\n220 V-buitenaansluiting"
+        }
+      },
+      "productSpecification": {
+        "title": "Specificaties",
+        "1": {
+          "title": "Leeggewicht",
+          "value": "400 kg"
+        },
+        "2": {
+          "title": "Hoogte",
+          "value": "174 cm"
+        },
+        "3": {
+          "title": "Breedte",
+          "value": "183 cm"
+        },
+        "4": {
+          "title": "Lengte",
+          "value": "354 cm"
+        },
+        "5": {
+          "title": "Geen extra rijbewijs nodig",
+          "value": "MTM ≤ 750 kg"
+        }
+      },
+      "bento": {
+        "title": "Wat het verschil maakt",
+        "crutches": "Uitdraaisteunen",
+        "solarPanel": "Zonnepaneel",
+        "ecoflowLighting": "Accu / Ledverlichting",
+        "materials": "Materialen",
+        "openings": "Openingen",
+        "insulation": "Natuurlijke isolatie",
+        "aluminum": "Aluminium wanden",
+        "storage": "Opbergruimte"
+      },
+      "ctaSection": {
+        "title": "Huur terugbetaald bij aankoop"
+      }
+    },
+    "bike-camper": {
+      "hero": {
+        "title": "Fietscaravan"
+      },
+      "story": {
+        "title": "Een nieuwe manier van fietsreizen",
+        "description": "Voor een uitstapje van een paar dagen of een lange tocht: onze fietscaravan gaat overal met je mee.<br/>Makkelijk te trekken en ontworpen om snel en zonder gedoe op te zetten, biedt hij bij elke etappe een betrouwbaar en comfortabel onderdak.<br/><br/>Richt je op wat echt telt: fiets in alle vrijheid en beleef het avontuur dicht bij de natuur."
+      },
+      "video": {
+        "title": "De Fietscaravan in actie!",
+        "left": "De Fietscaravan",
+        "right": "In actie!"
+      },
+      "history": {
+        "title": "Een project dat ons na aan het hart ligt",
+        "description": "Nadat we met onze Teardrops het reizen met de auto hadden vernieuwd, lanceerden we in het voorjaar van 2025 de fietscaravan, om fietsreizigers dezelfde vrijheid te bieden. Na verschillende prototypes en praktijktests ontwierpen we een lichte, robuuste en ergonomische minicaravan, geschikt voor lange afstanden.",
+        "missionTitle": "Onze missie?",
+        "mission": "Fietsreizen toegankelijker en comfortabeler maken dan ooit, zonder in te leveren op eenvoud en reisplezier."
+      },
+      "modelsSpecifications": {
+        "title": "Ontdek onze modellen"
+      },
+      "productAdvantages": {
+        "title": "Waarom kiezen voor een fietscaravan?",
+        "1": {
+          "title": "Vrijheid",
+          "description": "In een handomdraai klaar: aankoppelen en vertrekken, zonder opbouwen of bed opmaken."
+        },
+        "2": {
+          "title": "Comfort",
+          "description": "Een echt bed, een slim ingedeelde ruimte en bescherming tegen weer en wind."
+        },
+        "3": {
+          "title": "Veiligheid",
+          "description": "Met de afsluitbare deur zijn jij en je spullen veilig."
+        },
+        "4": {
+          "title": "Lichtgewicht",
+          "description": "Makkelijk te trekken, zelfs met een niet-elektrische fiets."
+        },
+        "5": {
+          "title": "Autonomie",
+          "description": "Ontworpen voor lange afstanden en trektochten."
+        }
+      },
+      "productSpecification": {
+        "title": "Specificaties",
+        "1": {
+          "title": "Maximumsnelheid",
+          "value": "100 km/h"
+        },
+        "2": {
+          "title": "Leeggewicht",
+          "value": "400 kg"
+        },
+        "3": {
+          "title": "Buitenhoogte",
+          "value": "174 cm"
+        },
+        "4": {
+          "title": "Buitenafmetingen",
+          "value": "354 x 183 cm"
+        },
+        "5": {
+          "title": "Geen extra rijbewijs nodig",
+          "value": "MTM ≤ 750 kg"
+        }
+      },
+      "bento": {
+        "title": "Wat het verschil maakt",
+        "openings": "Openingen",
+        "parkingBrake": "Parkeerrem",
+        "table": "Tafel",
+        "wheel": "Versterkte wielen",
+        "solarPanel": "Zonnepaneel",
+        "light": "Verlichting",
+        "storage": "Opbergruimte",
+        "crutches": "Uitdraaisteunen"
+      }
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "teardrop": "Teardrop",
+    "bike-camper": "Fietscaravan",
+    "configurator": "Configurator",
+    "rental": "Verhuur",
+    "contact": "Contact",
+    "legalNotice": "Juridische vermeldingen",
+    "cgv": "Verkoopvoorwaarden",
+    "policy": "Privacy"
+  },
+  "actions": {
+    "contactUs": "Contact opnemen",
+    "configureMy": "Configureer mijn",
+    "configureMyTrailer": "Mijn caravan configureren",
+    "iWantRent": "Ik wil hem huren",
+    "discover": "Ontdekken",
+    "configure": "Configureren",
+    "rent": "Huren"
+  },
+  "products": {
+    "teardrop": {
+      "name": "Teardrop",
+      "description": "Alles wat je nodig hebt, zelfs comfort!",
+      "models": {
+        "teardrop": {
+          "name": "Teardrop"
+        }
+      },
+      "specifications": {
+        "externalHeight": "Buitenhoogte",
+        "externalHeightValue": "174 cm",
+        "externalLenght": "Buitenlengte",
+        "externalLenghtValue": "174 cm",
+        "mattress": "Matras",
+        "mattressValue": "132 x 190 cm"
+      }
+    },
+    "bike-camper": {
+      "name": "Fietscaravan",
+      "description": "Lekker licht, zonder het praktische te vergeten!",
+      "models": {
+        "premium": {
+          "name": "Premium",
+          "description": "Ontworpen voor veeleisende reizigers: deze caravan combineert een laag gewicht, hoogwaardige materialen en een verzorgde afwerking. De ideale keuze voor wie het allerbeste wil.",
+          "specifications": {
+            "shellMaterials": "Glasvezel",
+            "chassisMaterials": "Aluminium",
+            "insulation": "Geëxtrudeerd polystyreen 20 mm",
+            "interiorFinish": "Vilt",
+            "externalDimensions": "208 x 95 cm",
+            "mattress": "200 x 73 cm",
+            "unladenWeight": "54 kg"
+          }
+        },
+        "classic": {
+          "name": "Klassiek",
+          "description": "Een toegankelijkere versie die zich beperkt tot het essentiële, zonder in te leveren op kwaliteit.<br/>Een uitstekende prijs-kwaliteitverhouding om vol vertrouwen op avontuur te gaan.",
+          "specifications": {
+            "shellMaterials": "Sandwichpaneel",
+            "chassisMaterials": "Aluminium",
+            "insulation": "Geëxtrudeerd polystyreen 20 mm",
+            "interiorFinish": "Wit pvc",
+            "externalDimensions": "208 x 95 cm",
+            "mattress": "200 x 73 cm",
+            "unladenWeight": "65 kg"
+          }
+        }
+      }
+    },
+    "specifications": {
+      "shellMaterials": "Materiaal van de opbouw",
+      "chassisMaterials": "Materiaal van het chassis",
+      "insulation": "Isolatie",
+      "interiorFinish": "Interieurafwerking",
+      "externalDimensions": "Buitenafmetingen",
+      "mattress": "Matras",
+      "unladenWeight": "Leeggewicht"
+    }
+  },
+  "ralColors": {
+    "yellow": "Geel",
+    "orange": "Oranje",
+    "red": "Rood",
+    "purple": "Paars",
+    "blue": "Blauw",
+    "green": "Groen",
+    "grey": "Grijs",
+    "brown": "Bruin",
+    "blackAndWhite": "Wit / Zwart"
+  },
+  "faq": {
+    "otherQuestions": "Heb je nog andere vragen? Neem gerust contact met ons op, we helpen je graag!",
+    "teardrop": {
+      "question1": "Heb je een speciaal rijbewijs nodig voor een Teardrop?",
+      "answer1": "Nee, voor het trekken van een Teardrop met een MTM tussen 500 en 750 kg is geen extra rijbewijs nodig. Let er wel op dat de gezamenlijke MTM van de caravan en de trekauto niet boven de 3500 kg uitkomt, anders is een specifieke opleiding (B96) vereist.",
+      "question2": "Kan elk voertuig de Teardrop trekken?",
+      "answer2": "Dankzij het lage gewicht kunnen de meeste auto's de Teardrop trekken. Raadpleeg voor de zekerheid de gegevens van de fabrikant of je Franse kentekenbewijs: trek regel F2 af van regel F3, de uitkomst moet minstens 500 kg zijn.",
+      "question3": "Bieden jullie service na verkoop?",
+      "answer3": "Ja, onze caravans hebben 2 jaar garantie. We bieden ook persoonlijke opvolging voor reparaties, aanpassingen of technische vragen na de aankoop.",
+      "question4": "Kunnen we jullie werkplaats bezoeken?",
+      "answer4": "Natuurlijk! We ontvangen je graag. Maak een afspraak via ons contactformulier om je bezoek te plannen.",
+      "question5": "Wat is de levertijd?",
+      "answer5": "De bouwtijd is gemiddeld twee maanden, maar kan langer zijn afhankelijk van de lopende bestellingen.",
+      "question6": "Zijn de minicaravans geschikt voor alle seizoenen?",
+      "answer6": "De Teardrop is ontworpen voor optimaal comfort in elk seizoen. De buitenkeuken is prettiger in gebruik bij mooi weer, maar dankzij de isolatie slaap je altijd comfortabel.",
+      "question7": "Kun je een teardrop uitproberen voor aankoop?",
+      "answer7": "Ja, je kunt onze werkplaats in Montpellier bezoeken en de teardrop uitproberen. Neem contact met ons op voor een afspraak!"
+    },
+    "bike-camper": {
+      "question1": "Past de fietscaravan aan elke fiets?",
+      "answer1": "Meestal wel. Heeft je fiets bijzondere kenmerken, dan kunnen we een bevestiging op maat ontwerpen. Neem gerust contact met ons op.",
+      "question2": "Kan ik hem laten bezorgen?",
+      "answer2": "Ja, bezorging is mogelijk. Neem contact met ons op voor de voorwaarden in jouw regio.",
+      "question3": "Waar kun je erin slapen?",
+      "answer3": "De caravan kan overal worden gebruikt waar wildkamperen is toegestaan. Controleer de lokale regels: meestal mag je een nacht in de natuur staan, zolang je het milieu respecteert.",
+      "question4": "Bieden jullie service na verkoop?",
+      "answer4": "Ja, al onze caravans hebben 2 jaar garantie. We zorgen ook voor opvolging als dat nodig is.",
+      "question5": "Wat is de levertijd?",
+      "answer5": "De levertijd hangt af van de periode en de gewenste mate van personalisatie. Reken meestal op 2 tot 6 weken. Neem contact met ons op voor een nauwkeurigere schatting.",
+      "question6": "Kan ik deze caravan gebruiken met een niet-elektrische fiets?",
+      "answer6": "Ja, hij is ontworpen om door een gewone fiets getrokken te worden. Voor lange afstanden of heuvelachtig terrein kan een elektrische fiets wel comfortabeler zijn.",
+      "question7": "Zijn fietscaravans geschikt voor alle seizoenen?",
+      "answer7": "In de winter beschermen ze goed tegen de kou, maar bij extreme temperaturen kan aangepaste uitrusting (slaapzak, dekbed) nodig zijn voor optimaal comfort. In de zomer zorgen de openingen voor een goede luchtcirculatie, zodat het koel blijft."
+    }
+  },
+  "forms": {
+    "contactForm": {
+      "firstname": "Voornaam",
+      "lastname": "Achternaam",
+      "email": "E-mail",
+      "phone": "Telefoon",
+      "message": "Schrijf je bericht",
+      "addMessage": "Wil je ons iets laten weten?",
+      "send": "Verzenden",
+      "option": "Kies een optie",
+      "startDate": "Vertrekdatum",
+      "endDate": "Terugkeerdatum",
+      "help": "Hulp",
+      "other": "Anders"
+    },
+    "status": {
+      "loading": "Laden...",
+      "invalidDate": "Ongeldige datum",
+      "dateRange": "De datum moet tussen vandaag en 365 dagen vanaf nu liggen",
+      "dateStartBeforeEnd": "De vertrekdatum moet minstens 1 dag vóór de terugkeerdatum liggen",
+      "dateStartAfterEnd": "De vertrekdatum moet vóór de terugkeerdatum liggen",
+      "dateEndBeforeStart": "De terugkeerdatum moet minstens 1 dag na de vertrekdatum liggen",
+      "invalidEmail": "Ongeldig e-mailadres",
+      "invalidPhone": "Ongeldig telefoonnummer",
+      "missingFields": "Niet alle verplichte velden zijn ingevuld.",
+      "error": "Er is een fout opgetreden. Probeer het opnieuw of neem contact met ons op via",
+      "messageSent": "Je bericht is verzonden!",
+      "rentalSent": "Je huuraanvraag is verzonden!",
+      "quoteSent": "Je configuratie is verzonden!",
+      "spam": "Niets ontvangen? Controleer je spammap of neem opnieuw contact met ons op via"
+    }
+  },
+  "utils": {
+    "startingPrice": "Vanaf"
+  }
+}
