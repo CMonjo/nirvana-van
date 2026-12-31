@@ -10,7 +10,7 @@ export const products: IProduct[] = [
     models: [
       {
         key: 'teardrop',
-        image: '/models/teardrop.png',
+        image: '/teardrop/configurator_main.jpg',
         basePrice: 12300,
         configurator: [
           {
