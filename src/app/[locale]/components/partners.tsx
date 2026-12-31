@@ -8,6 +8,13 @@ import Tooltip from '@/components/atoms/tooltip';
 
 const partners = [
   {
+    name: 'TF1',
+    logo: '/partners/tf1.jpg',
+    link: 'https://www.tf1info.fr/conso/on-peut-s-allonger-completement-a-l-interieur-meme-si-elle-parait-petite-desormais-les-cyclistes-aussi-voyagent-en-caravane-2456934.html',
+    width: 109,
+    height: 40,
+  },
+  {
     name: 'M6',
     logo: '/partners/m6.png',
     link: 'https://www.m6.fr/66-minutes-p_825/emission-1-c_13137480',
@@ -87,7 +94,7 @@ function Partners() {
         <Typography className='text-center text-dark-lighter' variant='caption'>
           {tPage('title')}
         </Typography>
-        <div className='flex flex-wrap items-center justify-center gap-4 md:gap-8'>
+        <div className='grid grid-cols-3 place-items-center gap-x-6 gap-y-6 pt-4 md:grid-cols-4 md:gap-x-16 md:gap-y-8 lg:grid-cols-6'>
           {partners.map((partner) => (
             <LinkWrapper key={partner.name} href={partner.link} target='_blank'>
               <Tooltip content={partner.name} position='top'>
