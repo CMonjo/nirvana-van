@@ -8,6 +8,13 @@ import Tooltip from '@/components/atoms/tooltip';
 
 const partners = [
   {
+    name: 'TF1',
+    logo: '/partners/tf1.jpg',
+    link: 'https://www.tf1info.fr/conso/on-peut-s-allonger-completement-a-l-interieur-meme-si-elle-parait-petite-desormais-les-cyclistes-aussi-voyagent-en-caravane-2456934.html',
+    width: 109,
+    height: 40,
+  },
+  {
     name: 'M6',
     logo: '/partners/m6.png',
     link: 'https://www.m6.fr/66-minutes-p_825/emission-1-c_13137480',
