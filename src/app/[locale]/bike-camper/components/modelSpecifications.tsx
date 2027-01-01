@@ -80,15 +80,18 @@ export default function ModelSpecifications({
                 </div>
                 <Divider />
                 <div className='flex flex-col gap-4'>
-                  {model?.specifications?.map((spec) => (
-                    <SpecItem
-                      key={model.key + spec}
-                      title={tSpec(spec)}
-                      description={tProduct(
-                        `${model.key}.specifications.${spec}`
-                      )}
-                    />
-                  ))}
+                  {model?.specifications
+                    // Les dimensions extérieures sont sur le dessin au-dessus
+                    ?.filter((spec) => spec !== 'externalDimensions')
+                    .map((spec) => (
+                      <SpecItem
+                        key={model.key + spec}
+                        title={tSpec(spec)}
+                        description={tProduct(
+                          `${model.key}.specifications.${spec}`
+                        )}
+                      />
+                    ))}
                 </div>
                 <div className='mt-4 flex justify-center'>
                   <Button
