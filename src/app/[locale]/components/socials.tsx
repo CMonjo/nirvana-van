@@ -1,5 +1,5 @@
 'use client';
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import Section from '../../../components/atoms/section';
 import Container from '../../../components/atoms/container';
 import Typography from '../../../components/atoms/typography';
@@ -48,6 +48,28 @@ const rows = [
 
 export default function Socials() {
   const t = useTranslations('pages.home.socials');
+  const scroller = useRef<HTMLDivElement>(null);
+
+  // Défilement en boucle : les photos sont écrites trois fois et on reste
+  // toujours sur la série du milieu.
+  const period = () => {
+    const row = scroller.current?.querySelector('[data-row]');
+    const first = row?.children[0] as HTMLElement | undefined;
+    const next = row?.children[rows[0].length] as HTMLElement | undefined;
+    return first && next ? next.offsetLeft - first.offsetLeft : 0;
+  };
+
+  const loop = () => {
+    const el = scroller.current;
+    const p = period();
+    if (!el || !p) return;
+    if (el.scrollLeft < p * 0.5) el.scrollLeft += p;
+    else if (el.scrollLeft > p * 1.5) el.scrollLeft -= p;
+  };
+
+  useEffect(() => {
+    if (scroller.current) scroller.current.scrollLeft = period();
+  }, []);
 
   return (
     <div className='flex w-full flex-col items-center bg-white pb-16'>
@@ -65,25 +87,31 @@ export default function Socials() {
         </Container>
       </Section>
 
-      <div className='w-full overflow-x-auto [scrollbar-width:none]'>
+      <div
+        ref={scroller}
+        onScroll={loop}
+        className='w-full overflow-x-auto [scroll-behavior:auto] [scrollbar-width:none]'
+      >
         <div className='flex w-max flex-col gap-4 md:gap-8'>
           {rows.map((images, row) => (
             <div
               key={row}
+              data-row
               className={`flex gap-4 pr-2 md:gap-8 ${
                 row ? 'pl-14 md:pl-28' : 'pl-2'
               }`}
             >
-              {images.map((image, index) => (
+              {[...images, ...images, ...images].map((image, index) => (
                 <motion.div
-                  key={image}
+                  key={index}
+                  aria-hidden={index < 14 || index >= 28}
                   className='relative h-40 w-28 flex-shrink-0 md:h-80 md:w-56'
                 >
                   <Image
                     className='rounded-3xl object-cover'
                     fill
                     sizes='(min-width: 768px) 224px, 112px'
-                    alt={`Nirvana Van, photo ${row * 14 + index + 1}`}
+                    alt={`Nirvana Van, photo ${row * 14 + (index % 14) + 1}`}
                     src={image}
                   />
                 </motion.div>
