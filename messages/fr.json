@@ -295,7 +295,10 @@
         "solarPanel": "Panneau solaire",
         "light": "Éclairage",
         "storage": "Rangements",
-        "crutches": "Béquilles"
+        "crutches": "Béquilles",
+        "hitch": "Attelage Weber",
+        "mosquitoNet": "Moustiquaire",
+        "bikeCamper": "Caravane Vélo"
       }
     }
   },

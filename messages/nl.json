@@ -295,7 +295,10 @@
         "solarPanel": "Zonnepaneel",
         "light": "Verlichting",
         "storage": "Opbergruimte",
-        "crutches": "Uitdraaisteunen"
+        "crutches": "Uitdraaisteunen",
+        "hitch": "Weber-koppeling",
+        "mosquitoNet": "Muggengaas",
+        "bikeCamper": "Fietscaravan"
       }
     }
   },

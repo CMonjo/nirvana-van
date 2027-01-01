@@ -43,6 +43,19 @@ export default function Bento() {
       image: '/bike-camper/bento/storage_shelf.jpeg',
       title: t('storage'),
     },
+    {
+      image: '/bike-camper/bento/attelage_weber.jpg',
+      title: t('hitch'),
+      position: 'object-[50%_65%]',
+    },
+    {
+      image: '/bike-camper/bento/moustiquaire.jpg',
+      title: t('mosquitoNet'),
+    },
+    {
+      image: '/bike-camper/bento/caravane_jaune.jpg',
+      title: t('bikeCamper'),
+    },
   ];
 
   return (
@@ -55,7 +68,7 @@ export default function Bento() {
           transition={{
             staggerChildren: 0.05,
           }}
-          className='grid h-[1800px] w-full grid-cols-2 grid-rows-6 gap-4 lg:h-[75vh] lg:grid-cols-12 lg:grid-rows-3'
+          className='grid h-[2400px] w-full grid-cols-2 grid-rows-8 gap-4 lg:h-[100vh] lg:grid-cols-12 lg:grid-rows-4'
         >
           <BentoItem className='col-span-2 row-span-1   lg:col-span-3 lg:row-span-2'>
             <BentoImage url={items[0].image} text={items[0].title} />
@@ -80,6 +93,15 @@ export default function Bento() {
           </BentoItem>
           <BentoItem className='col-span-1 row-span-1   lg:col-span-3 lg:row-span-1'>
             <BentoImage url={items[7].image} text={items[7].title} />
+          </BentoItem>
+          <BentoItem className='col-span-1 row-span-1 lg:col-span-4 lg:row-span-1'>
+            <BentoImage url={items[8].image} text={items[8].title} position={items[8].position} />
+          </BentoItem>
+          <BentoItem className='col-span-1 row-span-1 lg:col-span-4 lg:row-span-1'>
+            <BentoImage url={items[10].image} text={items[10].title} />
+          </BentoItem>
+          <BentoItem className='col-span-2 row-span-1 lg:col-span-4 lg:row-span-1'>
+            <BentoImage url={items[9].image} text={items[9].title} />
           </BentoItem>
         </motion.div>
       </Container>

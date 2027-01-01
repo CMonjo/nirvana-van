@@ -295,7 +295,10 @@
         "solarPanel": "Solarmodul",
         "light": "Beleuchtung",
         "storage": "Stauraum",
-        "crutches": "Stützfüße"
+        "crutches": "Stützfüße",
+        "hitch": "Weber-Kupplung",
+        "mosquitoNet": "Moskitonetz",
+        "bikeCamper": "Bike Camper"
       }
     }
   },

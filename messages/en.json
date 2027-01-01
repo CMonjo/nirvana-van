@@ -295,7 +295,10 @@
         "solarPanel": "Solar panel",
         "light": "Lighting",
         "storage": "Storage",
-        "crutches": "Stabiliser legs"
+        "crutches": "Stabiliser legs",
+        "hitch": "Weber hitch",
+        "mosquitoNet": "Mosquito net",
+        "bikeCamper": "Bike Camper"
       }
     }
   },
