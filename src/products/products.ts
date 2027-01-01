@@ -268,7 +268,7 @@ export const products: IProduct[] = [
                 price: 0,
                 included: true,
                 disabled: true,
-                picture: 'weber_hitch.JPG',
+                picture: 'attelage_weber.jpg',
               },
               {
                 key: 'reflectors',
@@ -335,6 +335,7 @@ export const products: IProduct[] = [
               {
                 key: 'blackout_mosquito_net',
                 price: 90,
+                picture: 'moustiquaire.jpg',
               },
             ],
           },
@@ -440,7 +441,7 @@ export const products: IProduct[] = [
                 price: 0,
                 included: true,
                 disabled: true,
-                picture: 'weber_hitch.JPG',
+                picture: 'attelage_weber.jpg',
               },
               {
                 key: 'reflectors',
@@ -510,6 +511,7 @@ export const products: IProduct[] = [
               {
                 key: 'blackout_mosquito_net',
                 price: 90,
+                picture: 'moustiquaire.jpg',
               },
             ],
           },
