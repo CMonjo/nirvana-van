@@ -282,3 +282,33 @@ body {
     opacity: 1;
   }
 }
+
+.partners-track {
+  animation: partners-scroll 30s linear infinite;
+}
+
+// Pause while a finger is on a logo, so it can be tapped
+.partners-marquee:hover .partners-track,
+.partners-marquee:active .partners-track,
+.partners-marquee:focus-within .partners-track {
+  animation-play-state: paused;
+}
+
+@keyframes partners-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+// Visitors who turned animations off swipe the line themselves
+@media (prefers-reduced-motion: reduce) {
+  .partners-marquee {
+    overflow-x: auto;
+  }
+  .partners-track {
+    animation: none;
+  }
+  .partners-copy {
+    display: none;
+  }
+}
