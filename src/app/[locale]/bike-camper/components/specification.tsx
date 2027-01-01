@@ -15,7 +15,7 @@ export default function Specification() {
   // Espace avant les deux-points en français seulement
   const colon = useLocale() === 'fr' ? '\u00a0:' : ':';
 
-  // « 208 x 95 cm » : longueur puis largeur
+  // « 211 x 95 cm » : longueur puis largeur
   const [length, width] = tModel('classic.specifications.externalDimensions')
     .replace(' cm', '')
     .split(' x ');
