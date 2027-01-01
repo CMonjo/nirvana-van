@@ -54,7 +54,7 @@ export default function Bento() {
             <BentoText title={t('1.title')} description={t('1.description')} />
           </BentoItem>
           <BentoItem className='col-span-3 row-span-1 bg-green'>
-            <BentoImage url='/home/bento/3.jpg' />
+            <BentoImage url='/home/bento/coque.jpg' />
           </BentoItem>
           <BentoItem className='col-span-3 row-span-1 bg-green'>
             <BentoImage url='/home/bento/4.jpeg' />
