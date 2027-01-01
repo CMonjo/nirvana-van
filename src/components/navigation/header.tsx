@@ -4,6 +4,7 @@ import Button from '../atoms/button';
 import Logo from '../utils/logo';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
+import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
 import Navigation from './navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import SocialLinks from '../utils/socialLinks';
@@ -97,7 +98,17 @@ export default function Header({
             </Link>
             <LocaleSwitcher />
           </div>
-          <div className='flex w-full justify-end lg:hidden'>
+          <div className='flex w-full items-center justify-end gap-3 lg:hidden'>
+            <Link
+              href='/'
+              aria-label={t('home')}
+              onClick={() => setShowMenu(false)}
+            >
+              <HomeOutlinedIcon
+                fontSize='large'
+                className={headerFixed ? 'text-black' : 'text-white'}
+              />
+            </Link>
             <AnimatePresence mode='wait' initial={false}>
               {!showMenu ? (
                 <motion.div

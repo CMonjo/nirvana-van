@@ -4,9 +4,10 @@ import { Link } from '@/i18n/routing';
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
+import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
 
 const headerLinks = [
-  { name: 'home', href: '/', icon: null },
+  { name: 'home', href: '/', icon: HomeOutlinedIcon },
   { name: 'teardrop', href: '/teardrop', icon: null },
   {
     name: 'bike-camper',
@@ -32,7 +33,9 @@ const NavigationItem = ({
   name,
   link,
   color,
+  icon: Icon,
 }: {
+  icon?: React.ElementType | null;
   name: string;
   link: string;
   color: 'black' | 'white';
@@ -44,7 +47,8 @@ const NavigationItem = ({
 
   useEffect(() => {
     const localePrefix = params.locale ? `/${params.locale}` : '';
-    if (`${localePrefix}${link}` === pathname) {
+    const path = link === '/' ? localePrefix : `${localePrefix}${link}`;
+    if (path === pathname) {
       setIsActive(true);
       setShowDot(true);
     }
@@ -59,13 +63,20 @@ const NavigationItem = ({
     <Link
       href={link}
       className='group relative block'
+      aria-label={Icon ? name : undefined}
       onMouseEnter={() => onHover('enter')}
       onMouseLeave={() => onHover('leave')}
     >
       <div>
-        <h3 className={`font-kobe11 text-xl font-normal text-${color}`}>
-          {name}
-        </h3>
+        {Icon ? (
+          <div className='flex h-7 items-center'>
+            <Icon className={`text-${color}`} />
+          </div>
+        ) : (
+          <h3 className={`font-kobe11 text-xl font-normal text-${color}`}>
+            {name}
+          </h3>
+        )}
         <motion.div
           className={`absolute inset-x-0 mt-1 h-0.5 rounded-full bg-${color}`}
           initial={{ opacity: 0, y: -5 }}
@@ -103,7 +114,8 @@ export default function Navigation({
   return (
     <div className={`flex flex-col items-center gap-4 md:flex-row md:gap-8`}>
       {links.map((link) => {
-        if (hideHome && link.href === '/') {
+        // Dans le menu du haut, l'accueil reste visible, même sur l'accueil
+        if (hideHome && link.href === '/' && nav !== 'header') {
           return <div className='hidden' key={link.name.toLocaleLowerCase()} />;
         }
 
@@ -113,6 +125,7 @@ export default function Navigation({
               link={link.href}
               name={t(link.name)}
               color={color}
+              icon={nav === 'header' ? link.icon : null}
             />
           </div>
         );
