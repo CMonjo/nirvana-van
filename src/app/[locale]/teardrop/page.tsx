@@ -91,7 +91,7 @@ export default function Page() {
           </div>
         ))}
         <Bento />
-        <Specification productKey='teardrop' specs={5} />
+        <Specification productKey='teardrop' />
         <CTAConfig />
         <FAQ productKey={'teardrop'} />
       </main>
