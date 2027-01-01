@@ -40,7 +40,7 @@ export default function Bento() {
       title: t('light'),
     },
     {
-      image: '/bike-camper/bento/storage_shelf.jpeg',
+      image: '/bike-camper/bento/rangements.jpg',
       title: t('storage'),
     },
   ];
