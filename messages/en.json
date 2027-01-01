@@ -322,7 +322,8 @@
       "description": "Everything you need, including comfort!",
       "models": {
         "teardrop": {
-          "name": "Teardrop"
+          "name": "Teardrop",
+          "description": "Everything you need, including comfort!"
         }
       },
       "specifications": {

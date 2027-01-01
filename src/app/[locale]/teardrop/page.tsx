@@ -74,7 +74,7 @@ export default function Page() {
         />
         <Video
           source='/teardrop/video.mov'
-          thumbnail='/home/hero.JPG'
+          thumbnail='/home/video_thumbnail.jpeg'
           showSocials
         />
         {productDescriptions.map((el: string, index: number) => (
