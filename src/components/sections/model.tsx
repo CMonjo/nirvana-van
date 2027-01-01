@@ -34,7 +34,7 @@ const Model = ({
     return (
       <div
         onClick={handleClick}
-        className={`flex w-full flex-col overflow-hidden rounded-3xl bg-bg-3 text-dark ${onClick ? 'cursor-pointer' : ''}`}
+        className={`flex w-full flex-col overflow-hidden rounded-3xl bg-grey text-dark ${onClick ? 'cursor-pointer' : ''}`}
       >
         <div className='relative aspect-[3/2] w-full'>
           <Image
