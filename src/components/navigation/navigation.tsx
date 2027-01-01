@@ -32,7 +32,9 @@ const NavigationItem = ({
   name,
   link,
   color,
+  compact = false,
 }: {
+  compact?: boolean;
   name: string;
   link: string;
   color: 'black' | 'white';
@@ -63,7 +65,11 @@ const NavigationItem = ({
       onMouseLeave={() => onHover('leave')}
     >
       <div>
-        <h3 className={`font-kobe11 text-xl font-normal text-${color}`}>
+        <h3
+          className={`font-kobe11 font-normal text-${color} ${
+            compact ? 'text-base md:text-xl' : 'text-xl'
+          }`}
+        >
           {name}
         </h3>
         <motion.div
@@ -80,9 +86,13 @@ const NavigationItem = ({
 export default function Navigation({
   color,
   nav,
+  compact = false,
 }: {
   color: 'black' | 'white';
   nav: 'header' | 'footer';
+  // Liens côte à côte et plus petits : réservé au bas de page (le menu sur
+  // téléphone utilise aussi nav='footer')
+  compact?: boolean;
 }) {
   const t = useTranslations('navigation');
   const pathname = usePathname();
@@ -101,7 +111,13 @@ export default function Navigation({
   const links = nav === 'header' ? headerLinks : footerLinks;
 
   return (
-    <div className={`flex flex-col items-center gap-4 md:flex-row md:gap-8`}>
+    <div
+      className={
+        compact
+          ? 'flex flex-wrap items-center justify-center gap-x-4 gap-y-1 md:gap-8'
+          : 'flex flex-col items-center gap-4 md:flex-row md:gap-8'
+      }
+    >
       {links.map((link) => {
         if (hideHome && link.href === '/') {
           return <div className='hidden' key={link.name.toLocaleLowerCase()} />;
@@ -113,6 +129,7 @@ export default function Navigation({
               link={link.href}
               name={t(link.name)}
               color={color}
+              compact={compact}
             />
           </div>
         );
