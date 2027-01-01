@@ -86,9 +86,13 @@ const NavigationItem = ({
 export default function Navigation({
   color,
   nav,
+  compact = false,
 }: {
   color: 'black' | 'white';
   nav: 'header' | 'footer';
+  // Liens côte à côte et plus petits : réservé au bas de page (le menu sur
+  // téléphone utilise aussi nav='footer')
+  compact?: boolean;
 }) {
   const t = useTranslations('navigation');
   const pathname = usePathname();
@@ -109,7 +113,7 @@ export default function Navigation({
   return (
     <div
       className={
-        nav === 'footer'
+        compact
           ? 'flex flex-wrap items-center justify-center gap-x-4 gap-y-1 md:gap-8'
           : 'flex flex-col items-center gap-4 md:flex-row md:gap-8'
       }
@@ -125,7 +129,7 @@ export default function Navigation({
               link={link.href}
               name={t(link.name)}
               color={color}
-              compact={nav === 'footer'}
+              compact={compact}
             />
           </div>
         );

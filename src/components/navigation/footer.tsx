@@ -25,7 +25,7 @@ export default function Footer() {
               height={150}
             />
           </LinkWrapper>
-          <Navigation color='white' nav='footer' />
+          <Navigation color='white' nav='footer' compact />
           <Typography
             variant='caption'
             className='mt-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 md:mt-0 md:flex-col md:items-end md:gap-1 md:justify-self-end'
