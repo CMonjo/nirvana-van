@@ -44,7 +44,7 @@ export default function ModelSpecifications({
     <Section className='bg-white' topoBackground>
       <Container className='flex-col'>
         <SectionTitle title={title} />
-        <div className='flex w-full flex-col gap-8 md:flex-row'>
+        <div className='flex w-full flex-col gap-4 md:flex-row'>
           {product?.models?.map((model) => (
             <div
               className='flex w-full cursor-pointer flex-col rounded-xl bg-grey'
