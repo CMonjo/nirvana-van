@@ -29,10 +29,20 @@ export default function Video({
   const [showVideo, setShowVideo] = useState(false);
 
   useEffect(() => {
-    if (isDesktop && videoRef.current) {
-      // @ts-ignore
-      videoRef.current.play();
-    }
+    const video = videoRef.current as HTMLVideoElement | null;
+    if (!isDesktop || !video) return;
+    // Only download the video once the visitor gets close to it
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          video.play().catch(() => {});
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '300px' }
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
   }, [isDesktop]);
 
   const handlePlayClick = () => {
@@ -45,7 +55,12 @@ export default function Video({
         {isDesktop ? (
           <>
             <div className='h-[460px] w-full overflow-hidden'>
-              <video ref={videoRef} loop muted className='h-[460px] w-full '>
+              <video
+                ref={videoRef}
+                loop
+                muted
+                preload='none'
+                className='h-[460px] w-full '>
                 <source src={source} type='video/mp4' />
                 Your browser does not support the video tag.
               </video>

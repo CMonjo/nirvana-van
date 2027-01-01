@@ -51,6 +51,7 @@ const Model = ({
         src={customImage || product.image}
         alt={tProduct(`name`)}
         fill
+        sizes='(min-width: 768px) 40vw, 100vw'
         style={{ objectFit: 'cover' }}
         className='rounded-3xl'
       />

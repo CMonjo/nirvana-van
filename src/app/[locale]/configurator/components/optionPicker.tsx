@@ -49,6 +49,7 @@ export default function OptionPicker({
             <div className='relative flex h-[150px] w-full rounded-2xl'>
               <Image
                 fill
+                sizes='(min-width: 768px) 300px, 50vw'
                 src={
                   option.picture
                     ? `/${product.key}/configurator/${option.picture}`
