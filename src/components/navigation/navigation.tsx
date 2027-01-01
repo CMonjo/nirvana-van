@@ -101,7 +101,13 @@ export default function Navigation({
   const links = nav === 'header' ? headerLinks : footerLinks;
 
   return (
-    <div className={`flex flex-col items-center gap-4 md:flex-row md:gap-8`}>
+    <div
+      className={
+        nav === 'footer'
+          ? 'flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:gap-8'
+          : 'flex flex-col items-center gap-4 md:flex-row md:gap-8'
+      }
+    >
       {links.map((link) => {
         if (hideHome && link.href === '/') {
           return <div className='hidden' key={link.name.toLocaleLowerCase()} />;
