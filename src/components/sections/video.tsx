@@ -103,7 +103,7 @@ export default function Video({
           </div>
         ) : null}
         {isDesktop && showSocials && !showVideo ? (
-          <div className='absolute bottom-0 flex w-full justify-end px-8 py-8'>
+          <div className='mt-6 flex w-full justify-center'>
             <SocialLinks className='text-white' />
           </div>
         ) : null}
