@@ -2,7 +2,7 @@ import Container from '@/components/atoms/container';
 import Image from 'next/image';
 import Section from '@/components/atoms/section';
 import LinkWrapper from '@/components/utils/LinkWrapper';
-import Typography from '@/components/atoms/typography';
+import SectionTitle from '@/components/sections/title';
 import { useTranslations } from 'next-intl';
 import Tooltip from '@/components/atoms/tooltip';
 
@@ -91,9 +91,7 @@ function Partners() {
   return (
     <Section className='bg-white'>
       <Container className='flex flex-col items-center justify-center py-6 xl:py-6'>
-        <Typography className='text-center text-dark-lighter' variant='caption'>
-          {tPage('title')}
-        </Typography>
+        <SectionTitle title={tPage('title')} />
         {/* Phones: one scrolling line. The list is repeated so the loop has no gap */}
         <div className='partners-marquee w-screen overflow-hidden pt-4 md:hidden'>
           <div className='partners-track flex w-max items-center'>
