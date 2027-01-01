@@ -255,7 +255,7 @@ export const products: IProduct[] = [
                 price: 0,
                 included: true,
                 disabled: true,
-                picture: 'crutches.jpeg',
+                picture: 'bequilles.jpg',
               },
               {
                 key: 'parking_brake',
@@ -268,7 +268,7 @@ export const products: IProduct[] = [
                 price: 0,
                 included: true,
                 disabled: true,
-                picture: 'weber_hitch.JPG',
+                picture: 'attelage_weber.jpg',
               },
               {
                 key: 'reflectors',
@@ -287,6 +287,7 @@ export const products: IProduct[] = [
                 key: 'mattress',
                 price: 0,
                 onDemand: true,
+                picture: 'matelas.jpg',
               },
               {
                 key: 'dish_kit',
@@ -299,7 +300,7 @@ export const products: IProduct[] = [
               {
                 key: 'storage_hooks',
                 price: 80,
-                picture: 'storage_hooks.jpeg',
+                picture: 'crochets_stockage.jpg',
               },
             ],
           },
@@ -335,6 +336,7 @@ export const products: IProduct[] = [
               {
                 key: 'blackout_mosquito_net',
                 price: 90,
+                picture: 'moustiquaire.jpg',
               },
             ],
           },
@@ -428,7 +430,7 @@ export const products: IProduct[] = [
                 price: 0,
                 included: true,
                 disabled: true,
-                picture: 'crutches.jpeg',
+                picture: 'bequilles.jpg',
               },
               {
                 key: 'parking_brake',
@@ -440,7 +442,7 @@ export const products: IProduct[] = [
                 price: 0,
                 included: true,
                 disabled: true,
-                picture: 'weber_hitch.JPG',
+                picture: 'attelage_weber.jpg',
               },
               {
                 key: 'reflectors',
@@ -459,6 +461,7 @@ export const products: IProduct[] = [
                 key: 'mattress',
                 price: 0,
                 onDemand: true,
+                picture: 'matelas.jpg',
               },
               {
                 key: 'dish_kit',
@@ -471,7 +474,7 @@ export const products: IProduct[] = [
               {
                 key: 'storage_hooks',
                 price: 80,
-                picture: 'storage_hooks.jpeg',
+                picture: 'crochets_stockage.jpg',
               },
             ],
           },
@@ -510,6 +513,7 @@ export const products: IProduct[] = [
               {
                 key: 'blackout_mosquito_net',
                 price: 90,
+                picture: 'moustiquaire.jpg',
               },
             ],
           },
