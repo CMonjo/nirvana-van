@@ -2,7 +2,7 @@ import Container from '@/components/atoms/container';
 import Image from 'next/image';
 import Section from '@/components/atoms/section';
 import LinkWrapper from '@/components/utils/LinkWrapper';
-import Typography from '@/components/atoms/typography';
+import SectionTitle from '@/components/sections/title';
 import { useTranslations } from 'next-intl';
 import Tooltip from '@/components/atoms/tooltip';
 
@@ -91,38 +91,8 @@ function Partners() {
   return (
     <Section className='bg-white'>
       <Container className='flex flex-col items-center justify-center py-6 xl:py-6'>
-        <Typography className='text-center text-dark-lighter' variant='caption'>
-          {tPage('title')}
-        </Typography>
-        {/* Phones: one scrolling line. The list is repeated so the loop has no gap */}
-        <div className='partners-marquee w-screen overflow-hidden pt-4 md:hidden'>
-          <div className='partners-track flex w-max items-center'>
-            {[...partners, ...partners].map((partner, index) => {
-              const isCopy = index >= partners.length;
-              return (
-                <a
-                  key={`${partner.name}-${index}`}
-                  href={partner.link}
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  aria-hidden={isCopy}
-                  tabIndex={isCopy ? -1 : undefined}
-                  className={`shrink-0 pr-8 ${isCopy ? 'partners-copy' : ''}`}
-                >
-                  <Image
-                    src={partner.logo}
-                    alt={partner.name}
-                    width={partner.width}
-                    height={partner.height || 60}
-                    loading='eager'
-                    className='h-10 w-auto max-w-none object-contain'
-                  />
-                </a>
-              );
-            })}
-          </div>
-        </div>
-        <div className='hidden grid-cols-3 md:grid place-items-center gap-x-6 gap-y-6 pt-4 md:grid-cols-4 md:gap-x-16 md:gap-y-8 lg:grid-cols-6'>
+        <SectionTitle title={tPage('title')} />
+        <div className='grid grid-cols-3 place-items-center gap-x-6 gap-y-6 pt-4 md:grid-cols-4 md:gap-x-16 md:gap-y-8 lg:grid-cols-6'>
           {partners.map((partner) => (
             <LinkWrapper key={partner.name} href={partner.link} target='_blank'>
               <Tooltip content={partner.name} position='top'>
