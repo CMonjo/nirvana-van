@@ -30,7 +30,7 @@ export default function Specification({
             <Image
               fill
               src={`/${productKey}/spec.png`}
-              alt='bento'
+              alt='Nirvana Van'
               className='rounded-3xl object-contain'
             />
           </div>

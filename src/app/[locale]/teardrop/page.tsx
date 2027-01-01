@@ -16,14 +16,17 @@ import BoltIcon from '@mui/icons-material/Bolt';
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
 import BedtimeIcon from '@mui/icons-material/Bedtime';
 import CTAConfig from './components/CTAConfig';
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/utils/pageMetadata';
 
 const product = products.find((product) => product.key === 'teardrop');
 
-export const metadata: Metadata = {
-  title: 'Nirvana Van - Teardrop',
-  description: 'Nirvana Van - Teardrop',
-};
+export function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}) {
+  return pageMetadata(locale, 'teardrop', '/teardrop');
+}
 
 export default function Page() {
   const tPage = useTranslations('pages.teardrop');

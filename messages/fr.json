@@ -455,5 +455,27 @@
   },
   "utils": {
     "startingPrice": "À partir de"
+  },
+  "seo": {
+    "home": {
+      "title": "Nirvana Van | Mini-caravanes artisanales made in France",
+      "description": "Teardrops et caravanes vélo fabriquées à la main en France : élégantes, robustes et bien pensées."
+    },
+    "teardrop": {
+      "title": "Teardrop, mini-caravane à tracter | Nirvana Van",
+      "description": "La Teardrop Nirvana Van : une mini-caravane compacte et facile à tracter, fabriquée à la main en France."
+    },
+    "bikeCamper": {
+      "title": "Caravane pour vélo | Nirvana Van",
+      "description": "La caravane vélo Nirvana Van, pour voyager à vélo et dormir à l’abri. Fabriquée à la main en France."
+    },
+    "configurator": {
+      "title": "Configurateur et devis | Nirvana Van",
+      "description": "Configurez votre Teardrop ou votre caravane vélo et demandez votre devis."
+    },
+    "contact": {
+      "title": "Contact et atelier à Lyon | Nirvana Van",
+      "description": "Une question ou un projet ? Contactez Nirvana Van ou venez découvrir l’atelier à Lyon."
+    }
   }
 }

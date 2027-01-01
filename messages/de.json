@@ -463,5 +463,27 @@
   },
   "utils": {
     "startingPrice": "Ab"
+  },
+  "seo": {
+    "home": {
+      "title": "Nirvana Van | Handgefertigte Mini-Wohnwagen aus Frankreich",
+      "description": "Teardrops und Fahrradwohnwagen, in Frankreich von Hand gefertigt: elegant, robust und durchdacht."
+    },
+    "teardrop": {
+      "title": "Teardrop Mini-Wohnwagen | Nirvana Van",
+      "description": "Die Teardrop von Nirvana Van: ein kompakter, leicht zu ziehender Mini-Wohnwagen, handgefertigt in Frankreich."
+    },
+    "bikeCamper": {
+      "title": "Fahrradwohnwagen | Nirvana Van",
+      "description": "Der Fahrradwohnwagen von Nirvana Van: mit dem Rad reisen und geschützt schlafen. Handgefertigt in Frankreich."
+    },
+    "configurator": {
+      "title": "Konfigurator und Angebot | Nirvana Van",
+      "description": "Konfigurieren Sie Ihre Teardrop oder Ihren Fahrradwohnwagen und fordern Sie ein Angebot an."
+    },
+    "contact": {
+      "title": "Kontakt und Werkstatt in Lyon | Nirvana Van",
+      "description": "Fragen oder ein Projekt? Kontaktieren Sie Nirvana Van oder besuchen Sie die Werkstatt in Lyon."
+    }
   }
 }

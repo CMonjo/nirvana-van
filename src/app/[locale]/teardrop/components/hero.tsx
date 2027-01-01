@@ -24,7 +24,7 @@ export default function Hero() {
         fill
         className='absolute inset-0 object-cover'
         sizes='100vw'
-        alt='hero'
+        alt='Teardrop Nirvana Van'
         priority
       />
 
