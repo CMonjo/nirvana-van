@@ -92,7 +92,7 @@ export default function Page() {
           </div>
         ))}
         <Bento />
-        <Specification productKey='teardrop' specs={5} />
+        <Specification productKey='teardrop' />
         <CTAConfig />
         <Socials />
         <FAQ productKey={'teardrop'} />
