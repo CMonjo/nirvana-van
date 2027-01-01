@@ -32,7 +32,9 @@ const NavigationItem = ({
   name,
   link,
   color,
+  compact = false,
 }: {
+  compact?: boolean;
   name: string;
   link: string;
   color: 'black' | 'white';
@@ -63,7 +65,11 @@ const NavigationItem = ({
       onMouseLeave={() => onHover('leave')}
     >
       <div>
-        <h3 className={`font-kobe11 text-xl font-normal text-${color}`}>
+        <h3
+          className={`font-kobe11 font-normal text-${color} ${
+            compact ? 'text-base md:text-xl' : 'text-xl'
+          }`}
+        >
           {name}
         </h3>
         <motion.div
@@ -104,7 +110,7 @@ export default function Navigation({
     <div
       className={
         nav === 'footer'
-          ? 'flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:gap-8'
+          ? 'flex flex-wrap items-center justify-center gap-x-4 gap-y-1 md:gap-8'
           : 'flex flex-col items-center gap-4 md:flex-row md:gap-8'
       }
     >
@@ -119,6 +125,7 @@ export default function Navigation({
               link={link.href}
               name={t(link.name)}
               color={color}
+              compact={nav === 'footer'}
             />
           </div>
         );
