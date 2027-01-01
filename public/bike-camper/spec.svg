@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="525 425 870 535">
+<style>*{vector-effect:non-scaling-stroke}</style>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+<!-- timon, attache et béquille -->
+<path d="M648 802H600L566 766M648 812H596L559 773"/><circle cx="558" cy="764" r="9"/>
+<rect x="669" y="752" width="8" height="122" rx="3"/><path d="M663 874H683"/>
+<!-- coque -->
+<path d="M648 800V610C648 515 735 441 865 441C935 441 985 455 1050 480C1150 522 1240 572 1300 620C1345 657 1373 695 1373 735V755C1373 785 1355 800 1325 800Z"/>
+<path d="M658 800V611C658 522 740 451 865 451C933 451 982 465 1046 489C1144 530 1234 580 1294 628C1337 663 1363 698 1363 736V755C1363 778 1350 790 1325 790H658"/>
+<!-- porte, charnières, poignée -->
+<rect x="741" y="497" width="196" height="265" rx="14"/><rect x="746" y="502" width="186" height="255" rx="10"/>
+<rect x="732" y="549" width="24" height="16" rx="3"/><rect x="732" y="687" width="24" height="16" rx="3"/>
+<circle cx="916" cy="636" r="11"/><circle cx="916" cy="636" r="4"/>
+<!-- châssis -->
+<rect x="660" y="800" width="668" height="12"/>
+<!-- roue -->
+<circle cx="1006" cy="812" r="89" fill="#F5F5F5"/><circle cx="1006" cy="812" r="76"/><path d="M1006 812L1082 812M1006 812L1076 841M1006 812L1060 866M1006 812L1035 882M1006 812L1006 888M1006 812L977 882M1006 812L952 866M1006 812L936 841M1006 812L930 812M1006 812L936 783M1006 812L952 758M1006 812L977 742M1006 812L1006 736M1006 812L1035 742M1006 812L1060 758M1006 812L1076 783" stroke-width="0.8"/><circle cx="1006" cy="812" r="10" fill="#F5F5F5"/>
+</g>
+<!-- cote de longueur -->
+<path d="M648 935H1373M648 920V950M1373 920V950" fill="none" stroke="#F1722A" stroke-width="2"/>
+</svg>
