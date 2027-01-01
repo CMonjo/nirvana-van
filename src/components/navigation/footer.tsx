@@ -14,26 +14,33 @@ export default function Footer() {
     <footer
       className={`flex w-full flex-col items-center justify-center bg-dark  text-white`}
     >
-      <div className='flex w-full flex-col items-center justify-center bg-dark-lighter px-6 py-8'>
-        <LinkWrapper href='/'>
-          <Image
-            src='/logo_full_white.png'
-            alt='Nirvana Van logo'
-            className='mb-2 md:mb-8'
-            width={150}
-            height={150}
-          />
-        </LinkWrapper>
-        <Typography
-          variant='caption'
-          className='mb-8 md:hidden'
-        >{`Nirvana Van © 2022 - ${Math.max(2027, new Date().getFullYear())}`}</Typography>
-        <Navigation color='white' nav='footer' />
-        <Typography variant='caption' className='mt-8'>
-          Lyon -{' '}
-          <a href='mailto:contact@nirvana-van.com'>contact@nirvana-van.com</a> -{' '}
-          <a href='tel:+33664049695'>+33 6 64 04 96 95</a>
-        </Typography>
+      <div className='flex w-full justify-center bg-dark-lighter px-6 py-8'>
+        <div className='flex w-full max-w-7xl flex-col items-center md:grid md:grid-cols-[1fr_auto_1fr] md:gap-8'>
+          <LinkWrapper href='/'>
+            <Image
+              src='/logo_full_white.png'
+              alt='Nirvana Van logo'
+              className='mb-2 md:mb-0 md:w-28'
+              width={150}
+              height={150}
+            />
+          </LinkWrapper>
+          <Typography
+            variant='caption'
+            className='mb-8 md:hidden'
+          >{`Nirvana Van © 2022 - ${Math.max(2027, new Date().getFullYear())}`}</Typography>
+          <Navigation color='white' nav='footer' />
+          <Typography
+            variant='caption'
+            className='mt-8 md:mt-0 md:flex md:flex-col md:items-end md:gap-1 md:justify-self-end'
+          >
+            <span>Lyon</span>
+            <span className='md:hidden'> - </span>
+            <a href='mailto:contact@nirvana-van.com'>contact@nirvana-van.com</a>
+            <span className='md:hidden'> - </span>
+            <a href='tel:+33664049695'>+33 6 64 04 96 95</a>
+          </Typography>
+        </div>
       </div>
       <div className='relative flex w-full flex-col-reverse items-center justify-between px-6 py-4 md:flex-row'>
         <div className='absolute left-1/2 hidden -translate-x-1/2 transform md:flex'>
