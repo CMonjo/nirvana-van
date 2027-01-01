@@ -50,7 +50,7 @@ export default function Video({
   };
 
   return (
-    <Section className='bg-bg-3 text-dark'>
+    <Section className='bg-grey text-dark'>
       <Container className='relative flex flex-col'>
         {isDesktop ? (
           <>
