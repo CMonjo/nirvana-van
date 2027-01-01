@@ -28,7 +28,7 @@ export default function Advantages({
         <SectionTitle title={title} />
         <div
           className={`
-          grid gap-6
+          grid gap-4
           ${advantages.length === 4 ? 'md:grid-cols-4' : ''}
           ${advantages.length === 3 ? 'md:grid-cols-3' : ''}
           ${advantages.length === 5 ? 'md:grid-cols-3' : ''}
