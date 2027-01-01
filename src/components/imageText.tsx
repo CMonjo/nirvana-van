@@ -36,7 +36,7 @@ export default function ImageText({
               fill
               sizes='(min-width: 768px) 60vw, 100vw'
               src={imageSource}
-              alt='bento'
+              alt={title}
               className='rounded-3xl object-cover'
             />
           </div>

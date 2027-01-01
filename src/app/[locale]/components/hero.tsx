@@ -15,7 +15,7 @@ export default function Hero() {
         fill
         className='absolute inset-0 object-cover'
         sizes='100vw'
-        alt='hero'
+        alt={t('hero.title')}
         priority
       />
 
@@ -35,7 +35,7 @@ export default function Hero() {
           src={`/home/french_flag.png`}
           width={40}
           height={20}
-          alt='logo'
+          alt=''
         />
         <Typography
           variant='h3'

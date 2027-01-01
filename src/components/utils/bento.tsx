@@ -48,7 +48,13 @@ const BentoImage = ({ url, text }: { url: string; text?: string }) => {
           <Typography variant='h2-acorn'>{text}</Typography>
         </div>
       ) : null}
-      <Image fill sizes='(min-width: 768px) 50vw, 100vw' src={url} alt={url} className='rounded-lg object-cover' />
+      <Image
+        fill
+        sizes='(min-width: 768px) 50vw, 100vw'
+        src={url}
+        alt={text || 'Nirvana Van'}
+        className='rounded-lg object-cover'
+      />
     </div>
   );
 };

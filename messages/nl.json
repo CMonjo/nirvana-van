@@ -322,7 +322,8 @@
       "description": "Alles wat je nodig hebt, zelfs comfort!",
       "models": {
         "teardrop": {
-          "name": "Teardrop"
+          "name": "Teardrop",
+          "description": "Alles wat je nodig hebt, zelfs comfort!"
         }
       },
       "specifications": {
@@ -424,6 +425,8 @@
   },
   "forms": {
     "contactForm": {
+      "privacy": "Je gegevens worden gebruikt om je vraag te beantwoorden.",
+      "privacyLink": "Privacybeleid",
       "firstname": "Voornaam",
       "lastname": "Achternaam",
       "email": "E-mail",
@@ -455,5 +458,27 @@
   },
   "utils": {
     "startingPrice": "Vanaf"
+  },
+  "seo": {
+    "home": {
+      "title": "Nirvana Van | Ambachtelijke minicaravans uit Frankrijk",
+      "description": "Teardrops en fietscaravans, met de hand gemaakt in Frankrijk: elegant, robuust en doordacht."
+    },
+    "teardrop": {
+      "title": "Teardrop minicaravan | Nirvana Van",
+      "description": "De Nirvana Van Teardrop: een compacte, makkelijk te trekken minicaravan, met de hand gemaakt in Frankrijk."
+    },
+    "bikeCamper": {
+      "title": "Fietscaravan | Nirvana Van",
+      "description": "De fietscaravan van Nirvana Van: reizen op de fiets en beschut slapen. Met de hand gemaakt in Frankrijk."
+    },
+    "configurator": {
+      "title": "Configurator en offerte | Nirvana Van",
+      "description": "Stel je Teardrop of fietscaravan samen en vraag een offerte aan."
+    },
+    "contact": {
+      "title": "Contact en atelier in Lyon | Nirvana Van",
+      "description": "Een vraag of een project? Neem contact op met Nirvana Van of bezoek het atelier in Lyon."
+    }
   }
 }

@@ -58,7 +58,7 @@ export default function Socials() {
                 className='rounded-3xl object-cover'
                 fill
                 sizes='(min-width: 768px) 224px, 112px'
-                alt={`social-image-r-${index + 1}`}
+                alt={`Nirvana Van, photo ${index + 1}`}
                 src={image}
               />
             </motion.div>
@@ -79,7 +79,7 @@ export default function Socials() {
                 className='rounded-3xl object-cover'
                 fill
                 sizes='(min-width: 768px) 224px, 112px'
-                alt={`social-image-l-${index + 1}`}
+                alt={`Nirvana Van, photo ${index + 1}`}
                 src={image}
               />
             </motion.div>

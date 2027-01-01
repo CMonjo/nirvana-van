@@ -38,20 +38,18 @@ export default function Button({
     'border-orange': color === 'orange' && variant === 'outlined',
   });
 
+  // Dark text on filled buttons: white on orange or green is hard to read
   const textClass = clsx({
+    'text-dark': variant === 'filled',
     'text-orange':
-      textColor === 'orange' ||
-      (!textColor &&
-        ((color === 'white' && variant === 'filled') ||
-          (color === 'orange' && variant === 'outlined'))),
+      variant === 'outlined' &&
+      (textColor === 'orange' || (!textColor && color === 'orange')),
     'text-white':
-      textColor === 'white' ||
-      (!textColor &&
-        (((color === 'green' || color === 'orange') && variant === 'filled') ||
-          (color === 'white' && variant === 'outlined'))),
+      variant === 'outlined' &&
+      (textColor === 'white' || (!textColor && color === 'white')),
     'text-green':
-      textColor === 'green' ||
-      (!textColor && color === 'green' && variant === 'outlined'),
+      variant === 'outlined' &&
+      (textColor === 'green' || (!textColor && color === 'green')),
   });
 
   const hoverBgClass = clsx({
@@ -62,8 +60,7 @@ export default function Button({
   });
 
   const hoverTextClass = clsx({
-    'hover:text-white': variant === 'outlined' && color !== 'white',
-    'hover:text-dark': variant === 'outlined' && color === 'white',
+    'hover:text-dark': variant === 'outlined',
   });
 
   const sizeClass = clsx({
@@ -78,8 +75,7 @@ export default function Button({
     'bg-white': disabled && color === 'white' && variant === 'outlined',
     'bg-orange': disabled && color === 'orange' && variant === 'outlined',
     'opacity-90': disabled && variant === 'filled',
-    'text-white': disabled && variant === 'outlined' && color !== 'white',
-    'text-dark': disabled && variant === 'outlined' && color === 'white',
+    'text-dark': disabled && variant === 'outlined',
   });
 
   return (

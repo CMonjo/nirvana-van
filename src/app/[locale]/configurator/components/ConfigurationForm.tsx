@@ -78,7 +78,10 @@ export default function ConfigurationForm({
       });
       return false;
     }
-    if (formData.phone && !validator.isMobilePhone(formData.phone, '')) {
+    if (
+      formData.phone &&
+      !validator.isMobilePhone(formData.phone.replace(/[\s.()-]/g, ''), '')
+    ) {
       setStatus({
         type: 'error',
         text: tStatus('invalidPhone'),
@@ -90,6 +93,9 @@ export default function ConfigurationForm({
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    const trapValue = new FormData(e.currentTarget as HTMLFormElement).get(
+      'nv_check'
+    );
     setStatus(null);
     if (!validators()) {
       return;
@@ -103,6 +109,7 @@ export default function ConfigurationForm({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
+          nv_check: trapValue,
           config,
           product:
             product?.key !== model?.key
@@ -142,12 +149,21 @@ export default function ConfigurationForm({
 
   return (
     <form onSubmit={handleSubmit} className='flex w-full flex-col gap-4'>
+      <input
+        type='text'
+        name='nv_check'
+        tabIndex={-1}
+        autoComplete='off'
+        aria-hidden='true'
+        className='hidden'
+      />
       <div className='flex flex-col gap-4 md:flex-row'>
         <Input
           value={formData.firstname}
           onChange={handleChange}
           required
           name='firstname'
+          autoComplete='given-name'
           color={color}
           label={tContactForm('firstname')}
         />
@@ -156,6 +172,7 @@ export default function ConfigurationForm({
           onChange={handleChange}
           required
           name='lastname'
+          autoComplete='family-name'
           color={color}
           label={tContactForm('lastname')}
         />
@@ -165,6 +182,7 @@ export default function ConfigurationForm({
         onChange={handleChange}
         required
         name='email'
+        autoComplete='email'
         type='email'
         color={color}
         label={tContactForm('email')}
@@ -174,8 +192,9 @@ export default function ConfigurationForm({
           value={formData.phone}
           onChange={handleChange}
           name='phone'
+          autoComplete='tel'
           color={color}
-          type='number'
+          type='tel'
           label={tContactForm('phone')}
         />
       </div>

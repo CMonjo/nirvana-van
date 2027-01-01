@@ -9,6 +9,12 @@ const nextConfig = {
         imageSizes: [16, 32, 48, 64, 96],
         formats: ['image/webp'],
     },
+    async redirects() {
+        return [
+            { source: '/rental', destination: '/', permanent: true },
+            { source: '/:locale(fr|en|de|nl)/rental', destination: '/:locale', permanent: true },
+        ];
+    },
     async rewrites() {
         return [
             {
