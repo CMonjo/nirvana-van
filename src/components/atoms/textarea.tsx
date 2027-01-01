@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { motion } from 'framer-motion';
 import clsx from 'clsx';
 
@@ -8,13 +8,18 @@ export default function Textarea({
   className,
   color = 'orange',
   required = false,
+  labelAbove = false,
   ...props
 }: {
   label?: string;
   color?: 'orange' | 'green';
   required?: boolean;
+  labelAbove?: boolean;
 } & React.TextareaHTMLAttributes<HTMLTextAreaElement>) {
   const [isFocused, setIsFocused] = useState(false);
+
+  const generatedId = useId();
+  const id = props.id ?? generatedId;
 
   const borderClass = clsx({
     'focus:border-green': color === 'green',
@@ -23,9 +28,15 @@ export default function Textarea({
 
   return (
     <div className={`relative w-full ${className || ''}`}>
-      {label && (
+      {label && labelAbove && (
+        <label htmlFor={id} className='mb-1 block px-2 text-sm text-dark'>
+          {label}
+          {required && <span className='text-red-500'>*</span>}
+        </label>
+      )}
+      {label && !labelAbove && (
         <motion.label
-          htmlFor={props.id}
+          htmlFor={id}
           className={`pointer-events-none absolute left-3 top-2 ${isFocused ? `text-white bg-${color}` : 'text-gray-500'} rounded-xl px-2 transition-all`}
           initial={{ scale: 1 }}
           animate={{
@@ -50,6 +61,8 @@ export default function Textarea({
       )}
       <textarea
         {...props}
+        id={id}
+        required={required}
         className={clsx(
           'w-full resize-none rounded-3xl border-2 border-grey px-3 py-2 transition-colors duration-300 ease-in-out focus:outline-none focus:ring-0',
           borderClass

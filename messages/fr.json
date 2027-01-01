@@ -424,6 +424,8 @@
   },
   "forms": {
     "contactForm": {
+      "privacy": "Vos informations servent à répondre à votre demande.",
+      "privacyLink": "Politique de confidentialité",
       "firstname": "Prénom",
       "lastname": "Nom",
       "email": "Email",

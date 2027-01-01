@@ -1,11 +1,25 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { escapeHtml } from '@/utils/escapeHtml';
 const brevo = require('@getbrevo/brevo');
 import * as config from '@/config';
 
 export async function POST(request: NextRequest) {
   try {
-    const { firstname, lastname, phone, email, message, subject, locale } =
-      await request.json();
+    const {
+      firstname,
+      lastname,
+      phone,
+      email,
+      message,
+      subject,
+      locale,
+      nv_check,
+    } = await request.json();
+
+    // Only bots fill in the hidden field: pretend it worked, send nothing
+    if (nv_check) {
+      return NextResponse.json({ message: 'messageSent' }, { status: 200 });
+    }
 
     let apiInstance = new brevo.TransactionalEmailsApi();
     let apiKey = apiInstance.authentications['apiKey'];
@@ -19,11 +33,11 @@ export async function POST(request: NextRequest) {
     sendSmtpEmail.subject = `Nouveau message de ${firstname} ${lastname?.toUpperCase()} (${email})`;
     sendSmtpEmail.htmlContent = `
         <p>Nouvelle demande de contact.</p>
-        <p><strong>Contact :</strong> ${firstname} ${lastname?.toUpperCase()} (${email})</p>
-        <p><strong>Téléphone :</strong> ${phone || 'Non renseigné'}</p>
-        <p><strong>Sujet :</strong> ${subject}</p>
-        <p><strong>Message :</strong> ${message}</p>
-        <p><strong>Langue utilisée:</strong> ${locale}</p>
+        <p><strong>Contact :</strong> ${escapeHtml(firstname)} ${escapeHtml(lastname?.toUpperCase())} (${escapeHtml(email)})</p>
+        <p><strong>Téléphone :</strong> ${escapeHtml(phone || 'Non renseigné')}</p>
+        <p><strong>Sujet :</strong> ${escapeHtml(subject)}</p>
+        <p><strong>Message :</strong> ${escapeHtml(message)}</p>
+        <p><strong>Langue utilisée:</strong> ${escapeHtml(locale)}</p>
       `;
     sendSmtpEmail.sender = {
       name: 'Nirvana Van - message de contact',

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { escapeHtml } from '@/utils/escapeHtml';
 const brevo = require('@getbrevo/brevo');
 import * as envConfig from '@/config';
 
@@ -43,12 +44,12 @@ function generateCustomerHTML(
 ): string {
   return `
         ${style}
-        <p>Nouvelle configuration pour ${product}.</p>
-        <p><strong>Contact :</strong> ${firstname} ${lastname}</p>
-        <p><strong>Téléphone :</strong> ${phone ? phone : 'Non renseigné'}</p>
-        <p><strong>Email :</strong> ${email}</p>
-        <p><strong>Message :</strong> ${message ? message : 'Aucun message renseigné'}</p>
-        <p><strong>Langue utilisée:</strong> ${locale}</p>
+        <p>Nouvelle configuration pour ${escapeHtml(product)}.</p>
+        <p><strong>Contact :</strong> ${escapeHtml(firstname)} ${escapeHtml(lastname)}</p>
+        <p><strong>Téléphone :</strong> ${escapeHtml(phone || 'Non renseigné')}</p>
+        <p><strong>Email :</strong> ${escapeHtml(email)}</p>
+        <p><strong>Message :</strong> ${escapeHtml(message || 'Aucun message renseigné')}</p>
+        <p><strong>Langue utilisée:</strong> ${escapeHtml(locale)}</p>
       `;
 }
 
@@ -61,8 +62,8 @@ function generateConfigHTML(data: any[]): string {
             .map(
               (option: { key: string; price: string }) => `
                 <div class="option">
-                  <span><strong>${option.key}</strong></span>
-                  <span class="price">${option.price}</span>
+                  <span><strong>${escapeHtml(option.key)}</strong></span>
+                  <span class="price">${escapeHtml(option.price)}</span>
                 </div>
               `
             )
@@ -70,7 +71,7 @@ function generateConfigHTML(data: any[]): string {
           if (item.name) {
             return `
               <hr class="divider">
-              <span class="title">${item.name}</span>
+              <span class="title">${escapeHtml(item.name)}</span>
               ${optionsContent}
             `;
           }
@@ -94,7 +95,13 @@ export async function POST(request: NextRequest) {
       mailSubject,
       mailMessage,
       locale,
+      nv_check,
     } = await request.json();
+
+    // Only bots fill in the hidden field: pretend it worked, send nothing
+    if (nv_check) {
+      return NextResponse.json({ message: 'success' }, { status: 200 });
+    }
 
     let apiInstance = new brevo.TransactionalEmailsApi();
     let apiKey = apiInstance.authentications['apiKey'];
