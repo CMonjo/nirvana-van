@@ -425,6 +425,8 @@
   },
   "forms": {
     "contactForm": {
+      "privacy": "Je gegevens worden gebruikt om je vraag te beantwoorden.",
+      "privacyLink": "Privacybeleid",
       "firstname": "Voornaam",
       "lastname": "Achternaam",
       "email": "E-mail",

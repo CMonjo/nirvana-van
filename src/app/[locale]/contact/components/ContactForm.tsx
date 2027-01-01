@@ -64,7 +64,10 @@ export default function ContactForm() {
       });
       return false;
     }
-    if (formData.phone && !validator.isMobilePhone(formData.phone, '')) {
+    if (
+      formData.phone &&
+      !validator.isMobilePhone(formData.phone.replace(/[\s.()-]/g, ''), '')
+    ) {
       setStatus({
         type: 'error',
         text: tStatus('invalidPhone'),
@@ -76,6 +79,9 @@ export default function ContactForm() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    const trapValue = new FormData(e.currentTarget as HTMLFormElement).get(
+      'nv_check'
+    );
     setStatus(null);
     if (!validators()) {
       return;
@@ -89,6 +95,7 @@ export default function ContactForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
+          nv_check: trapValue,
           locale: currentLocale,
         }),
       });
@@ -125,12 +132,22 @@ export default function ContactForm() {
   return (
     <>
       <form onSubmit={handleSubmit} className='flex w-full flex-col gap-4'>
+        <input
+          type='text'
+          name='nv_check'
+          tabIndex={-1}
+          autoComplete='off'
+          aria-hidden='true'
+          className='hidden'
+        />
         <div className='flex flex-col gap-4 md:flex-row'>
           <Input
             value={formData.firstname}
             onChange={handleChange}
             required
             name='firstname'
+            autoComplete='given-name'
+            labelAbove
             color='orange'
             label={tContactForm('firstname')}
           />
@@ -139,6 +156,8 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             name='lastname'
+            autoComplete='family-name'
+            labelAbove
             color='orange'
             label={tContactForm('lastname')}
           />
@@ -149,6 +168,8 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             name='email'
+            autoComplete='email'
+            labelAbove
             type='email'
             color='orange'
             label={tContactForm('email')}
@@ -157,8 +178,10 @@ export default function ContactForm() {
             value={formData.phone}
             onChange={handleChange}
             name='phone'
+            autoComplete='tel'
+            labelAbove
             color='orange'
-            type='number'
+            type='tel'
             label={tContactForm('phone')}
           />
         </div>
@@ -181,6 +204,7 @@ export default function ContactForm() {
         />
         <Textarea
           id='message'
+          labelAbove
           name='message'
           value={formData.message}
           onChange={handleChange}
@@ -205,6 +229,17 @@ export default function ContactForm() {
             </Button>
           </div>
         </div>
+
+        <p className='text-sm font-light text-gray-600'>
+          {tContactForm('privacy')}{' '}
+          <a
+            href='/legals/confidentialité.pdf'
+            target='_blank'
+            className='underline'
+          >
+            {tContactForm('privacyLink')}
+          </a>
+        </p>
       </form>
       <ConfirmationModal
         open={open}

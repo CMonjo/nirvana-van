@@ -433,6 +433,8 @@
   },
   "forms": {
     "contactForm": {
+      "privacy": "Ihre Angaben werden zur Beantwortung Ihrer Anfrage verwendet.",
+      "privacyLink": "Datenschutzerklärung",
       "firstname": "Vorname",
       "lastname": "Nachname",
       "email": "E-Mail",
