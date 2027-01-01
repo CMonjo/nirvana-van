@@ -117,7 +117,11 @@ export default function Select({
         required={required}
       >
         {options.map((option) => (
-          <option key={option.value} value={option.value}>
+          <option
+            key={option.value}
+            value={option.value}
+            className='bg-white text-dark'
+          >
             {option.label}
           </option>
         ))}
