@@ -15,14 +15,17 @@ import KeyIcon from '@mui/icons-material/Key';
 import PublicIcon from '@mui/icons-material/Public';
 import CottageIcon from '@mui/icons-material/Cottage';
 import { products } from '@/products/products';
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/utils/pageMetadata';
 
 const product = products.find((product) => product.key === 'bike-camper');
 
-export const metadata: Metadata = {
-  title: 'Nirvana Van - Bike Camper',
-  description: 'Nirvana Van - Bike Camper',
-};
+export function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}) {
+  return pageMetadata(locale, 'bikeCamper', '/bike-camper');
+}
 
 export default function Page() {
   const tPage = useTranslations('pages.bike-camper');

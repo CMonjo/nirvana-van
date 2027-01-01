@@ -456,5 +456,27 @@
   },
   "utils": {
     "startingPrice": "Starting at"
+  },
+  "seo": {
+    "home": {
+      "title": "Nirvana Van | Handmade mini caravans from France",
+      "description": "Teardrop and bike caravans handmade in France: elegant, sturdy and well designed."
+    },
+    "teardrop": {
+      "title": "Teardrop mini caravan | Nirvana Van",
+      "description": "The Nirvana Van Teardrop: a compact, easy-to-tow mini caravan, handmade in France."
+    },
+    "bikeCamper": {
+      "title": "Bike caravan | Nirvana Van",
+      "description": "The Nirvana Van bike caravan: travel by bike and sleep under cover. Handmade in France."
+    },
+    "configurator": {
+      "title": "Configurator and quote | Nirvana Van",
+      "description": "Configure your Teardrop or bike caravan and request a quote."
+    },
+    "contact": {
+      "title": "Contact and workshop in Lyon | Nirvana Van",
+      "description": "A question or a project? Contact Nirvana Van or visit the workshop in Lyon."
+    }
   }
 }

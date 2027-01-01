@@ -57,7 +57,7 @@ export default function Socials() {
               <Image
                 className='rounded-3xl object-cover'
                 fill
-                alt={`social-image-r-${index + 1}`}
+                alt={`Nirvana Van, photo ${index + 1}`}
                 src={image}
               />
             </motion.div>
@@ -77,7 +77,7 @@ export default function Socials() {
               <Image
                 className='rounded-3xl object-cover'
                 fill
-                alt={`social-image-l-${index + 1}`}
+                alt={`Nirvana Van, photo ${index + 1}`}
                 src={image}
               />
             </motion.div>

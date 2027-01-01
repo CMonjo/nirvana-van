@@ -7,12 +7,15 @@ import Bento from './components/bento';
 import Socials from './components/socials';
 import Models from './components/models';
 import Partners from './components/partners';
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/utils/pageMetadata';
 
-export const metadata: Metadata = {
-  title: 'Nirvana Van',
-  description: 'Nirvana Van',
-};
+export function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}) {
+  return pageMetadata(locale, 'home', '');
+}
 
 export default function Home() {
   return (

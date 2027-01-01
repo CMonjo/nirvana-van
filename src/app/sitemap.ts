@@ -6,9 +6,8 @@ import { routing } from '@/i18n/routing';
 const host = 'https://nirvana-van.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  console.log(getEntry('/'));
   return [
-    getEntry('/'),
+    getEntry(''),
     getEntry('/teardrop'),
     getEntry('/bike-camper'),
     getEntry('/configurator'),
@@ -19,7 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 function getEntry(href: any) {
   return {
     url: `${host}/${routing.defaultLocale}${href}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 1,
     alternates: {

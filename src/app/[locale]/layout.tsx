@@ -11,6 +11,29 @@ import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { GoogleTagManager, GoogleAnalytics } from '@next/third-parties/google';
 
+// Company details read by search engines
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: 'Nirvana Van',
+  url: 'https://nirvana-van.com',
+  image: 'https://nirvana-van.com/og.jpg',
+  email: 'contact@nirvana-van.com',
+  telephone: '+33664049695',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '370 Boulevard de Balmont',
+    postalCode: '69009',
+    addressLocality: 'Lyon',
+    addressCountry: 'FR',
+  },
+  sameAs: [
+    'https://www.youtube.com/@nirvanavan',
+    'https://www.facebook.com/people/Nirvana-van/100087201987137/',
+    'https://www.instagram.com/nirvanavan_/',
+  ],
+};
+
 export default async function RootLayout({
   children,
   params: { locale },
@@ -32,6 +55,10 @@ export default async function RootLayout({
       <body
         className={`${kobe11.variable} ${acorn.variable} font-kobe11 antialiased`}
       >
+        <script
+          type='application/ld+json'
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }}
+        />
         <NextIntlClientProvider messages={messages}>
           <AppRouterCacheProvider>
             {children}
@@ -52,33 +79,7 @@ export default async function RootLayout({
 }
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://nirvana-van.com'),
   title: 'Nirvana Van',
-  description: 'Des teardrops élégantes, robustes et bien pensées.',
-  openGraph: {
-    type: 'website',
-    locale: 'fr_FR',
-    url: 'https://nirvana-van.com/',
-    siteName: 'Nirvana Van',
-    images: [
-      {
-        url: 'TODO BANNER',
-        width: 1600,
-        height: 1200,
-        alt: 'Nirvana Van',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    images: [
-      {
-        url: 'TODO BANNER',
-        width: 1600,
-        height: 1200,
-        alt: 'Nirvana Van',
-      },
-    ],
-  },
   authors: [{ name: 'Camille MONJO', url: 'https://cmonjo.com/' }],
-  keywords: ['Nirvana Van', 'CMonjo'],
 };

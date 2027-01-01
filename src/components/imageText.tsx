@@ -35,7 +35,7 @@ export default function ImageText({
             <Image
               fill
               src={imageSource}
-              alt='bento'
+              alt={title}
               className='rounded-3xl object-cover'
             />
           </div>
