@@ -29,10 +29,6 @@ import ConfirmationModal from '@/components/ConfirmationModal';
 import ModelSpecifications from '../bike-camper/components/modelSpecifications';
 import type { Metadata } from 'next';
 
-// export const metadata: Metadata = {
-//   title: 'Nirvana Van - Configurator',
-//   description: 'Nirvana Van - Configurator',
-// };
 
 export default function Configurator() {
   //State
@@ -109,8 +105,6 @@ export default function Configurator() {
 
   return (
     <div className='min-h-screen bg-bg-2'>
-      <title>Nirvana Van - Configurator</title>
-      <meta name='description' content='Nirvana Van - Configurator' />
       <Header fixedMenu />
 
       {!product ? <ChooseProduct /> : null}
@@ -124,7 +118,7 @@ export default function Configurator() {
         <>
           <Section className='bg-white'>
             <Container className='flex-col'>
-              <SectionTitle title={`${tPage('subtitle')}`} className='mb-4' />
+              <SectionTitle as='h1' title={`${tPage('subtitle')}`} className='mb-4' />
               <div className='relative block h-auto w-full'>
                 <div className='mx-auto flex w-full justify-between gap-x-6'>
                   <div className='flex w-full flex-col gap-4'>

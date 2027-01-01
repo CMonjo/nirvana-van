@@ -31,7 +31,7 @@ export default function ChooseProduct() {
   return (
     <Section className='bg-white' topoBackground>
       <Container className='flex-col'>
-        <SectionTitle title={tPage('title')} className='mb-4' />
+        <SectionTitle as='h1' title={tPage('title')} className='mb-4' />
         <div className='flex w-full flex-col gap-4 lg:flex-row'>
           <Model
             productKey='teardrop'
