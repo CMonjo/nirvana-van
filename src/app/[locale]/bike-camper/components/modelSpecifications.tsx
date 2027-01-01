@@ -60,6 +60,7 @@ export default function ModelSpecifications({
                   src={model.image}
                   alt={`${model.key} model specifications`}
                   fill
+                  sizes='(min-width: 768px) 50vw, 100vw'
                   className='rounded-2xl object-cover'
                 />
               </div>

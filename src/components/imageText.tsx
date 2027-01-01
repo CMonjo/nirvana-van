@@ -34,6 +34,7 @@ export default function ImageText({
           <div className='relative flex min-h-[300px] w-full flex-[4] items-center justify-center rounded-3xl bg-orange md:min-h-[500px]'>
             <Image
               fill
+              sizes='(min-width: 768px) 60vw, 100vw'
               src={imageSource}
               alt={title}
               className='rounded-3xl object-cover'
