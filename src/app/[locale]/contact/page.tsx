@@ -7,12 +7,15 @@ import SectionTitle from '@/components/sections/title';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import Typography from '@/components/atoms/typography';
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/utils/pageMetadata';
 
-export const metadata: Metadata = {
-  title: 'Nirvana Van - Contact',
-  description: 'Nirvana Van - Contact',
-};
+export function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}) {
+  return pageMetadata(locale, 'contact', '/contact');
+}
 
 export default function Contact() {
   const tPage = useTranslations('pages.contact');
@@ -23,7 +26,7 @@ export default function Contact() {
       <Section className='bg-white'>
         <Container className='flex-col'>
           <div className='flex w-full max-w-3xl flex-col items-center justify-center gap-4 rounded-3xl bg-grey px-4 py-8 md:p-16'>
-            <SectionTitle title={tPage('contactUs')} />
+            <SectionTitle as='h1' title={tPage('contactUs')} />
             <ContactForm />
           </div>
           <div className='flex w-full max-w-3xl flex-col items-center gap-4 rounded-3xl bg-grey px-4 py-8 md:p-16'>
