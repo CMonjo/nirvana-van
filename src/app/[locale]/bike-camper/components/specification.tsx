@@ -36,22 +36,22 @@ export default function Specification() {
       <Container className='flex-col'>
         <SectionTitle title={t('title')} />
         <div className='flex w-full flex-col items-center gap-6 rounded-3xl bg-grey px-4 py-6 md:flex-row md:items-end md:px-8 md:py-8'>
-          <figure className='w-full md:flex-[855]'>
+          <figure className='w-full md:flex-[740]'>
             <img
               src='/bike-camper/spec.svg'
               alt=''
-              width={855}
-              height={535}
+              width={740}
+              height={440}
               className='h-auto w-full'
             />
             {label(4, length)}
           </figure>
-          <figure className='w-[42%] md:w-auto md:flex-[359]'>
+          <figure className='w-[42%] md:w-auto md:flex-[307]'>
             <img
-              src='/bike-camper/spec-rear.svg'
+              src='/bike-camper/spec-front.svg'
               alt=''
-              width={359}
-              height={535}
+              width={307}
+              height={440}
               className='h-auto w-full'
             />
             {label(3, width)}
