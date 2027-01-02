@@ -77,7 +77,7 @@ yarn format:fix   # prettier
 
 ## Technique
 
-Next.js 14 (App Router), React 18, TypeScript, Tailwind + MUI, next-intl, framer-motion.
+Next.js 16 (App Router), React 19, TypeScript, Tailwind + MUI, next-intl, framer-motion.
 
 | Sujet                                                 | Où                                                                                                                                                                                   |
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -161,6 +161,7 @@ Français simple et chaleureux. Vouvoiement du client, « nous » pour l'atelier
 - Le prix de base est écrit à deux endroits : `product.basePrice` et `model.basePrice`. Les changer ensemble.
 - `classic` et `premium` ont chacun leur copie complète des options. Un changement de prix ou d'option se fait en général dans les deux.
 - États d'une option : `included` (comprise), `onDemand` (sur demande), `soldOut` / `comingSoon` (barrée), `disabled` (non cliquable).
+- La photo du modèle prend la couleur choisie (`configurator/components/modelPhoto.tsx`) grâce à deux calques par modèle dans `public/configurator-color/`. Si la photo d'un modèle change, il faut refaire ses calques.
 - Photo d'une option : `public/<produit>/configurator/<picture>`. La casse compte en production (`.JPG` ≠ `.jpg`).
 
 ## Traductions
