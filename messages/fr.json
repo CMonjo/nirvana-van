@@ -55,6 +55,7 @@
       "subtitle": "Créez la caravane de vos rêves",
       "receiveEmailQuote": "Recevez votre configuration par email !",
       "basket": {
+        "details": "Détails",
         "yourConfiguration": "Votre configuration",
         "receiveQuote": "Recevoir ma configuration par email",
         "total": "TOTAL",

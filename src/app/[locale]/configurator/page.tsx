@@ -244,7 +244,7 @@ export default function Configurator() {
                       }}
                       color={product.color}
                     >
-                      Détails
+                      {tBasket('details')}
                     </Button>
                   </div>
                 </div>
