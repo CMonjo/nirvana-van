@@ -55,6 +55,7 @@
       "subtitle": "Create the caravan of your dreams",
       "receiveEmailQuote": "Receive your configuration by email!",
       "basket": {
+        "details": "Details",
         "yourConfiguration": "Your configuration",
         "receiveQuote": "Send my configuration by email",
         "total": "TOTAL",
@@ -275,7 +276,7 @@
         },
         "3": {
           "title": "Exterior height",
-          "value": "174 cm"
+          "value": "130 cm"
         },
         "4": {
           "title": "Exterior dimensions",

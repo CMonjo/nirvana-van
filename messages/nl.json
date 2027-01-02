@@ -55,6 +55,7 @@
       "subtitle": "Stel de caravan van je dromen samen",
       "receiveEmailQuote": "Ontvang je configuratie per e-mail!",
       "basket": {
+        "details": "Details",
         "yourConfiguration": "Jouw configuratie",
         "receiveQuote": "Mijn configuratie per e-mail ontvangen",
         "total": "TOTAAL",
@@ -275,7 +276,7 @@
         },
         "3": {
           "title": "Buitenhoogte",
-          "value": "174 cm"
+          "value": "130 cm"
         },
         "4": {
           "title": "Buitenafmetingen",

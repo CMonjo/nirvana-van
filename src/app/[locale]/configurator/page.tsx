@@ -112,6 +112,7 @@ export default function Configurator() {
         <ModelSpecifications
           productKey={product.key}
           title={tProduct(`${product.key}.name`)}
+          titleAs='h1'
         />
       ) : null}
       {product && model ? (
@@ -244,7 +245,7 @@ export default function Configurator() {
                       }}
                       color={product.color}
                     >
-                      Détails
+                      {tBasket('details')}
                     </Button>
                   </div>
                 </div>

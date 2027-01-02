@@ -22,6 +22,9 @@ export default function Basket({
   const tPage = useTranslations('pages.configurator');
   const t = useTranslations('pages.configurator.basket');
 
+  // Le total est TTC : la TVA à 20 % en représente un sixième
+  const vat = Math.round((productConfiguration.totalPrice / 6) * 100) / 100;
+
   return (
     <ConfiguratorCard className='gap-2 p-4'>
       <Typography className='font-medium'>{t('yourConfiguration')}</Typography>
@@ -64,7 +67,7 @@ export default function Basket({
         </div>
         <Typography variant='caption'>
           {tPage('include')}{' '}
-          <AnimatedPrice price={productConfiguration.totalPrice * 0.2} />
+          <AnimatedPrice price={vat} />
           {` `}
           {t('vat')}{' '}
         </Typography>

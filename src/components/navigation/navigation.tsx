@@ -130,8 +130,8 @@ export default function Navigation({
       }
     >
       {links.map((link) => {
-        // Dans le menu du haut, l'accueil reste visible, même sur l'accueil
-        if (hideHome && link.href === '/' && nav !== 'header') {
+        // Sur l'accueil, seul le bas de page (compact) cache le lien Accueil
+        if (hideHome && link.href === '/' && compact) {
           return <div className='hidden' key={link.name.toLocaleLowerCase()} />;
         }
 
