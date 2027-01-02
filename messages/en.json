@@ -5,6 +5,11 @@
     "description": "Handcrafted mini-caravans"
   },
   "pages": {
+    "notFound": {
+      "title": "Page not found",
+      "description": "It doesn't exist or has moved. Let's get back on the road from the home page!",
+      "home": "Back to home"
+    },
     "home": {
       "hero": {
         "title": "Hit the road",

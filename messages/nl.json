@@ -5,6 +5,11 @@
     "description": "Ambachtelijke bouw van minicaravans"
   },
   "pages": {
+    "notFound": {
+      "title": "Pagina niet gevonden",
+      "description": "Deze pagina bestaat niet of is verhuisd. Laten we opnieuw vertrekken vanaf de homepagina!",
+      "home": "Terug naar home"
+    },
     "home": {
       "hero": {
         "title": "Ga op pad",
