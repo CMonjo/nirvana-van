@@ -29,9 +29,11 @@ const SpecItem = ({
 export default function ModelSpecifications({
   productKey,
   title,
+  titleAs,
 }: {
   productKey: string;
   title: string;
+  titleAs?: 'h1' | 'h2';
 }) {
   const product = products.find((product) => product.key === productKey);
   const tProduct = useTranslations(`products.${productKey}.models`);
@@ -43,7 +45,7 @@ export default function ModelSpecifications({
   return (
     <Section className='bg-white' topoBackground>
       <Container className='flex-col'>
-        <SectionTitle title={title} />
+        <SectionTitle as={titleAs} title={title} />
         <div className='flex w-full flex-col gap-4 md:flex-row'>
           {product?.models?.map((model) => (
             <div
