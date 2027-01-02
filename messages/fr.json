@@ -68,6 +68,7 @@
       "options": {
         "main_color": "Couleur",
         "shade_color": "Teinte",
+        "color_notice": "Aperçu indicatif : la teinte réelle peut varier selon l'écran.",
         "axle": "Essieu",
         "classic_axle_500kg": "Essieu classique 500 kg",
         "classic_axle_600_750kg": "Essieu classique 600/750 kg",
