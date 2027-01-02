@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter } from '@/i18n/routing';
 import { useTransition } from 'react';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { localesName, Locale } from '@/i18n/routing';
 import Select from '../atoms/select';
 import LanguageIcon from '@mui/icons-material/Language';
@@ -15,6 +15,7 @@ export default function LocaleSwitcher({
   size?: 'small' | 'medium';
 }) {
   const currentLocale = useLocale();
+  const t = useTranslations('navigation');
   const router = useRouter();
   const [isPending, startTransition] = useTransition();
   const pathname = usePathname();
@@ -27,6 +28,7 @@ export default function LocaleSwitcher({
 
   return (
     <Select
+      ariaLabel={t('language')}
       options={localesName}
       value={currentLocale}
       onChange={onSelectChange}
