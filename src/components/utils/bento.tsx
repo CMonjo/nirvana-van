@@ -40,7 +40,15 @@ const BentoItem = ({ className, ...rest }: BentoItemProps) => {
   );
 };
 
-const BentoImage = ({ url, text }: { url: string; text?: string }) => {
+const BentoImage = ({
+  url,
+  text,
+  alt,
+}: {
+  url: string;
+  text?: string;
+  alt?: string;
+}) => {
   return (
     <div className='relative h-full w-full items-center justify-center rounded-3xl '>
       {text ? (
@@ -57,7 +65,7 @@ const BentoImage = ({ url, text }: { url: string; text?: string }) => {
         fill
         sizes='(min-width: 768px) 50vw, 100vw'
         src={url}
-        alt={text || 'Nirvana Van'}
+        alt={alt || text || 'Nirvana Van'}
         className='rounded-lg object-cover'
       />
     </div>

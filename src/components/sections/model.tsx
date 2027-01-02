@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
 import Image from 'next/image';
+import { Link } from '@/i18n/routing';
 import Transition from '../atoms/transition';
 import Typography from '../atoms/typography';
 import { ProductType } from '@/products/types';
@@ -9,6 +10,7 @@ import { useTranslations } from 'next-intl';
 const Model = ({
   productKey,
   onClick,
+  href,
   customImage,
   button,
   stacked = false,
@@ -17,6 +19,8 @@ const Model = ({
   stacked?: boolean;
   productKey: ProductType;
   onClick?: (productKey: ProductType) => void;
+  // Avec stacked : toute la carte devient un vrai lien
+  href?: string;
   customImage?: string;
   button: React.ReactNode;
 }) => {
@@ -32,9 +36,9 @@ const Model = ({
 
   if (stacked) {
     return (
-      <div
-        onClick={handleClick}
-        className={`flex w-full flex-col overflow-hidden rounded-3xl bg-grey text-dark ${onClick ? 'cursor-pointer' : ''}`}
+      <Link
+        href={href || `/${productKey}`}
+        className='flex w-full flex-col overflow-hidden rounded-3xl bg-grey text-dark'
       >
         <div className='relative aspect-[3/2] w-full'>
           <Image
@@ -48,13 +52,14 @@ const Model = ({
         <div className='flex items-center justify-between gap-3 px-4 py-3 md:px-6'>
           <Typography
             variant='h2-acorn'
+            html='h3'
             className='font-acorn !text-2xl font-medium md:!text-3xl'
           >
             {tProduct(`name`)}
           </Typography>
           {button}
         </div>
-      </div>
+      </Link>
     );
   }
 

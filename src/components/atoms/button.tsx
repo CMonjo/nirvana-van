@@ -11,7 +11,10 @@ export default function Button({
   size = 'medium',
   disabled = false,
   textColor,
+  as: Tag = 'button',
 }: {
+  // 'span' quand le bouton est déjà dans un lien
+  as?: 'button' | 'span';
   onClick?: () => void;
   children: React.ReactNode;
   className?: string;
@@ -79,9 +82,9 @@ export default function Button({
   });
 
   return (
-    <button
+    <Tag
       onClick={onClick}
-      disabled={disabled}
+      disabled={Tag === 'button' ? disabled : undefined}
       className={clsx(
         bgClass,
         borderClass,
@@ -96,6 +99,6 @@ export default function Button({
     >
       {icon ? <span className={clsx(`mr-1`)}>{icon}</span> : null}
       <span>{children}</span>
-    </button>
+    </Tag>
   );
 }

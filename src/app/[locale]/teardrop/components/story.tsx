@@ -29,6 +29,7 @@ const Buttons = () => {
 
 export default function Story() {
   const tPage = useTranslations('pages.teardrop.story');
+  const tPhotos = useTranslations('photos');
 
   return (
     <Section className='bg-white' topoBackground>
@@ -48,7 +49,7 @@ export default function Story() {
           <div className='flex w-full justify-center md:w-2/5 md:justify-end'>
             <Image
               src='/teardrop/story2.png'
-              alt='Nirvana Van'
+              alt={tPhotos('teardropStory')}
               width={1155}
               height={600}
               className='w-full'
