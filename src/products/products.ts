@@ -260,7 +260,6 @@ export const products: IProduct[] = [
               {
                 key: 'parking_brake',
                 price: 90,
-                disabled: true,
                 picture: 'parkingBrake.JPG',
               },
               {
