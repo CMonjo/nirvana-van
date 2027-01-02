@@ -112,6 +112,7 @@ export default function Configurator() {
         <ModelSpecifications
           productKey={product.key}
           title={tProduct(`${product.key}.name`)}
+          titleAs='h1'
         />
       ) : null}
       {product && model ? (
