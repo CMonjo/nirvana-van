@@ -46,16 +46,27 @@ export default function Specification() {
             />
             {label(4, length)}
           </figure>
-          <figure className='w-[42%] md:w-auto md:flex-[307]'>
-            <img
-              src='/bike-camper/spec-front.svg'
-              alt=''
-              width={307}
-              height={440}
-              className='h-auto w-full'
-            />
-            {label(3, width)}
-          </figure>
+          <div className='flex w-1/2 items-stretch gap-1 md:w-auto md:flex-[370]'>
+            <figure className='min-w-0 flex-1'>
+              <img
+                src='/bike-camper/spec-front.svg'
+                alt=''
+                width={335}
+                height={440}
+                className='h-auto w-full'
+              />
+              {label(3, width)}
+            </figure>
+            <div className='flex rotate-180 items-center justify-center pt-6 [writing-mode:vertical-rl]'>
+              <Typography variant='body2' className='text-center'>
+                {tDimension('2.title')}
+                {colon}{' '}
+                <span className='whitespace-nowrap font-medium'>
+                  {t('3.value')}
+                </span>
+              </Typography>
+            </div>
+          </div>
         </div>
       </Container>
     </Section>
