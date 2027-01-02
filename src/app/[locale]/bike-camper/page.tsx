@@ -73,7 +73,7 @@ export default function Page() {
           advantages={advantages}
         />
         <Video
-          source='/bike-camper/video.mov'
+          source='/bike-camper/video.mp4'
           thumbnail='/bike-camper/hero.JPG'
           showSocials
         />
