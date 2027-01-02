@@ -11,6 +11,7 @@ import { useTranslations } from 'next-intl';
 
 export default function Story() {
   const tPage = useTranslations('pages.bike-camper.story');
+  const tPhotos = useTranslations('photos');
   const tConfigurator = useTranslations('pages.configurator');
   const tAction = useTranslations('actions');
 
@@ -42,7 +43,7 @@ export default function Story() {
           <div className='flex w-full justify-center md:w-2/5 md:justify-end'>
             <Image
               src='/bike-camper/story.png'
-              alt='Nirvana Van'
+              alt={tPhotos('bikeStory')}
               width={1155}
               height={600}
               className='w-full'

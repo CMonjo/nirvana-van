@@ -1,10 +1,55 @@
 {
+  "photos": {
+    "gallery": {
+      "1": "Teardrop orange en camping au pied d'une montagne",
+      "2": "Teardrop verte et aluminium dans une prairie",
+      "3": "Teardrop blanche et sa voiture au bord de l'eau au coucher du soleil",
+      "4": "Teardrops et caravane vélo Nirvana Van sur un salon",
+      "5": "Teardrop vert clair avec le hayon de cuisine ouvert",
+      "6": "Lit double sous le lanterneau d'une teardrop",
+      "7": "Cuisine arrière d'une teardrop violette avec glacière Dometic",
+      "8": "Film projeté sur un écran à l'intérieur d'une teardrop",
+      "9": "Teardrop turquoise avec cuisine arrière et glacière sortie",
+      "10": "Teardrop rose attelée à une voiture, cuisine ouverte",
+      "11": "Réchaud et cafetière sur la tablette d'une cuisine de teardrop",
+      "12": "Vaisselle et provisions rangées sur les étagères d'une teardrop",
+      "13": "Voiture et teardrop devant l'arc de triomphe de Montpellier",
+      "14": "Cuisine en bois d'une teardrop avec évier, réserve d'eau et glacière",
+      "15": "Douchette et évier dans la cuisine en bois d'une teardrop",
+      "16": "Teardrop noire et aluminium avec barres de toit et roue de secours",
+      "17": "Teardrop violette et aluminium dans l'atelier Nirvana Van",
+      "18": "Teardrop violette avec porte ouverte et porte-vélo",
+      "19": "Porte ouverte d'une teardrop violette, lit beige à l'intérieur",
+      "20": "Intérieur d'une teardrop avec lit, placards en bois et tablette",
+      "21": "Évier, douchette et bassine pliable dans une cuisine de teardrop",
+      "22": "Réserve d'eau et réchaud rangés sous le plan de travail",
+      "23": "Lanterneau ouvert sur le toit d'une teardrop violette",
+      "24": "Porte et fenêtre entrouverte d'une teardrop violette",
+      "25": "Teardrop verte avec porte ouverte et barres de toit en forêt",
+      "26": "Teardrop verte vue de l'arrière, hayon de cuisine ouvert",
+      "27": "Intérieur vert d'une teardrop avec tablette en bois",
+      "28": "Tiroirs et placards verts d'une cuisine de teardrop"
+    },
+    "shell": "Coque de caravane vélo en cours de ponçage à l'atelier",
+    "pieces": "Pièces de bois découpées sur l'établi de l'atelier",
+    "arch": "Teardrop blanche et sa voiture devant un arc de triomphe",
+    "workshop": "L'artisan de Nirvana Van assis sur un châssis dans son atelier",
+    "teardropStory": "Teardrop blanche au bord de l'eau et étagères de sa cuisine",
+    "bikeStory": "Pause café contre une caravane vélo bleue, et caravane vélo verte en balade",
+    "bikeHero": "Caravane vélo bleue attelée à un vélo dans une prairie",
+    "teardropHero": "Teardrop verte avec cuisine arrière ouverte face aux collines"
+  },
   "manifest": {
     "name": "Nirvana Van",
     "shortName": "Nirvana Van",
     "description": "Fabrication artisanale de mini-caravanes"
   },
   "pages": {
+    "notFound": {
+      "title": "Cette page est introuvable",
+      "description": "Elle n'existe pas ou a changé d'adresse. Reprenons la route depuis l'accueil !",
+      "home": "Retour à l'accueil"
+    },
     "home": {
       "hero": {
         "title": "Prenez la route",
@@ -13,7 +58,7 @@
       },
       "models": {
         "title": "Votre aventure sur-mesure",
-        "description": "Découvrez une nouvelle façon de voyager où le confort rencontre la simplicité. <br />Nos mini-caravanes vous offrent tout le nécessaire pour des expériences inoubliables."
+        "description": "Découvrez une nouvelle façon de voyager où le confort rencontre la simplicité. <br/>Nos mini-caravanes vous offrent tout le nécessaire pour des expériences inoubliables."
       },
       "partners": {
         "title": "Ils parlent de nous"
@@ -68,6 +113,7 @@
       "options": {
         "main_color": "Couleur",
         "shade_color": "Teinte",
+        "color_notice": "Aperçu indicatif : la teinte réelle peut varier selon l'écran.",
         "axle": "Essieu",
         "classic_axle_500kg": "Essieu classique 500 kg",
         "classic_axle_600_750kg": "Essieu classique 600/750 kg",
@@ -203,7 +249,7 @@
           "value": "354 cm"
         },
         "5": {
-          "title": "Pas de permis nécessaire",
+          "title": "Permis B suffisant",
           "value": "PTAC ≤ 750 kg"
         }
       },
@@ -301,6 +347,7 @@
     }
   },
   "navigation": {
+    "language": "Langue",
     "home": "Accueil",
     "teardrop": "Teardrop",
     "bike-camper": "Caravane Vélo",
@@ -346,7 +393,7 @@
           "specifications": {
             "shellMaterials": "Fibre de verre",
             "chassisMaterials": "Aluminium",
-            "insulation": "Polyester extrudé 20 mm",
+            "insulation": "Polystyrène extrudé 20 mm",
             "interiorFinish": "Feutrine",
             "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
@@ -359,7 +406,7 @@
           "specifications": {
             "shellMaterials": "Panneau sandwich",
             "chassisMaterials": "Aluminium",
-            "insulation": "Polyester extrudé 20 mm",
+            "insulation": "Polystyrène extrudé 20 mm",
             "interiorFinish": "PVC Blanc",
             "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
@@ -394,7 +441,7 @@
     "otherQuestions": "Si vous avez d'autres questions, n'hésitez pas à nous contacter, nous serons heureux de vous répondre !",
     "teardrop": {
       "question1": "Faut-il un permis spécial pour conduire une Teardrop ?",
-      "answer1": "Non, aucun permis supplémentaire n'est nécessaire pour tracter une Teardrop dont le PTAC se situe entre 500 et 750 kg. Cependant, veillez à ce que le PTAC combiné de la caravane et du véhicule tracteur ne dépasse pas 3 500 kg, sans quoi une formation spécifique (B96) sera requise.",
+      "answer1": "Non, le permis B suffit pour tracter une Teardrop, dont le PTAC se situe entre 500 et 750 kg.",
       "question2": "La Teardrop peut-elle être tractée par n'importe quel véhicule ?",
       "answer2": "Grâce à son faible poids, la Teardrop peut être tractée par la plupart des voitures. Pour en être certain, référez-vous aux données constructeur de votre véhicule ou vérifiez votre carte grise : soustrayez la ligne F2 à la ligne F3, le résultat doit être supérieur ou égal à 500 kg.",
       "question3": "Proposez-vous un service après-vente ?",
@@ -414,7 +461,7 @@
       "question2": "Est-ce que je peux me la faire livrer ?",
       "answer2": "Oui, la livraison est possible. Contactez-nous pour connaître les modalités en fonction de votre localisation.",
       "question3": "Où est-il possible de dormir avec ?",
-      "answer3": "La caravane peut être utilisée partout où le bivouac est autorisé. Renseignez-vous sur la réglementation locale : en général, vous pouvez vous installer dans la nature pour une nuit, à condition de respecter l'environnement.",
+      "answer3": "Partout où l'on peut légalement s'installer : campings, aires prévues pour cela ou terrains privés avec l'accord du propriétaire. Le bivouac est réglementé, et les règles changent selon les communes, les parcs naturels et les pays : renseignez-vous sur place avant de vous arrêter.",
       "question4": "Proposez-vous un service après-vente ?",
       "answer4": "Oui, toutes nos caravanes sont garanties 2 ans. Nous assurons également un suivi en cas de besoin.",
       "question5": "Quel est le délai de fabrication ?",

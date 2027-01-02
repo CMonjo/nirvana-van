@@ -9,11 +9,12 @@ import Models from './components/models';
 import Partners from './components/partners';
 import { pageMetadata } from '@/utils/pageMetadata';
 
-export function generateMetadata({
-  params: { locale },
+export async function generateMetadata({
+  params,
 }: {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
   return pageMetadata(locale, 'home', '');
 }
 
@@ -26,7 +27,7 @@ export default function Home() {
         <Partners />
         <Models />
         <Video
-          source='/home/video.mov'
+          source='/home/video.mp4'
           thumbnail='/home/video_thumbnail.jpeg'
           showSocials
           //   title={tPage('video.title')}

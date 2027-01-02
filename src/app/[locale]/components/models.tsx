@@ -2,24 +2,15 @@
 import React from 'react';
 import Container from '@/components/atoms/container';
 import Button from '@/components/atoms/button';
-import { useRouter } from '@/i18n/routing';
 import Section from '@/components/atoms/section';
-import { ProductType } from '@/products/types';
 import Model from '@/components/sections/model';
 import SectionTitle from '@/components/sections/title';
 import { useTranslations } from 'next-intl';
 import Typography from '@/components/atoms/typography';
 
 export default function Models() {
-  const router = useRouter();
   const t = useTranslations('pages.home.models');
   const tAction = useTranslations('actions');
-
-  const handleClick = (productKey: ProductType) => {
-    router.push({
-      pathname: `/${productKey}`,
-    });
-  };
 
   return (
     <Section className='bg-white'>
@@ -32,9 +23,9 @@ export default function Models() {
           <Model
             stacked
             productKey='teardrop'
-            onClick={handleClick}
+            href='/teardrop'
             button={
-              <Button color={'orange'} size='medium'>
+              <Button as='span' color={'orange'} size='medium'>
                 {tAction('discover')}
               </Button>
             }
@@ -43,9 +34,9 @@ export default function Models() {
           <Model
             stacked
             productKey='bike-camper'
-            onClick={handleClick}
+            href='/bike-camper'
             button={
-              <Button color={'green'} size='medium'>
+              <Button as='span' color={'green'} size='medium'>
                 {tAction('discover')}
               </Button>
             }

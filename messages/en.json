@@ -1,10 +1,55 @@
 {
+  "photos": {
+    "gallery": {
+      "1": "Orange teardrop camping at the foot of a mountain",
+      "2": "Green and aluminium teardrop in a meadow",
+      "3": "White teardrop and car by the water at sunset",
+      "4": "Nirvana Van teardrops and bike camper at a trade show",
+      "5": "Light green teardrop with its kitchen hatch open",
+      "6": "Double bed under a teardrop roof vent",
+      "7": "Rear kitchen of a purple teardrop with a Dometic cool box",
+      "8": "Film projected on a screen inside a teardrop",
+      "9": "Turquoise teardrop with rear kitchen and cool box pulled out",
+      "10": "Pink teardrop hitched to a car with its kitchen open",
+      "11": "Stove and coffee maker on a teardrop kitchen shelf",
+      "12": "Dishes and food stored on teardrop shelves",
+      "13": "Car and teardrop in front of the triumphal arch in Montpellier",
+      "14": "Wooden teardrop kitchen with sink, water tank and cool box",
+      "15": "Hand shower and sink in a wooden teardrop kitchen",
+      "16": "Black and aluminium teardrop with roof bars and spare wheel",
+      "17": "Purple and aluminium teardrop in the Nirvana Van workshop",
+      "18": "Purple teardrop with open door and bike rack",
+      "19": "Open door of a purple teardrop with a beige bed inside",
+      "20": "Teardrop interior with bed, wooden cupboards and folding table",
+      "21": "Sink, hand shower and folding basin in a teardrop kitchen",
+      "22": "Water tank and stove stored under the worktop",
+      "23": "Open roof vent on a purple teardrop",
+      "24": "Door of a purple teardrop with its window ajar",
+      "25": "Green teardrop with open door and roof bars in the woods",
+      "26": "Green teardrop seen from the rear with its kitchen hatch open",
+      "27": "Green teardrop interior with a wooden folding table",
+      "28": "Green drawers and cupboards in a teardrop kitchen"
+    },
+    "shell": "Bike camper shell being sanded in the workshop",
+    "pieces": "Cut wooden parts on the workshop bench",
+    "arch": "White teardrop and car in front of a triumphal arch",
+    "workshop": "The Nirvana Van craftsman sitting on a chassis in his workshop",
+    "teardropStory": "White teardrop by the water and its kitchen shelves",
+    "bikeStory": "Coffee break beside a blue bike camper, and a green bike camper on a ride",
+    "bikeHero": "Blue bike camper hitched to a bicycle in a meadow",
+    "teardropHero": "Green teardrop with open rear kitchen facing the hills"
+  },
   "manifest": {
     "name": "Nirvana Van",
     "short_name": "Nirvana Van",
     "description": "Handcrafted mini-caravans"
   },
   "pages": {
+    "notFound": {
+      "title": "Page not found",
+      "description": "It doesn't exist or has moved. Let's get back on the road from the home page!",
+      "home": "Back to home"
+    },
     "home": {
       "hero": {
         "title": "Hit the road",
@@ -13,7 +58,7 @@
       },
       "models": {
         "title": "Your tailor-made adventure",
-        "description": "Discover a new way of travelling where comfort meets simplicity. <br />Our mini-caravans give you everything you need for unforgettable experiences."
+        "description": "Discover a new way of travelling where comfort meets simplicity. <br/>Our mini-caravans give you everything you need for unforgettable experiences."
       },
       "partners": {
         "title": "They talk about us"
@@ -68,6 +113,7 @@
       "options": {
         "main_color": "Color",
         "shade_color": "Shade",
+        "color_notice": "Preview only: the actual shade may differ from your screen.",
         "axle": "Axle",
         "classic_axle_500kg": "Classic axle 500 kg",
         "classic_axle_600_750kg": "Classic axle 600/750 kg",
@@ -203,7 +249,7 @@
           "value": "354 cm"
         },
         "5": {
-          "title": "No licence required",
+          "title": "Standard car licence is enough",
           "value": "GVWR ≤ 750 kg"
         }
       },
@@ -301,6 +347,7 @@
     }
   },
   "navigation": {
+    "language": "Language",
     "home": "Home",
     "teardrop": "Teardrop",
     "bike-camper": "Bike Camper",
@@ -394,7 +441,7 @@
     "otherQuestions": "Have more questions? Don’t hesitate to contact us – we’ll be happy to help!",
     "teardrop": {
       "question1": "Do I need a special license to tow a Teardrop?",
-      "answer1": "No additional license is required to tow a Teardrop with a gross vehicle weight (GVW) between 500 and 750 kg. Just make sure the combined GVW of the trailer and your car does not exceed 3,500 kg — otherwise, you’ll need a B96 endorsement.",
+      "answer1": "No, a standard car licence (category B) is enough to tow a Teardrop, which has a gross vehicle weight (GVW) between 500 and 750 kg.",
       "question2": "Can a Teardrop be towed by any vehicle?",
       "answer2": "Thanks to its light weight, the Teardrop can be towed by most cars. To be sure, check your car’s technical specifications or your registration certificate: subtract line F2 from F3 — the result should be 500 kg or more.",
       "question3": "Do you offer after-sales service?",
@@ -414,7 +461,7 @@
       "question2": "Can it be delivered to me?",
       "answer2": "Yes, delivery is available. Just get in touch with us to check the options for your location.",
       "question3": "Where am I allowed to sleep with it?",
-      "answer3": "You can use the caravan wherever wild camping is permitted. Always check local regulations – in many places, one-night stays in nature are allowed as long as you respect the environment.",
+      "answer3": "Anywhere you are legally allowed to stay: campsites, designated areas, or private land with the owner's permission. Wild camping is regulated, and the rules vary between municipalities, nature parks and countries, so check locally before you stop.",
       "question4": "Do you offer after-sales service?",
       "answer4": "Absolutely! All our caravans come with a 2-year warranty, and we’re here to help if you need support or repairs.",
       "question5": "How long does it take to build?",

@@ -1,10 +1,11 @@
 import { pageMetadata } from '@/utils/pageMetadata';
 
-export function generateMetadata({
-  params: { locale },
+export async function generateMetadata({
+  params,
 }: {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
   return pageMetadata(locale, 'configurator', '/configurator');
 }
 

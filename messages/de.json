@@ -1,10 +1,55 @@
 {
+  "photos": {
+    "gallery": {
+      "1": "Orangefarbene Teardrop beim Campen am Fuß eines Berges",
+      "2": "Grüne Teardrop aus Aluminium auf einer Wiese",
+      "3": "Weiße Teardrop mit Auto am Wasser bei Sonnenuntergang",
+      "4": "Teardrops und Fahrradwohnwagen von Nirvana Van auf einer Messe",
+      "5": "Hellgrüne Teardrop mit geöffneter Küchenklappe",
+      "6": "Doppelbett unter der Dachluke einer Teardrop",
+      "7": "Heckküche einer violetten Teardrop mit Dometic-Kühlbox",
+      "8": "Filmprojektion auf einer Leinwand in der Teardrop",
+      "9": "Türkisfarbene Teardrop mit Heckküche und ausgezogener Kühlbox",
+      "10": "Rosa Teardrop am Auto mit geöffneter Küche",
+      "11": "Kocher und Espressokanne auf der Ablage einer Teardrop-Küche",
+      "12": "Geschirr und Vorräte in den Regalen einer Teardrop",
+      "13": "Auto und Teardrop vor dem Triumphbogen in Montpellier",
+      "14": "Holzküche einer Teardrop mit Spüle, Wassertank und Kühlbox",
+      "15": "Handbrause und Spüle in der Holzküche einer Teardrop",
+      "16": "Schwarze Teardrop aus Aluminium mit Dachträgern und Ersatzrad",
+      "17": "Violette Teardrop aus Aluminium in der Werkstatt von Nirvana Van",
+      "18": "Violette Teardrop mit offener Tür und Fahrradträger",
+      "19": "Offene Tür einer violetten Teardrop mit beigem Bett",
+      "20": "Innenraum einer Teardrop mit Bett, Holzschränken und Klapptisch",
+      "21": "Spüle, Handbrause und Faltschüssel in einer Teardrop-Küche",
+      "22": "Wassertank und Kocher unter der Arbeitsplatte verstaut",
+      "23": "Geöffnete Dachluke einer violetten Teardrop",
+      "24": "Tür einer violetten Teardrop mit geöffnetem Fenster",
+      "25": "Grüne Teardrop mit offener Tür und Dachträgern im Wald",
+      "26": "Grüne Teardrop von hinten mit geöffneter Küchenklappe",
+      "27": "Grüner Innenraum einer Teardrop mit Klapptisch aus Holz",
+      "28": "Grüne Schubladen und Schränke einer Teardrop-Küche"
+    },
+    "shell": "Rohbau eines Fahrradwohnwagens beim Schleifen in der Werkstatt",
+    "pieces": "Zugeschnittene Holzteile auf der Werkbank",
+    "arch": "Weiße Teardrop mit Auto vor einem Triumphbogen",
+    "workshop": "Der Handwerker von Nirvana Van auf einem Fahrgestell in seiner Werkstatt",
+    "teardropStory": "Weiße Teardrop am Wasser und ihre Küchenregale",
+    "bikeStory": "Kaffeepause am blauen Fahrradwohnwagen und grüner Fahrradwohnwagen auf Tour",
+    "bikeHero": "Blauer Fahrradwohnwagen an einem Fahrrad auf einer Wiese",
+    "teardropHero": "Grüne Teardrop mit offener Heckküche vor einer Hügellandschaft"
+  },
   "manifest": {
     "name": "Nirvana Van",
     "short_name": "Nirvana Van",
     "description": "Handgefertigte Mini-Caravans"
   },
   "pages": {
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "description": "Diese Seite existiert nicht oder ist umgezogen. Starten wir neu auf der Startseite!",
+      "home": "Zur Startseite"
+    },
     "home": {
       "hero": {
         "title": "Ab auf die Straße",
@@ -68,6 +113,7 @@
       "options": {
         "main_color": "Farbe",
         "shade_color": "Farbton",
+        "color_notice": "Nur eine Vorschau: Der tatsächliche Farbton kann vom Bildschirm abweichen.",
         "axle": "Achse",
         "classic_axle_500kg": "Klassische Achse 500 kg",
         "classic_axle_600_750kg": "Klassische Achse 600/750 kg",
@@ -203,7 +249,7 @@
           "value": "354 cm"
         },
         "5": {
-          "title": "Führerscheinfrei",
+          "title": "Führerschein Klasse B genügt",
           "value": "zGG ≤ 750 kg"
         }
       },
@@ -301,6 +347,7 @@
     }
   },
   "navigation": {
+    "language": "Sprache",
     "home": "Startseite",
     "teardrop": "Teardrop",
     "bike-camper": "Fahrradwohnwagen",
@@ -402,7 +449,7 @@
     "otherQuestions": "Noch Fragen? Schreiben Sie uns gern – wir freuen uns auf Sie!",
     "teardrop": {
       "question1": "Brauche ich einen speziellen Führerschein für eine Teardrop?",
-      "answer1": "Nein, für eine Teardrop mit einem zulässigen Gesamtgewicht (zGG) zwischen 500 und 750 kg ist kein zusätzlicher Führerschein erforderlich. Achten Sie nur darauf, dass das kombinierte zGG von Fahrzeug und Anhänger 3.500 kg nicht übersteigt – sonst ist eine B96-Erweiterung notwendig.",
+      "answer1": "Nein, der Führerschein Klasse B genügt für eine Teardrop mit einem zulässigen Gesamtgewicht (zGG) zwischen 500 und 750 kg.",
       "question2": "Kann ich die Teardrop mit jedem Auto ziehen?",
       "answer2": "Ja – dank ihres geringen Gewichts lässt sich die Teardrop mit den meisten Autos ziehen. Zur Sicherheit werfen Sie einen Blick in den Fahrzeugschein: F3 minus F2 sollte mindestens 500 kg ergeben.",
       "question3": "Bieten Sie einen Kundendienst an?",
@@ -422,7 +469,7 @@
       "question2": "Kann der Caravan geliefert werden?",
       "answer2": "Ja, eine Lieferung ist möglich. Melden Sie sich bei uns, um die Details für Ihren Standort zu erfahren.",
       "question3": "Wo darf man damit übernachten?",
-      "answer3": "Überall dort, wo Wildcampen erlaubt ist. Informieren Sie sich über die örtlichen Regeln – meist ist eine Übernachtung in der Natur erlaubt, solange man die Umwelt respektiert.",
+      "answer3": "Überall dort, wo es gesetzlich erlaubt ist: auf Campingplätzen, ausgewiesenen Plätzen oder Privatgrundstücken mit Zustimmung des Eigentümers. Wildcampen ist gesetzlich geregelt, und die Regeln unterscheiden sich je nach Gemeinde, Naturpark und Land. Informieren Sie sich bitte vor Ort, bevor Sie Halt machen.",
       "question4": "Gibt es einen Kundenservice nach dem Kauf?",
       "answer4": "Ja, alle unsere Caravans haben 2 Jahre Garantie. Und wir stehen Ihnen bei Fragen oder Reparaturen jederzeit zur Seite.",
       "question5": "Wie lange dauert die Herstellung?",

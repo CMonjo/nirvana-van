@@ -38,18 +38,24 @@ export default function SocialLinks({
     <div
       className={`flex items-center justify-center gap-4 text-black ${className}`}
     >
-      <LinkWrapper href='https://www.youtube.com/@nirvanavan' target='_blank'>
+      <LinkWrapper
+        href='https://www.youtube.com/@nirvanavan'
+        target='_blank'
+        aria-label='Nirvana Van, YouTube'
+      >
         <YouTubeIcon style={{ fontSize: fontSize.youtube }} />
       </LinkWrapper>
       <LinkWrapper
         href='https://www.facebook.com/people/Nirvana-van/100087201987137/'
         target='_blank'
+        aria-label='Nirvana Van, Facebook'
       >
         <FacebookIcon style={{ fontSize: fontSize.facebook }} />
       </LinkWrapper>
       <LinkWrapper
         href='https://www.instagram.com/nirvanavan_/'
         target='_blank'
+        aria-label='Nirvana Van, Instagram'
       >
         <InstagramIcon style={{ fontSize: fontSize.instagram }} />
       </LinkWrapper>

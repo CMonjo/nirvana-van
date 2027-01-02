@@ -20,11 +20,12 @@ import { pageMetadata } from '@/utils/pageMetadata';
 
 const product = products.find((product) => product.key === 'bike-camper');
 
-export function generateMetadata({
-  params: { locale },
+export async function generateMetadata({
+  params,
 }: {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
   return pageMetadata(locale, 'bikeCamper', '/bike-camper');
 }
 
@@ -73,7 +74,7 @@ export default function Page() {
           advantages={advantages}
         />
         <Video
-          source='/bike-camper/video.mov'
+          source='/bike-camper/video.mp4'
           thumbnail='/bike-camper/hero.JPG'
           showSocials
         />

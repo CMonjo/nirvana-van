@@ -1,10 +1,55 @@
 {
+  "photos": {
+    "gallery": {
+      "1": "Oranje teardrop op een kampeerplek aan de voet van een berg",
+      "2": "Groen-aluminium teardrop in een weiland",
+      "3": "Witte teardrop met auto aan het water bij zonsondergang",
+      "4": "Teardrops en fietscaravan van Nirvana Van op een beurs",
+      "5": "Lichtgroene teardrop met geopende keukenklep",
+      "6": "Tweepersoonsbed onder het dakluik van een teardrop",
+      "7": "Achterkeuken van een paarse teardrop met Dometic-koelbox",
+      "8": "Film op een projectiescherm in een teardrop",
+      "9": "Turquoise teardrop met achterkeuken en uitgeschoven koelbox",
+      "10": "Roze teardrop achter een auto met open keuken",
+      "11": "Kooktoestel en koffiepot op het blad van een teardropkeuken",
+      "12": "Servies en proviand op de planken van een teardrop",
+      "13": "Auto en teardrop voor de triomfboog van Montpellier",
+      "14": "Houten keuken van een teardrop met spoelbak, watertank en koelbox",
+      "15": "Handdouche en spoelbak in de houten keuken van een teardrop",
+      "16": "Zwart-aluminium teardrop met dakdragers en reservewiel",
+      "17": "Paars-aluminium teardrop in de werkplaats van Nirvana Van",
+      "18": "Paarse teardrop met open deur en fietsendrager",
+      "19": "Open deur van een paarse teardrop met beige bed",
+      "20": "Interieur van een teardrop met bed, houten kastjes en tafeltje",
+      "21": "Spoelbak, handdouche en opvouwbare teil in een teardropkeuken",
+      "22": "Watertank en kooktoestel onder het werkblad",
+      "23": "Open dakluik op een paarse teardrop",
+      "24": "Deur van een paarse teardrop met raam op een kier",
+      "25": "Groene teardrop met open deur en dakdragers in het bos",
+      "26": "Groene teardrop van achteren met geopende keukenklep",
+      "27": "Groen interieur van een teardrop met houten tafeltje",
+      "28": "Groene lades en kastjes in een teardropkeuken"
+    },
+    "shell": "Romp van een fietscaravan die in de werkplaats wordt geschuurd",
+    "pieces": "Gezaagde houten onderdelen op de werkbank",
+    "arch": "Witte teardrop met auto voor een triomfboog",
+    "workshop": "De vakman van Nirvana Van op een chassis in zijn werkplaats",
+    "teardropStory": "Witte teardrop aan het water en de keukenplanken",
+    "bikeStory": "Koffiepauze bij een blauwe fietscaravan en een groene fietscaravan onderweg",
+    "bikeHero": "Blauwe fietscaravan achter een fiets in een weiland",
+    "teardropHero": "Groene teardrop met open achterkeuken en uitzicht op heuvels"
+  },
   "manifest": {
     "name": "Nirvana Van",
     "shortName": "Nirvana Van",
     "description": "Ambachtelijke bouw van minicaravans"
   },
   "pages": {
+    "notFound": {
+      "title": "Pagina niet gevonden",
+      "description": "Deze pagina bestaat niet of is verhuisd. Laten we opnieuw vertrekken vanaf de homepagina!",
+      "home": "Terug naar home"
+    },
     "home": {
       "hero": {
         "title": "Ga op pad",
@@ -13,7 +58,7 @@
       },
       "models": {
         "title": "Jouw avontuur op maat",
-        "description": "Ontdek een nieuwe manier van reizen waarbij comfort en eenvoud samenkomen. <br />Onze minicaravans bieden alles wat je nodig hebt voor onvergetelijke ervaringen."
+        "description": "Ontdek een nieuwe manier van reizen waarbij comfort en eenvoud samenkomen. <br/>Onze minicaravans bieden alles wat je nodig hebt voor onvergetelijke ervaringen."
       },
       "partners": {
         "title": "Zij praten over ons"
@@ -68,6 +113,7 @@
       "options": {
         "main_color": "Kleur",
         "shade_color": "Tint",
+        "color_notice": "Alleen een voorbeeld: de echte tint kan afwijken van je scherm.",
         "axle": "As",
         "classic_axle_500kg": "Klassieke as 500 kg",
         "classic_axle_600_750kg": "Klassieke as 600/750 kg",
@@ -203,7 +249,7 @@
           "value": "354 cm"
         },
         "5": {
-          "title": "Geen extra rijbewijs nodig",
+          "title": "Rijbewijs B volstaat",
           "value": "MTM ≤ 750 kg"
         }
       },
@@ -301,6 +347,7 @@
     }
   },
   "navigation": {
+    "language": "Taal",
     "home": "Home",
     "teardrop": "Teardrop",
     "bike-camper": "Fietscaravan",
@@ -394,7 +441,7 @@
     "otherQuestions": "Heb je nog andere vragen? Neem gerust contact met ons op, we helpen je graag!",
     "teardrop": {
       "question1": "Heb je een speciaal rijbewijs nodig voor een Teardrop?",
-      "answer1": "Nee, voor het trekken van een Teardrop met een MTM tussen 500 en 750 kg is geen extra rijbewijs nodig. Let er wel op dat de gezamenlijke MTM van de caravan en de trekauto niet boven de 3500 kg uitkomt, anders is een specifieke opleiding (B96) vereist.",
+      "answer1": "Nee, rijbewijs B volstaat voor het trekken van een Teardrop met een MTM tussen 500 en 750 kg.",
       "question2": "Kan elk voertuig de Teardrop trekken?",
       "answer2": "Dankzij het lage gewicht kunnen de meeste auto's de Teardrop trekken. Raadpleeg voor de zekerheid de gegevens van de fabrikant of je Franse kentekenbewijs: trek regel F2 af van regel F3, de uitkomst moet minstens 500 kg zijn.",
       "question3": "Bieden jullie service na verkoop?",
@@ -414,7 +461,7 @@
       "question2": "Kan ik hem laten bezorgen?",
       "answer2": "Ja, bezorging is mogelijk. Neem contact met ons op voor de voorwaarden in jouw regio.",
       "question3": "Waar kun je erin slapen?",
-      "answer3": "De caravan kan overal worden gebruikt waar wildkamperen is toegestaan. Controleer de lokale regels: meestal mag je een nacht in de natuur staan, zolang je het milieu respecteert.",
+      "answer3": "Overal waar het wettelijk is toegestaan: op campings, aangewezen plaatsen of privéterrein met toestemming van de eigenaar. Voor wildkamperen gelden regels, en die verschillen per gemeente, natuurpark en land. Informeer dus ter plaatse voordat je stopt.",
       "question4": "Bieden jullie service na verkoop?",
       "answer4": "Ja, al onze caravans hebben 2 jaar garantie. We zorgen ook voor opvolging als dat nodig is.",
       "question5": "Wat is de levertijd?",

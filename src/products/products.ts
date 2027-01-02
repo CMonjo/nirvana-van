@@ -322,12 +322,6 @@ export const products: IProduct[] = [
                 included: true,
               },
               {
-                key: 'felt_finish',
-                price: 0,
-                disabled: true,
-                included: true,
-              },
-              {
                 key: 'insulation',
                 price: 0,
                 disabled: true,

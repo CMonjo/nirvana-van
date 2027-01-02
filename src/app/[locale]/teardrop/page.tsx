@@ -21,11 +21,12 @@ import { pageMetadata } from '@/utils/pageMetadata';
 
 const product = products.find((product) => product.key === 'teardrop');
 
-export function generateMetadata({
-  params: { locale },
+export async function generateMetadata({
+  params,
 }: {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
   return pageMetadata(locale, 'teardrop', '/teardrop');
 }
 
@@ -77,7 +78,7 @@ export default function Page() {
           color={product?.color}
         />
         <Video
-          source='/teardrop/video.mov'
+          source='/home/video.mp4'
           thumbnail='/home/video_thumbnail.jpeg'
           showSocials
         />

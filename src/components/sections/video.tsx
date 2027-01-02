@@ -60,7 +60,8 @@ export default function Video({
                 loop
                 muted
                 preload='none'
-                className='h-[460px] w-full '>
+                className='h-[460px] w-full '
+              >
                 <source src={source} type='video/mp4' />
                 Your browser does not support the video tag.
               </video>
@@ -92,7 +93,7 @@ export default function Video({
               </div>
               <Image
                 src={thumbnail}
-                alt={'Video thumbnail'}
+                alt=''
                 fill
                 style={{ objectFit: 'cover' }}
                 className='rounded-3xl'

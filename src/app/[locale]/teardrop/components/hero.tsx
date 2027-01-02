@@ -11,6 +11,7 @@ const product = products.find((product) => product.key === 'teardrop');
 
 export default function Hero() {
   const t = useTranslations('utils');
+  const tPhotos = useTranslations('photos');
   const tProduct = useTranslations(`products.${product?.key}`);
 
   const lowestPrice = product?.models?.reduce((min, model) => {
@@ -24,7 +25,7 @@ export default function Hero() {
         fill
         className='absolute inset-0 object-cover'
         sizes='100vw'
-        alt='Teardrop Nirvana Van'
+        alt={tPhotos('teardropHero')}
         priority
       />
 
