@@ -72,7 +72,8 @@ export default function Header({
         style={{ top: `${dismissBanner ? 0 : 40}px` }}
       >
         <div className='relative flex h-20 w-full max-w-7xl items-center justify-between px-6'>
-          <div className='hidden lg:flex'>
+          {/* Menu plus serré entre 1024 et 1280 px, sinon il touche le logo */}
+          <div className='hidden lg:flex lg:[&>div]:gap-4 xl:[&>div]:gap-8 lg:[&_h3]:text-base xl:[&_h3]:text-xl'>
             <Navigation color={headerFixed ? 'black' : 'white'} nav='header' />
           </div>
           <LinkWrapper
