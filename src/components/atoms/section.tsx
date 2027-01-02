@@ -5,7 +5,7 @@ const Section = ({
   className = '',
   innerClassName = '',
   topoBackground = false,
-  imageBackground = '/bg_topo.png',
+  imageBackground = '/bg_topo.webp',
 }: {
   children: React.ReactNode;
   className?: string;

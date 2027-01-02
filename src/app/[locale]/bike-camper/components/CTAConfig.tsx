@@ -13,7 +13,7 @@ export default function CTAConfig() {
     <Section
       className={`bg-${product?.color} min-h-[55vh] py-16`}
       topoBackground={true}
-      imageBackground={`/rent.jpeg`}
+      imageBackground={`/rent.webp`}
       innerClassName='flex items-center justify-start'
     >
       <div className='absolute inset-0 bg-black/30' />

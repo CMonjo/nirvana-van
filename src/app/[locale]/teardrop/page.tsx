@@ -77,7 +77,7 @@ export default function Page() {
           color={product?.color}
         />
         <Video
-          source='/teardrop/video.mov'
+          source='/home/video.mp4'
           thumbnail='/home/video_thumbnail.jpeg'
           showSocials
         />

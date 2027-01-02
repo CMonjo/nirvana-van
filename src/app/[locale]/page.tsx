@@ -26,7 +26,7 @@ export default function Home() {
         <Partners />
         <Models />
         <Video
-          source='/home/video.mov'
+          source='/home/video.mp4'
           thumbnail='/home/video_thumbnail.jpeg'
           showSocials
           //   title={tPage('video.title')}
