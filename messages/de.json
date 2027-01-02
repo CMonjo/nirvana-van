@@ -220,20 +220,20 @@
     },
     "bike-camper": {
       "hero": {
-        "title": "Bike Camper"
+        "title": "Fahrradwohnwagen"
       },
       "story": {
         "title": "Eine neue Art zu reisen – mit dem Fahrrad",
         "description": "Ob Kurztrip oder große Tour: Unser Fahrrad-Wohnwagen begleitet Sie überall hin. Leicht zu ziehen, schnell aufgebaut und zuverlässig – Ihr gemütliches Zuhause für unterwegs. Konzentrieren Sie sich auf das Wesentliche: Radeln Sie frei und erleben Sie die Natur hautnah."
       },
       "video": {
-        "title": "Der Bike Camper in Aktion!",
-        "left": "Der Bike Camper",
+        "title": "Der Fahrradwohnwagen in Aktion!",
+        "left": "Der Fahrradwohnwagen",
         "right": "In Aktion!"
       },
       "history": {
         "title": "Ein Herzensprojekt",
-        "description": "Nachdem wir mit unseren Teardrops das Autoreisen revolutioniert haben, brachten wir im Frühjahr 2025 den Bike Camper auf den Markt, um Radreisenden dieselbe Freiheit zu bieten. Nach mehreren Prototypen und Praxistests entstand ein leichter, robuster und ergonomischer Mini-Caravan für lange Distanzen.",
+        "description": "Nachdem wir mit unseren Teardrops das Autoreisen revolutioniert haben, brachten wir im Frühjahr 2025 den Fahrradwohnwagen auf den Markt, um Radreisenden dieselbe Freiheit zu bieten. Nach mehreren Prototypen und Praxistests entstand ein leichter, robuster und ergonomischer Mini-Caravan für lange Distanzen.",
         "missionTitle": "Unsere Mission?",
         "mission": "Radreisen zugänglicher und komfortabler denn je zu machen - ohne Kompromisse bei Einfachheit und Freude am Reisen."
       },
@@ -302,7 +302,7 @@
   "navigation": {
     "home": "Startseite",
     "teardrop": "Teardrop",
-    "bike-camper": "Bike Camper",
+    "bike-camper": "Fahrradwohnwagen",
     "configurator": "Konfigurator",
     "contact": "Kontakt",
     "legalNotice": "Impressum",
@@ -336,7 +336,7 @@
       }
     },
     "bike-camper": {
-      "name": "Bike Camper",
+      "name": "Fahrradwohnwagen",
       "description": "Ultraleicht ohne Verzicht auf Praktikabilität!",
       "options": {
         "main_color": {
