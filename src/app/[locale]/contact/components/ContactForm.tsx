@@ -9,6 +9,7 @@ import { useState } from 'react';
 import * as config from '@/config';
 import { products } from '@/products/products';
 import { useLocale, useTranslations } from 'next-intl';
+import trackLead from '@/utils/trackLead';
 import ConfirmationModal from '@/components/ConfirmationModal';
 //@ts-ignore
 import validator from 'validator';
@@ -101,6 +102,8 @@ export default function ContactForm() {
       });
 
       if (response.ok) {
+        // trapValue : rempli seulement par les robots
+        if (!trapValue) trackLead('contact', { locale: currentLocale });
         setOpen(true);
         setStatus({
           type: 'success',
