@@ -203,7 +203,7 @@
           "value": "354 cm"
         },
         "5": {
-          "title": "Geen extra rijbewijs nodig",
+          "title": "Rijbewijs B volstaat",
           "value": "MTM ≤ 750 kg"
         }
       },
@@ -394,7 +394,7 @@
     "otherQuestions": "Heb je nog andere vragen? Neem gerust contact met ons op, we helpen je graag!",
     "teardrop": {
       "question1": "Heb je een speciaal rijbewijs nodig voor een Teardrop?",
-      "answer1": "Nee, voor het trekken van een Teardrop met een MTM tussen 500 en 750 kg is geen extra rijbewijs nodig. Let er wel op dat de gezamenlijke MTM van de caravan en de trekauto niet boven de 3500 kg uitkomt, anders is een specifieke opleiding (B96) vereist.",
+      "answer1": "Nee, rijbewijs B volstaat voor het trekken van een Teardrop met een MTM tussen 500 en 750 kg.",
       "question2": "Kan elk voertuig de Teardrop trekken?",
       "answer2": "Dankzij het lage gewicht kunnen de meeste auto's de Teardrop trekken. Raadpleeg voor de zekerheid de gegevens van de fabrikant of je Franse kentekenbewijs: trek regel F2 af van regel F3, de uitkomst moet minstens 500 kg zijn.",
       "question3": "Bieden jullie service na verkoop?",
@@ -414,7 +414,7 @@
       "question2": "Kan ik hem laten bezorgen?",
       "answer2": "Ja, bezorging is mogelijk. Neem contact met ons op voor de voorwaarden in jouw regio.",
       "question3": "Waar kun je erin slapen?",
-      "answer3": "De caravan kan overal worden gebruikt waar wildkamperen is toegestaan. Controleer de lokale regels: meestal mag je een nacht in de natuur staan, zolang je het milieu respecteert.",
+      "answer3": "Overal waar het wettelijk is toegestaan: op campings, aangewezen plaatsen of privéterrein met toestemming van de eigenaar. Voor wildkamperen gelden regels, en die verschillen per gemeente, natuurpark en land. Informeer dus ter plaatse voordat je stopt.",
       "question4": "Bieden jullie service na verkoop?",
       "answer4": "Ja, al onze caravans hebben 2 jaar garantie. We zorgen ook voor opvolging als dat nodig is.",
       "question5": "Wat is de levertijd?",

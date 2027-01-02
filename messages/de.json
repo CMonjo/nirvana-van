@@ -203,7 +203,7 @@
           "value": "354 cm"
         },
         "5": {
-          "title": "Führerscheinfrei",
+          "title": "Führerschein Klasse B genügt",
           "value": "zGG ≤ 750 kg"
         }
       },
@@ -402,7 +402,7 @@
     "otherQuestions": "Noch Fragen? Schreiben Sie uns gern – wir freuen uns auf Sie!",
     "teardrop": {
       "question1": "Brauche ich einen speziellen Führerschein für eine Teardrop?",
-      "answer1": "Nein, für eine Teardrop mit einem zulässigen Gesamtgewicht (zGG) zwischen 500 und 750 kg ist kein zusätzlicher Führerschein erforderlich. Achten Sie nur darauf, dass das kombinierte zGG von Fahrzeug und Anhänger 3.500 kg nicht übersteigt – sonst ist eine B96-Erweiterung notwendig.",
+      "answer1": "Nein, der Führerschein Klasse B genügt für eine Teardrop mit einem zulässigen Gesamtgewicht (zGG) zwischen 500 und 750 kg.",
       "question2": "Kann ich die Teardrop mit jedem Auto ziehen?",
       "answer2": "Ja – dank ihres geringen Gewichts lässt sich die Teardrop mit den meisten Autos ziehen. Zur Sicherheit werfen Sie einen Blick in den Fahrzeugschein: F3 minus F2 sollte mindestens 500 kg ergeben.",
       "question3": "Bieten Sie einen Kundendienst an?",
@@ -422,7 +422,7 @@
       "question2": "Kann der Caravan geliefert werden?",
       "answer2": "Ja, eine Lieferung ist möglich. Melden Sie sich bei uns, um die Details für Ihren Standort zu erfahren.",
       "question3": "Wo darf man damit übernachten?",
-      "answer3": "Überall dort, wo Wildcampen erlaubt ist. Informieren Sie sich über die örtlichen Regeln – meist ist eine Übernachtung in der Natur erlaubt, solange man die Umwelt respektiert.",
+      "answer3": "Überall dort, wo es gesetzlich erlaubt ist: auf Campingplätzen, ausgewiesenen Plätzen oder Privatgrundstücken mit Zustimmung des Eigentümers. Wildcampen ist gesetzlich geregelt, und die Regeln unterscheiden sich je nach Gemeinde, Naturpark und Land. Informieren Sie sich bitte vor Ort, bevor Sie Halt machen.",
       "question4": "Gibt es einen Kundenservice nach dem Kauf?",
       "answer4": "Ja, alle unsere Caravans haben 2 Jahre Garantie. Und wir stehen Ihnen bei Fragen oder Reparaturen jederzeit zur Seite.",
       "question5": "Wie lange dauert die Herstellung?",

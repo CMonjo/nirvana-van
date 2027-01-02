@@ -203,7 +203,7 @@
           "value": "354 cm"
         },
         "5": {
-          "title": "Pas de permis nécessaire",
+          "title": "Permis B suffisant",
           "value": "PTAC ≤ 750 kg"
         }
       },
@@ -346,7 +346,7 @@
           "specifications": {
             "shellMaterials": "Fibre de verre",
             "chassisMaterials": "Aluminium",
-            "insulation": "Polyester extrudé 20 mm",
+            "insulation": "Polystyrène extrudé 20 mm",
             "interiorFinish": "Feutrine",
             "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
@@ -359,7 +359,7 @@
           "specifications": {
             "shellMaterials": "Panneau sandwich",
             "chassisMaterials": "Aluminium",
-            "insulation": "Polyester extrudé 20 mm",
+            "insulation": "Polystyrène extrudé 20 mm",
             "interiorFinish": "PVC Blanc",
             "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
@@ -394,7 +394,7 @@
     "otherQuestions": "Si vous avez d'autres questions, n'hésitez pas à nous contacter, nous serons heureux de vous répondre !",
     "teardrop": {
       "question1": "Faut-il un permis spécial pour conduire une Teardrop ?",
-      "answer1": "Non, aucun permis supplémentaire n'est nécessaire pour tracter une Teardrop dont le PTAC se situe entre 500 et 750 kg. Cependant, veillez à ce que le PTAC combiné de la caravane et du véhicule tracteur ne dépasse pas 3 500 kg, sans quoi une formation spécifique (B96) sera requise.",
+      "answer1": "Non, le permis B suffit pour tracter une Teardrop, dont le PTAC se situe entre 500 et 750 kg.",
       "question2": "La Teardrop peut-elle être tractée par n'importe quel véhicule ?",
       "answer2": "Grâce à son faible poids, la Teardrop peut être tractée par la plupart des voitures. Pour en être certain, référez-vous aux données constructeur de votre véhicule ou vérifiez votre carte grise : soustrayez la ligne F2 à la ligne F3, le résultat doit être supérieur ou égal à 500 kg.",
       "question3": "Proposez-vous un service après-vente ?",
@@ -414,7 +414,7 @@
       "question2": "Est-ce que je peux me la faire livrer ?",
       "answer2": "Oui, la livraison est possible. Contactez-nous pour connaître les modalités en fonction de votre localisation.",
       "question3": "Où est-il possible de dormir avec ?",
-      "answer3": "La caravane peut être utilisée partout où le bivouac est autorisé. Renseignez-vous sur la réglementation locale : en général, vous pouvez vous installer dans la nature pour une nuit, à condition de respecter l'environnement.",
+      "answer3": "Partout où l'on peut légalement s'installer : campings, aires prévues pour cela ou terrains privés avec l'accord du propriétaire. Le bivouac est réglementé, et les règles changent selon les communes, les parcs naturels et les pays : renseignez-vous sur place avant de vous arrêter.",
       "question4": "Proposez-vous un service après-vente ?",
       "answer4": "Oui, toutes nos caravanes sont garanties 2 ans. Nous assurons également un suivi en cas de besoin.",
       "question5": "Quel est le délai de fabrication ?",
