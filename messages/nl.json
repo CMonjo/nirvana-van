@@ -35,9 +35,9 @@
         }
       },
       "story": {
-        "title": "Welkom in mijn werkplaats!",
-        "text1": "In het zuiden van Frankrijk ontwerp en bouw ik al meer dan twee jaar unieke minicaravans. Mijn ambachtelijke aanpak ligt me na aan het hart: van de eerste schets tot de laatste aanpassingen wordt elk detail met de hand gemaakt en voortdurend verfijnd, voor een minicaravan die 100% zelfgemaakt is.",
-        "text2": "Wil je een project bespreken of het bouwproces van dichtbij bekijken? Ik ontvang je met veel plezier!"
+        "title": "Welkom in onze werkplaats!",
+        "text1": "In Lyon (Frankrijk) ontwerpen en bouwen we al meer dan twee jaar unieke minicaravans. Onze ambachtelijke aanpak ligt ons na aan het hart: van de eerste schets tot de laatste aanpassingen wordt elk detail met de hand gemaakt en voortdurend verfijnd, voor een minicaravan die 100% zelfgemaakt is.",
+        "text2": "Wil je een project bespreken of het bouwproces van dichtbij bekijken? We ontvangen je met veel plezier!"
       },
       "socials": {
         "title": "Deel je avonturen"
@@ -347,7 +347,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Geëxtrudeerd polystyreen 20 mm",
             "interiorFinish": "Vilt",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "57 kg"
           }
@@ -360,7 +360,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Geëxtrudeerd polystyreen 20 mm",
             "interiorFinish": "Wit pvc",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "65 kg"
           }
@@ -389,6 +389,7 @@
     "blackAndWhite": "Wit / Zwart"
   },
   "faq": {
+    "title": "Veelgestelde vragen",
     "otherQuestions": "Heb je nog andere vragen? Neem gerust contact met ons op, we helpen je graag!",
     "teardrop": {
       "question1": "Heb je een speciaal rijbewijs nodig voor een Teardrop?",
@@ -404,7 +405,7 @@
       "question6": "Zijn de minicaravans geschikt voor alle seizoenen?",
       "answer6": "De Teardrop is ontworpen voor optimaal comfort in elk seizoen. De buitenkeuken is prettiger in gebruik bij mooi weer, maar dankzij de isolatie slaap je altijd comfortabel.",
       "question7": "Kun je een teardrop uitproberen voor aankoop?",
-      "answer7": "Ja, je kunt onze werkplaats in Montpellier bezoeken en de teardrop uitproberen. Neem contact met ons op voor een afspraak!"
+      "answer7": "Ja, je kunt onze werkplaats in Lyon bezoeken en de teardrop uitproberen. Neem contact met ons op voor een afspraak!"
     },
     "bike-camper": {
       "question1": "Past de fietscaravan aan elke fiets?",

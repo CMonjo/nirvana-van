@@ -35,9 +35,9 @@
         }
       },
       "story": {
-        "title": "Bienvenue dans mon atelier !",
-        "text1": "C'est dans le sud de la France que je conçois et fabrique, depuis plus de deux ans, des mini-caravanes uniques. Mon approche artisanale me tient à cœur : de la première esquisse aux derniers ajustements, chaque détail est réalisé à la main et continuellement affiné pour offrir une mini-caravane 100 % faite maison.",
-        "text2": "Si vous souhaitez discuter d'un projet ou découvrir de près le processus de fabrication, je serai ravi de vous accueillir !"
+        "title": "Bienvenue dans notre atelier !",
+        "text1": "C'est à Lyon que nous concevons et fabriquons, depuis plus de deux ans, des mini-caravanes uniques. Notre approche artisanale nous tient à cœur : de la première esquisse aux derniers ajustements, chaque détail est réalisé à la main et continuellement affiné pour offrir une mini-caravane 100 % faite maison.",
+        "text2": "Si vous souhaitez discuter d'un projet ou découvrir de près le processus de fabrication, nous serons ravis de vous accueillir !"
       },
       "socials": {
         "title": "Partagez vos aventures"
@@ -347,7 +347,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Polyester extrudé 20 mm",
             "interiorFinish": "Feutrine",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "57 kg"
           }
@@ -360,7 +360,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Polyester extrudé 20 mm",
             "interiorFinish": "PVC Blanc",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "65 kg"
           }
@@ -389,6 +389,7 @@
     "blackAndWhite": "Blanc / Noir"
   },
   "faq": {
+    "title": "Questions fréquentes",
     "otherQuestions": "Si vous avez d'autres questions, n'hésitez pas à nous contacter, nous serons heureux de vous répondre !",
     "teardrop": {
       "question1": "Faut-il un permis spécial pour conduire une Teardrop ?",
@@ -404,7 +405,7 @@
       "question6": "Les mini-caravanes sont-elles adaptées à toutes les saisons ?",
       "answer6": "La Teardrop est conçue pour offrir un confort optimal en toutes saisons. Bien que sa cuisine extérieure soit plus agréable à utiliser par beau temps, son isolation garantit des nuits confortables.",
       "question7": "Est-il possible d'essayer une teardrop avant l'achat ?",
-      "answer7": "Oui, nous proposons des visites et des essais à notre atelier à Montpellier. Contactez-nous pour organiser un rendez-vous !"
+      "answer7": "Oui, nous proposons des visites et des essais à notre atelier à Lyon. Contactez-nous pour organiser un rendez-vous !"
     },
     "bike-camper": {
       "question1": "Est-ce que la caravane vélo s'accroche à tous les vélos ?",

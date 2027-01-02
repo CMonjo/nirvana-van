@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 485 740 440">
+<style>*{vector-effect:non-scaling-stroke}</style>
+<g fill="none" stroke="#111" stroke-width="1" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(760 0) scale(-1 1)">
+<!-- timon et poignée -->
+<path d="M160 802C118 802 92 795 58 773M160 807C116 807 88 800 55 778"/>
+<rect x="24" y="763" width="36" height="12" rx="6" transform="rotate(28 42 769)" fill="#F5F5F5"/>
+<!-- coque : avant bombé, arrière fuyant -->
+<path d="M166 795C143 777 129 732 129 678C129 579 204 505 304 505C386 505 457 521 541 560C656 613 731 690 731 766V780C731 790 725 795 715 795Z"/>
+<path d="M169 789C150 772 136 730 136 678C136 583 208 512 304 512C384 512 455 528 538 566C649 618 724 693 724 766V780Q724 788 715 789Z"/>
+<!-- porte -->
+<rect x="208" y="546" width="180" height="212" rx="24"/><rect x="216" y="554" width="164" height="196" rx="17"/>
+<circle cx="360" cy="653" r="13"/><circle cx="360" cy="653" r="5"/>
+<!-- châssis -->
+<rect x="135" y="797" width="596" height="9" rx="2" fill="#F5F5F5"/>
+<!-- béquilles avant et arrière -->
+<rect x="157" y="672" width="8" height="134" rx="4" fill="#F5F5F5"/><path d="M158 806V873M164 806V873"/><rect x="150" y="873" width="22" height="7" rx="3" fill="#F5F5F5"/><rect x="616" y="672" width="8" height="134" rx="4" fill="#F5F5F5"/><path d="M617 806V873M623 806V873"/><rect x="609" y="873" width="22" height="7" rx="3" fill="#F5F5F5"/>
+<!-- roue -->
+<circle cx="442" cy="805" r="75" fill="#F5F5F5"/><circle cx="442" cy="805" r="63"/><path d="M451.0 805.0L505.0 805.0M449.8 809.5L496.6 836.5M446.5 812.8L473.5 859.6M442.0 814.0L442.0 868.0M437.5 812.8L410.5 859.6M434.2 809.5L387.4 836.5M433.0 805.0L379.0 805.0M434.2 800.5L387.4 773.5M437.5 797.2L410.5 750.4M442.0 796.0L442.0 742.0M446.5 797.2L473.5 750.4M449.8 800.5L496.6 773.5" stroke-width="0.6"/><circle cx="442" cy="805" r="9"/>
+</g>
+</g>
+<path d="M29 905H631M29 891V919M631 891V919" fill="none" stroke="#00B291" stroke-width="2"/>
+</svg>

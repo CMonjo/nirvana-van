@@ -35,9 +35,9 @@
         }
       },
       "story": {
-        "title": "Willkommen in meiner Werkstatt!",
-        "text1": "Im Süden Frankreichs entwerfe und baue ich seit über zwei Jahren einzigartige Mini-Caravans. Von der ersten Skizze bis zum letzten Feinschliff entsteht jedes Detail in Handarbeit, um Ihnen einen zu 100 % selbstgebauten Caravan zu liefern.",
-        "text2": "Wenn Sie ein Projekt besprechen oder den Herstellungsprozess aus nächster Nähe sehen möchten, freue ich mich auf Ihren Besuch!"
+        "title": "Willkommen in unserer Werkstatt!",
+        "text1": "In Lyon (Frankreich) entwerfen und bauen wir seit über zwei Jahren einzigartige Mini-Caravans. Von der ersten Skizze bis zum letzten Feinschliff entsteht jedes Detail in Handarbeit, um Ihnen einen zu 100 % selbstgebauten Caravan zu liefern.",
+        "text2": "Wenn Sie ein Projekt besprechen oder den Herstellungsprozess aus nächster Nähe sehen möchten, freuen wir uns auf Ihren Besuch!"
       },
       "socials": {
         "title": "Teilen Sie Ihre Abenteuer"
@@ -220,20 +220,20 @@
     },
     "bike-camper": {
       "hero": {
-        "title": "Bike Camper"
+        "title": "Fahrradwohnwagen"
       },
       "story": {
         "title": "Eine neue Art zu reisen – mit dem Fahrrad",
         "description": "Ob Kurztrip oder große Tour: Unser Fahrrad-Wohnwagen begleitet Sie überall hin. Leicht zu ziehen, schnell aufgebaut und zuverlässig – Ihr gemütliches Zuhause für unterwegs. Konzentrieren Sie sich auf das Wesentliche: Radeln Sie frei und erleben Sie die Natur hautnah."
       },
       "video": {
-        "title": "Der Bike Camper in Aktion!",
-        "left": "Der Bike Camper",
+        "title": "Der Fahrradwohnwagen in Aktion!",
+        "left": "Der Fahrradwohnwagen",
         "right": "In Aktion!"
       },
       "history": {
         "title": "Ein Herzensprojekt",
-        "description": "Nachdem wir mit unseren Teardrops das Autoreisen revolutioniert haben, brachten wir im Frühjahr 2025 den Bike Camper auf den Markt, um Radreisenden dieselbe Freiheit zu bieten. Nach mehreren Prototypen und Praxistests entstand ein leichter, robuster und ergonomischer Mini-Caravan für lange Distanzen.",
+        "description": "Nachdem wir mit unseren Teardrops das Autoreisen revolutioniert haben, brachten wir im Frühjahr 2025 den Fahrradwohnwagen auf den Markt, um Radreisenden dieselbe Freiheit zu bieten. Nach mehreren Prototypen und Praxistests entstand ein leichter, robuster und ergonomischer Mini-Caravan für lange Distanzen.",
         "missionTitle": "Unsere Mission?",
         "mission": "Radreisen zugänglicher und komfortabler denn je zu machen - ohne Kompromisse bei Einfachheit und Freude am Reisen."
       },
@@ -302,7 +302,7 @@
   "navigation": {
     "home": "Startseite",
     "teardrop": "Teardrop",
-    "bike-camper": "Bike Camper",
+    "bike-camper": "Fahrradwohnwagen",
     "configurator": "Konfigurator",
     "contact": "Kontakt",
     "legalNotice": "Impressum",
@@ -336,7 +336,7 @@
       }
     },
     "bike-camper": {
-      "name": "Bike Camper",
+      "name": "Fahrradwohnwagen",
       "description": "Ultraleicht ohne Verzicht auf Praktikabilität!",
       "options": {
         "main_color": {
@@ -355,7 +355,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Extrudiertes Polystyrol 20 mm",
             "interiorFinish": "Filz",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "57 kg"
           }
@@ -368,7 +368,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Extrudiertes Polystyrol 20 mm",
             "interiorFinish": "PVC Weiß",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "65 kg"
           }
@@ -397,6 +397,7 @@
     "blackAndWhite": "Schwarz / Weiß"
   },
   "faq": {
+    "title": "Häufige Fragen",
     "otherQuestions": "Noch Fragen? Schreiben Sie uns gern – wir freuen uns auf Sie!",
     "teardrop": {
       "question1": "Brauche ich einen speziellen Führerschein für eine Teardrop?",
@@ -412,7 +413,7 @@
       "question6": "Sind Teardrops für alle Jahreszeiten geeignet?",
       "answer6": "Ja – die Teardrop ist für Komfort bei jedem Wetter gebaut. Die Außenküche ist bei schönem Wetter besonders angenehm, aber die gut isolierte Kabine sorgt das ganze Jahr über für gemütliche Nächte.",
       "question7": "Kann man eine Teardrop vor dem Kauf testen?",
-      "answer7": "Ja, wir bieten Besichtigungen und Probefahrten in unserer Werkstatt in Montpellier an. Kontaktieren Sie uns für einen Termin!"
+      "answer7": "Ja, wir bieten Besichtigungen und Probefahrten in unserer Werkstatt in Lyon an. Kontaktieren Sie uns für einen Termin!"
     },
     "bike-camper": {
       "question1": "Passt der Caravan an jedes Fahrrad?",

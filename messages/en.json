@@ -35,9 +35,9 @@
         }
       },
       "story": {
-        "title": "Welcome to my workshop!",
-        "text1": "In the south of France, I've been designing and building unique mini-caravans for more than two years. My craft approach is close to my heart: from the first sketch to the final adjustments, every detail is handmade and continuously refined to deliver a 100% home-built mini-caravan.",
-        "text2": "If you'd like to discuss a project or see the manufacturing process up close, I'll be delighted to welcome you!"
+        "title": "Welcome to our workshop!",
+        "text1": "In Lyon, France, we've been designing and building unique mini-caravans for more than two years. Our craft approach is close to our hearts: from the first sketch to the final adjustments, every detail is handmade and continuously refined to deliver a 100% home-built mini-caravan.",
+        "text2": "If you'd like to discuss a project or see the manufacturing process up close, we'll be delighted to welcome you!"
       },
       "socials": {
         "title": "Share your adventures"
@@ -347,7 +347,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Extruded polystyrene 20 mm",
             "interiorFinish": "Felt",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "57 kg"
           }
@@ -360,7 +360,7 @@
             "chassisMaterials": "Aluminium",
             "insulation": "Extruded polystyrene 20 mm",
             "interiorFinish": "White PVC",
-            "externalDimensions": "208 x 95 cm",
+            "externalDimensions": "211 x 95 cm",
             "mattress": "200 x 73 cm",
             "unladenWeight": "65 kg"
           }
@@ -389,6 +389,7 @@
     "blackAndWhite": "Black / White"
   },
   "faq": {
+    "title": "Frequently asked questions",
     "otherQuestions": "Have more questions? Don’t hesitate to contact us – we’ll be happy to help!",
     "teardrop": {
       "question1": "Do I need a special license to tow a Teardrop?",
@@ -404,7 +405,7 @@
       "question6": "Are Teardrops suitable for all seasons?",
       "answer6": "Yes — our Teardrops are built for comfort year-round. While the outdoor kitchen is best enjoyed in good weather, the insulated cabin ensures cozy nights in any season.",
       "question7": "Is it possible to try a teardrop before buying?",
-      "answer7": "Yes, we offer visits and test drives at our workshop in Montpellier. Contact us to arrange an appointment!"
+      "answer7": "Yes, we offer visits and test drives at our workshop in Lyon. Contact us to arrange an appointment!"
     },
     "bike-camper": {
       "question1": "Can I attach the caravan to any bike?",

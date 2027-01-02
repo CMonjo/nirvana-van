@@ -8,6 +8,7 @@ import { useTranslations } from 'next-intl';
 import Bento from './components/bento';
 import History from './components/history';
 import ModelSpecifications from './components/modelSpecifications';
+import Specification from './components/specification';
 import ScaleIcon from '@mui/icons-material/Scale';
 import Advantages from '@/components/sections/Advantages';
 import AirlineSeatFlatIcon from '@mui/icons-material/AirlineSeatFlat';
@@ -77,6 +78,7 @@ export default function Page() {
           showSocials
         />
         <Bento />
+        <Specification />
         <ModelSpecifications
           productKey={product.key}
           title={tPage('modelsSpecifications.title')}

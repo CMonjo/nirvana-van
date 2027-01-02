@@ -16,6 +16,7 @@ import BoltIcon from '@mui/icons-material/Bolt';
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
 import BedtimeIcon from '@mui/icons-material/Bedtime';
 import CTAConfig from './components/CTAConfig';
+import Socials from '../components/socials';
 import { pageMetadata } from '@/utils/pageMetadata';
 
 const product = products.find((product) => product.key === 'teardrop');
@@ -91,9 +92,10 @@ export default function Page() {
           </div>
         ))}
         <Bento />
-        <Specification productKey='teardrop' specs={5} />
+        <Specification productKey='teardrop' />
         <CTAConfig />
         <FAQ productKey={'teardrop'} />
+        <Socials />
       </main>
 
       <Footer />

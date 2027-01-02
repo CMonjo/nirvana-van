@@ -50,11 +50,11 @@ export default function Video({
   };
 
   return (
-    <Section className='bg-dark text-white'>
+    <Section className='bg-grey text-dark'>
       <Container className='relative flex flex-col'>
         {isDesktop ? (
           <>
-            <div className='h-[460px] w-full overflow-hidden'>
+            <div className='h-[460px] w-full overflow-hidden rounded-3xl'>
               <video
                 ref={videoRef}
                 loop
@@ -66,7 +66,7 @@ export default function Video({
               </video>
             </div>
             {descriptionLeft && descriptionRight ? (
-              <div className='absolute z-10 flex w-full items-center justify-between px-8 py-16'>
+              <div className='absolute z-10 flex w-full items-center justify-between px-8 py-16 text-white'>
                 <Typography variant='h2' className={'text-6xl'}>
                   {descriptionLeft}
                 </Typography>
@@ -80,7 +80,7 @@ export default function Video({
           <>
             {title ? <SectionTitle title={title} /> : null}
             <div className='relative flex h-96 w-full cursor-pointer items-center justify-center rounded-3xl'>
-              <div className='z-10'>
+              <div className='z-10 text-white'>
                 {!showVideo ? (
                   <div onClick={handlePlayClick}>
                     <PlayCircleIcon
@@ -98,7 +98,7 @@ export default function Video({
                 className='rounded-3xl'
               />
               <div
-                className='absolute inset-0 rounded-3xl bg-black opacity-40'
+                className='absolute inset-0 rounded-3xl bg-black opacity-20'
                 onClick={handlePlayClick}
               />
             </div>
@@ -119,7 +119,7 @@ export default function Video({
         ) : null}
         {isDesktop && showSocials && !showVideo ? (
           <div className='mt-6 flex w-full justify-center'>
-            <SocialLinks className='text-white' />
+            <SocialLinks className='text-dark' />
           </div>
         ) : null}
       </Container>

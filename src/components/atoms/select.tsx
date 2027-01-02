@@ -55,9 +55,9 @@ export default function Select({
     'hover:opacity-80': variant === 'filled',
   });
 
+  // Dark text on a filled background, like the buttons
   const hoverTextClass = clsx({
-    'hover:text-white': variant === 'outlined',
-    'hover:text-dark': variant === 'outlined' && color === 'white',
+    'hover:text-dark': variant === 'outlined',
   });
 
   const textClass = clsx({

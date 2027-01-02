@@ -11,7 +11,10 @@ const Model = ({
   onClick,
   customImage,
   button,
+  stacked = false,
 }: {
+  // Photo entière au-dessus, titre et bouton en dessous
+  stacked?: boolean;
   productKey: ProductType;
   onClick?: (productKey: ProductType) => void;
   customImage?: string;
@@ -26,6 +29,34 @@ const Model = ({
   const handleClick = () => {
     if (onClick) onClick(productKey);
   };
+
+  if (stacked) {
+    return (
+      <div
+        onClick={handleClick}
+        className={`flex w-full flex-col overflow-hidden rounded-3xl bg-grey text-dark ${onClick ? 'cursor-pointer' : ''}`}
+      >
+        <div className='relative aspect-[3/2] w-full'>
+          <Image
+            src={customImage || product.image}
+            alt={tProduct(`name`)}
+            fill
+            sizes='(min-width: 1024px) 40vw, 100vw'
+            className='object-cover object-center'
+          />
+        </div>
+        <div className='flex items-center justify-between gap-3 px-4 py-3 md:px-6'>
+          <Typography
+            variant='h2-acorn'
+            className='font-acorn !text-2xl font-medium md:!text-3xl'
+          >
+            {tProduct(`name`)}
+          </Typography>
+          {button}
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div

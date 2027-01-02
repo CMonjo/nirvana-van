@@ -1,5 +1,6 @@
 'use client';
 
+import trackLead from '@/utils/trackLead';
 import Button from '@/components/atoms/button';
 import Checkbox from '@/components/atoms/checkbox';
 import Input from '@/components/atoms/input';
@@ -123,6 +124,13 @@ export default function ConfigurationForm({
       });
 
       if (response.ok) {
+        // trapValue : rempli seulement par les robots
+        if (!trapValue) {
+          trackLead('quote', {
+            locale: currentLocale,
+            product: model?.key || product?.key,
+          });
+        }
         onSuccess();
         setFormData(initialFormData);
       } else {

@@ -4,6 +4,7 @@ import Button from '../atoms/button';
 import Logo from '../utils/logo';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
+import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
 import Navigation from './navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import SocialLinks from '../utils/socialLinks';
@@ -71,7 +72,8 @@ export default function Header({
         style={{ top: `${dismissBanner ? 0 : 40}px` }}
       >
         <div className='relative flex h-20 w-full max-w-7xl items-center justify-between px-6'>
-          <div className='hidden lg:flex'>
+          {/* Menu plus serré entre 1024 et 1280 px, sinon il touche le logo */}
+          <div className='hidden lg:flex lg:[&>div]:gap-4 xl:[&>div]:gap-8 lg:[&_h3]:text-base xl:[&_h3]:text-xl'>
             <Navigation color={headerFixed ? 'black' : 'white'} nav='header' />
           </div>
           <LinkWrapper
@@ -97,7 +99,17 @@ export default function Header({
             </Link>
             <LocaleSwitcher />
           </div>
-          <div className='flex w-full justify-end lg:hidden'>
+          <div className='flex w-full items-center justify-end gap-3 lg:hidden'>
+            <Link
+              href='/'
+              aria-label={t('home')}
+              onClick={() => setShowMenu(false)}
+            >
+              <HomeOutlinedIcon
+                fontSize='large'
+                className={headerFixed ? 'text-black' : 'text-white'}
+              />
+            </Link>
             <AnimatePresence mode='wait' initial={false}>
               {!showMenu ? (
                 <motion.div

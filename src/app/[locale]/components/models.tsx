@@ -30,6 +30,7 @@ export default function Models() {
         </Typography>
         <div className='flex w-full flex-col gap-8 lg:flex-row'>
           <Model
+            stacked
             productKey='teardrop'
             onClick={handleClick}
             button={
@@ -40,6 +41,7 @@ export default function Models() {
           />
 
           <Model
+            stacked
             productKey='bike-camper'
             onClick={handleClick}
             button={
