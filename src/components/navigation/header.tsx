@@ -4,7 +4,6 @@ import Button from '../atoms/button';
 import Logo from '../utils/logo';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
-import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
 import Navigation from './navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import SocialLinks from '../utils/socialLinks';
@@ -99,17 +98,7 @@ export default function Header({
             </Link>
             <LocaleSwitcher />
           </div>
-          <div className='flex w-full items-center justify-end gap-3 lg:hidden'>
-            <Link
-              href='/'
-              aria-label={t('home')}
-              onClick={() => setShowMenu(false)}
-            >
-              <HomeOutlinedIcon
-                fontSize='large'
-                className={headerFixed ? 'text-black' : 'text-white'}
-              />
-            </Link>
+          <div className='flex w-full justify-end lg:hidden'>
             <AnimatePresence mode='wait' initial={false}>
               {!showMenu ? (
                 <motion.div
@@ -159,7 +148,10 @@ export default function Header({
                 transition={{ duration: 0.5, ease: 'easeInOut' }}
                 className='header-gradient-left fixed right-0 z-30 flex h-full w-2/3 flex-col items-center justify-between bg-orange px-4 pb-4 pt-32'
               >
-                <Navigation color='white' nav='footer' />
+                {/* Ferme le menu, même si on est déjà sur la page choisie */}
+                <div onClick={() => setShowMenu(false)}>
+                  <Navigation color='white' nav='footer' />
+                </div>
                 <div className='flex flex-col gap-4'>
                   <LocaleSwitcher color='white' size='small' />
                   <SocialLinks className='text-white' />
