@@ -9,6 +9,7 @@ import { useTranslations } from 'next-intl';
 
 export default function Bento() {
   const t = useTranslations('pages.home.bento');
+  const tPhotos = useTranslations('photos');
 
   return (
     <Section className='bg-white'>
@@ -28,16 +29,16 @@ export default function Bento() {
             <BentoText title={t('1.title')} description={t('1.description')} />
           </BentoItem>
           <BentoItem className='col-span-2 row-span-1 bg-green'>
-            <BentoImage url='/home/bento/1.png' />
+            <BentoImage url='/home/bento/1.png' alt={tPhotos('gallery.4')} />
           </BentoItem>
           <BentoItem className='col-span-2 row-span-1 bg-green'>
             <BentoText title={t('2.title')} description={t('2.description')} />
           </BentoItem>
           <BentoItem className='col-span-1 row-span-1 bg-green'>
-            <BentoImage url='/home/bento/2.png' />
+            <BentoImage url='/home/bento/2.png' alt={tPhotos('arch')} />
           </BentoItem>
           <BentoItem className='col-span-1 row-span-1 bg-green'>
-            <BentoImage url='/home/bento/4.jpeg' />
+            <BentoImage url='/home/bento/4.jpeg' alt={tPhotos('pieces')} />
           </BentoItem>
         </motion.div>
 
@@ -54,16 +55,16 @@ export default function Bento() {
             <BentoText title={t('1.title')} description={t('1.description')} />
           </BentoItem>
           <BentoItem className='col-span-3 row-span-1 bg-green'>
-            <BentoImage url='/home/bento/coque.jpg' />
+            <BentoImage url='/home/bento/coque.jpg' alt={tPhotos('shell')} />
           </BentoItem>
           <BentoItem className='col-span-3 row-span-1 bg-green'>
-            <BentoImage url='/home/bento/4.jpeg' />
+            <BentoImage url='/home/bento/4.jpeg' alt={tPhotos('pieces')} />
           </BentoItem>
           <BentoItem className='col-span-6 row-span-2 bg-green'>
-            <BentoImage url='/home/bento/2.png' />
+            <BentoImage url='/home/bento/2.png' alt={tPhotos('arch')} />
           </BentoItem>
           <BentoItem className='col-span-6 row-span-1 bg-green'>
-            <BentoImage url='/home/bento/1.png' />
+            <BentoImage url='/home/bento/1.png' alt={tPhotos('gallery.4')} />
           </BentoItem>
           <BentoItem className='col-span-6 row-span-1 bg-green'>
             <BentoText title={t('2.title')} description={t('2.description')} />

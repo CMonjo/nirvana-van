@@ -48,6 +48,8 @@ const rows = [
 
 export default function Socials() {
   const t = useTranslations('pages.home.socials');
+  // Description de chaque photo, rangée par numéro de fichier
+  const tPhotos = useTranslations('photos.gallery');
   const scroller = useRef<HTMLDivElement>(null);
 
   // Défilement en boucle : les photos sont écrites trois fois et on reste
@@ -111,7 +113,7 @@ export default function Socials() {
                     className='rounded-3xl object-cover'
                     fill
                     sizes='(min-width: 768px) 224px, 112px'
-                    alt={`Nirvana Van, photo ${row * 14 + (index % 14) + 1}`}
+                    alt={tPhotos(image.replace(/^.*\/(\d+)\.\w+$/, '$1'))}
                     src={image}
                   />
                 </motion.div>

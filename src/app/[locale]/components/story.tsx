@@ -9,6 +9,7 @@ import { useTranslations } from 'next-intl';
 
 export default function Story() {
   const t = useTranslations('pages.home.story');
+  const tPhotos = useTranslations('photos');
 
   return (
     <Section className='bg-white' topoBackground>
@@ -19,7 +20,12 @@ export default function Story() {
           <Typography variant='h3'>{t('text2')}</Typography>
         </div>
         <div className='mt-4 flex max-w-3xl flex-col gap-4 text-center'>
-          <Image src='/home/atelier.webp' alt='Nirvana Van' width={1155} height={680} />
+          <Image
+            src='/home/atelier.webp'
+            alt={tPhotos('workshop')}
+            width={1155}
+            height={680}
+          />
         </div>
       </Container>
     </Section>
