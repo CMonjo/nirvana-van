@@ -5,6 +5,11 @@
     "description": "Handgefertigte Mini-Caravans"
   },
   "pages": {
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "description": "Diese Seite existiert nicht oder ist umgezogen. Starten wir neu auf der Startseite!",
+      "home": "Zur Startseite"
+    },
     "home": {
       "hero": {
         "title": "Ab auf die Straße",
