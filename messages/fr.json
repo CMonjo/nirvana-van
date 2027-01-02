@@ -301,6 +301,7 @@
     }
   },
   "navigation": {
+    "language": "Langue",
     "home": "Accueil",
     "teardrop": "Teardrop",
     "bike-camper": "Caravane Vélo",

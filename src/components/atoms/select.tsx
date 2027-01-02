@@ -12,7 +12,10 @@ export default function Select({
   variant = 'filled',
   size = 'medium',
   required = false,
+  ariaLabel,
 }: {
+  // Nom lu par les lecteurs d'écran
+  ariaLabel?: string;
   options: { label: string; value: string }[];
   onChange?: (value: string) => void;
   value?: string;
@@ -113,6 +116,7 @@ export default function Select({
         value={value}
         onChange={(e) => onChange && onChange(e.target.value)}
         ref={selectRef}
+        aria-label={ariaLabel || placeholder}
         className='absolute inset-0 cursor-pointer opacity-0'
         required={required}
       >
