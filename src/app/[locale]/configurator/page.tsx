@@ -9,7 +9,7 @@ import {
 } from '@/products/products';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import ChooseProduct from './components/chooseProduct';
-import Image from 'next/image';
+import ModelPhoto from './components/modelPhoto';
 import SectionTitle from '../../../components/sections/title';
 import Section from '../../../components/atoms/section';
 import Container from '../../../components/atoms/container';
@@ -127,11 +127,11 @@ export default function Configurator() {
                       ref={mainImageRef}
                       className='relative flex min-h-[350px] w-full flex-[3] items-center justify-center rounded-3xl md:min-h-[400px]'
                     >
-                      <Image
-                        fill
-                        src={`${model.image}`}
+                      <ModelPhoto
+                        model={model}
                         alt={tProduct(`${product.key}.name`)}
-                        className='rounded-3xl object-cover'
+                        configuration={productConfiguration}
+                        sizes='(min-width: 768px) 60vw, 100vw'
                       />
                     </div>
                     {model.configurator ? (
@@ -186,11 +186,11 @@ export default function Configurator() {
                               transition={{ duration: 0.3 }}
                               className='relative flex h-[150px] w-full rounded-3xl'
                             >
-                              <Image
-                                fill
-                                src={`${model.image}`}
+                              <ModelPhoto
+                                model={model}
                                 alt={tProduct(`${product.key}.name`)}
-                                className='rounded-3xl object-cover'
+                                configuration={productConfiguration}
+                                sizes='320px'
                               />
                             </motion.div>
                           )}

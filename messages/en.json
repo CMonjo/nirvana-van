@@ -113,6 +113,7 @@
       "options": {
         "main_color": "Color",
         "shade_color": "Shade",
+        "color_notice": "Preview only: the actual shade may differ from your screen.",
         "axle": "Axle",
         "classic_axle_500kg": "Classic axle 500 kg",
         "classic_axle_600_750kg": "Classic axle 600/750 kg",

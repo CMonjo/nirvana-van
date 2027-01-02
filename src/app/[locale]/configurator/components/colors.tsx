@@ -56,6 +56,9 @@ export default function Colors({
           </Tooltip>
         ))}
       </div>
+      {shades ? (
+        <Typography variant='caption'>{tOptions('color_notice')}</Typography>
+      ) : null}
       {shades && <ConfiguratorCardTitle title={tOptions('shade_color')} />}
       {shades ? (
         <div className='flex h-[400px] flex-col gap-4 overflow-auto'>
