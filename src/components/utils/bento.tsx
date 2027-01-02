@@ -44,8 +44,13 @@ const BentoImage = ({ url, text }: { url: string; text?: string }) => {
   return (
     <div className='relative h-full w-full items-center justify-center rounded-3xl '>
       {text ? (
-        <div className='absolute inset-0 z-20 flex items-end p-6 text-white'>
-          <Typography variant='h2-acorn'>{text}</Typography>
+        <div className='absolute inset-0 z-20 flex items-end p-3 text-white md:p-4'>
+          <Typography
+            variant='h2-acorn'
+            className='hyphens-auto break-words !text-lg !leading-tight md:!text-xl'
+          >
+            {text}
+          </Typography>
         </div>
       ) : null}
       <Image
